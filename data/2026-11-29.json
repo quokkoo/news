@@ -1,0 +1,1005 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29T03:12:16.618Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 34 条，覆盖 前沿科技与 AI 产业、深度长文与思考、宏观经济与资本市场、生物医药与健康科技等 9 个领域，全部读完约需 74 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "e5d94709ec6d",
+        "reason": "Hacker News Best 等 3 家报道，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "1ff9ad56e6f5",
+          "title": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
+          "titleZh": "AI泡沫若拿“1998年剧本”：AI债先崩，AI股还有很大下跌空间？",
+          "url": "https://wallstreetcn.com/articles/3786925",
+          "summary": "美银在最新年度展望报告中警告，当前AI市场与1990年代末互联网泡沫的相似程度已从“有趣”升级为“惊人”，而历史上每一次重大技术浪潮最终都以大规模资产泡沫收场。 美银信贷团队指出，超大规模云计算企业（hyperscaler）的自由现金流预计将在2026年接近于零，2027年转为负1310亿美元，外部融资需求迫在眉睫。与此同时，约2150亿美元的数据中心表外项…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-11-29T02:31:20.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bcb864c8582d",
+          "title": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
+          "titleZh": "左右AI交易！国会听证会和英伟达GTC大会在“同一天”，黄仁勋下周如何亮相？",
+          "url": "https://wallstreetcn.com/articles/3786924",
+          "summary": "英伟达首席执行官黄仁勋正面临重返岗位后的首个重大考验，其国会听证会日程与该公司在华盛顿举行的年度GTC开发者大会发生罕见的“撞期”。 最新的日程冲突显示，在12月1日原定发表GTC主题演讲的同一天，黄仁勋必须接受美国众议院三个委员会的闭门质询，随后在12月3日作为唯一证人出席参议院银行委员会的公开听证会。受此影响，其主题演讲已被重新分配给公司副总裁Ian B…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-11-29T02:12:23.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3c48e69c45fd",
+          "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
+          "titleZh": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
+          "url": "https://wallstreetcn.com/articles/3786923",
+          "summary": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-11-29T01:27:49.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "65fd021b7971",
+          "title": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
+          "titleZh": "下周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
+          "url": "https://wallstreetcn.com/articles/3786921",
+          "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-11-29T01:00:03.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "74214e505d9f",
+          "title": "Boris Vujčić: Interview with Kurier",
+          "titleZh": "Boris Vujčić: Interview with Kurier",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+          "summary": "Interview with Boris Vujčić, Vice-President of the ECB, and Martin Kocher, Governor of the Oesterreichische Nationalbank, conducted by Robert Kleedorfer on 23 and 26 November 2026 …",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-11-28T08:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 4,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "274e849665da",
+          "title": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
+          "titleZh": "广东半个月连发两份“十五五”规划：智算冲刺4000EFlops 词元交易进入规划视野",
+          "url": "http://finance.eastmoney.com/news/1350,202611293942434956.html",
+          "summary": "不到半个月，广东接连印发两份重要文件。 11月17日，广东省人民政府印发《数字广东建设\"十五五\"规划》（以下简称《数字规划》）；11月26日，省政务服务和数据管理局、省发展改革委联合印发《广东省算力发展\"十五五\"规划》（以下简称《算力规划》）。 记者注意到，两份文件一份定调全省数字化建设，一份专项部署算力产业，前者将\"词元（Token）交易\"写入省级规划文件…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-11-29T02:17:17.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "e5d94709ec6d",
+          "title": "Show HN: I made a tiny live replica of SFO",
+          "titleZh": "Show HN: I made a tiny live replica of SFO",
+          "url": "https://tinysfo.com/",
+          "summary": "Hey all! For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of ea…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-11-28T20:19:37.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.7,
+          "scores": {
+            "importance": 8,
+            "novelty": 6,
+            "actionability": 7,
+            "depth": 5
+          },
+          "coverageCount": 3,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://tinysfo.com/"
+            },
+            {
+              "sourceName": "Hacker News Show HN",
+              "url": "https://tinysfo.com/"
+            }
+          ],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8fb8eb97b6a0",
+          "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "titleZh": "Code-driven AI illustrations are more useful than images from dedicated image models",
+          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+          "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If …",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-11-28T17:45:40.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.05,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7133830a8f1d",
+          "title": "Almost every great Black Friday deal is still available",
+          "titleZh": "Almost every great Black Friday deal is still available",
+          "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+          "summary": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs o…",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-11-29T00:29:18.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "394192ec8974",
+          "title": "Gmail \"Send as\" ends January 2027",
+          "titleZh": "Gmail \"Send as\" ends January 2027",
+          "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+          "summary": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 305 # Comments: 192",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-11-28T20:07:37.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e4b6aaa391da",
+          "title": "PocketBase has moved off GitHub",
+          "titleZh": "PocketBase has moved off GitHub",
+          "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+          "summary": "Article URL: https://github.com/pocketbase/pocketbase/issues/7872 Comments URL: https://news.ycombinator.com/item?id=50682659 Points: 207 # Comments: 89",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-11-28T22:12:15.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1a5d06822f91",
+          "title": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "titleZh": "Govee’s smart outdoor lights are 30 percent off just in time for the holidays",
+          "url": "https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale",
+          "summary": "Govee’s colorful strands are available in a multitude of size options, too. | Image: Govee If you’re starting to decorate for the holidays, Govee’s 50-foot Permanent Outdoor Lights…",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-11-28T21:15:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4d2a303a0475",
+          "title": "A tech girlie’s Black Friday guide to fabulous nails",
+          "titleZh": "A tech girlie’s Black Friday guide to fabulous nails",
+          "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+          "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get …",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-11-28T20:15:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b57c9c77aa9b",
+          "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+          "titleZh": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+          "url": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+          "summary": "The Birdbuddy Nook, ready to spot some birds. | Photo: Jennifer Pattison Tuohy / The Verge If you’ve been wondering which winged visitors have been frequenting your backyard, wonde…",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-11-28T19:15:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "26309c026a4e",
+          "title": "把大众卖给中国人，是个馊主意吗",
+          "titleZh": "把大众卖给中国人，是个馊主意吗",
+          "url": "https://www.huxiu.com/article/4909258.html?f=rss",
+          "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 2026年11月24日，德国北部城市埃姆登，约4500名大众员工及当地支持者走上街头。有人抬着黑色棺材，上面写着“未来”和“信任”。 当天，大众管理层与德国金属工会（IG Metall）举行新一轮集体劳动协议谈判。大众要求员工未来两年不加薪，取消部分津贴和福利，并改变每周35小时工作…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-11-29T02:33:48.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "756f7c24728c",
+          "title": "第一批靠AI短剧发财的人，已经被裁员了",
+          "titleZh": "第一批靠AI短剧发财的人，已经被裁员了",
+          "url": "https://www.huxiu.com/article/4909254.html?f=rss",
+          "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，题图来自：AI生成 一部剧播放量逼近20亿，把它做出来的公司，却在忙着裁掉三分之二的员工——你以为这是什么传统影视公司固步自封，结果被时代抛弃的老套故事？ 错了，完全相反，这是一家全员All in AI的先锋公司。 壹横壹竖，图片来源：经济观察网 2025年，杭州壹横壹竖从真人短剧杀入AI漫剧，第一部…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-11-29T02:16:02.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f50ad995829c",
+          "title": "为什么厉娜记得许飞告密，却不记得许飞给她写过歌？",
+          "titleZh": "为什么厉娜记得许飞告密，却不记得许飞给她写过歌？",
+          "url": "https://www.huxiu.com/article/4909256.html?f=rss",
+          "summary": "本文来自微信公众号： 果壳 ，作者：Margaret，编辑：李小葵 最近的大型悬疑综艺《后会友期》，嘉宾个个都像患上了健忘症。 厉娜一口咬定许飞没给她写过歌，但16年前，许飞不仅当面唱过一首为厉娜量身定制的歌，厉娜当时还在一旁回应：“马上三月份听到的就是厉娜的版本。” 之前在悬崖小屋，张萌提到，马天宇删除她的微信后没有向她本人道歉，反而向她老公表达了歉意。但…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-11-29T02:12:15.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ad3f22df5937",
+          "title": "爆品+跨界是个伪命题：错不在“跨界”，在入口挂错了名字",
+          "titleZh": "爆品+跨界是个伪命题：错不在“跨界”，在入口挂错了名字",
+          "url": "https://www.huxiu.com/article/4909253.html?f=rss",
+          "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 “爆品获客+跨界盈利”这组词流通得太广，广到很少有人停下来问一句：它举的那些案例，到底是不是“爆品”。Costco的4.99美元烤鸡、蜜雪冰城的4元柠檬水、山姆的瑞士卷——这些被反复引用的“爆品”，和抖音上八个月换一轮的美妆白牌，在商业结构上没有任何共同点。把它们放进同一个词里，等于把两种时间方向相反的东西焊…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-11-29T02:05:48.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f99d755c3963",
+          "title": "你需要尽快培养一个自己的招牌技能",
+          "titleZh": "你需要尽快培养一个自己的招牌技能",
+          "url": "https://www.huxiu.com/article/4909247.html?f=rss",
+          "summary": "本文来自微信公众号：缸中之脑cybernetics，作者：Preston，题图来自：视觉中国 前段时间，有一位读者，在后台给我发了很长一段私信。 他说自己今年三十七岁，在一家不大不小的公司做运营。这些年，他一直是个很靠谱的员工。写文案，做活动，对供应商，偶尔帮老板改改汇报材料也行。按理说，是一个挺“全面”的职场人了。 但最近公司业务调整，他也出去看了几轮机会…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-11-29T01:45:53.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-11-29T03:11:59.204Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-11-29T03:11:59.204Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-11-29T03:11:59.204Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "f7655e220fba",
+          "title": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+          "titleZh": "Taiwan’s local election results won’t change cross-strait course, Beijing says",
+          "url": "https://www.scmp.com/news/china/politics/article/3376162/taiwans-local-election-results-wont-change-cross-strait-course-beijing-says",
+          "summary": "Shifts in Taiwan’s political landscape will not alter the trajectory of cross-strait relations or stop the trend towards reunification, Beijing said in response to the island’s loc…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-11-29T02:48:20.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "52956801eeb6",
+          "title": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
+          "titleZh": "Must teachers have children? How Chinese schools are facing a rise in ‘irrational’ demands",
+          "url": "https://www.scmp.com/news/china/politics/article/3376047/must-teachers-have-children-how-chinese-schools-are-facing-rise-irrational-demands",
+          "summary": "Claims that Chinese teachers are being hit by a surge in “irrational” complaints from parents have thrust the country’s deep-seated educational anxieties back into the spotlight. A…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-11-29T02:00:13.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5928df08e9ad",
+          "title": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
+          "titleZh": "Will the KMT’s setbacks in Taiwan’s local elections affect its chances in 2028?",
+          "url": "https://www.scmp.com/news/china/politics/article/3376160/will-kmts-setbacks-taiwans-local-elections-affect-its-chances-2028",
+          "summary": "Despite its high-profile win in Taipei, the KMT’s setbacks in Taiwan’s local elections – including an unexpected defeat in the central bellwether of Taichung – have sounded alarms …",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-11-29T01:08:00.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "1823bb5c2b41",
+          "title": "Strange ‘topological’ wires conduct electricity better the thinner they get",
+          "titleZh": "Strange ‘topological’ wires conduct electricity better the thinner they get",
+          "url": "https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get",
+          "summary": "Unusual conductors could someday enable even tinier computer chips by ferrying electrons faster when shrunken down",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-11-29T03:12:01.481Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "50dbc3b78c58",
+          "title": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
+          "titleZh": "Release of mosquitoes infected with virus-fighting bacteria slashes dengue in children",
+          "url": "https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children",
+          "summary": "Large trial in Brazil confirms the power of Wolbachia to thwart several mosquito-borne viruses",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-11-29T03:12:01.481Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e50a2974d19e",
+          "title": "Europe looks beyond its giant telescope to its next big bet",
+          "titleZh": "Europe looks beyond its giant telescope to its next big bet",
+          "url": "https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet",
+          "summary": "With its 39-meter scope nearly complete, the European Southern Observatory weighs bids for a next-generation instrument",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-11-29T03:12:01.481Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "04178c3ef374",
+          "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+          "titleZh": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+          "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+          "summary": "A cloud bill can tell you what you spent on GPUs. It&rsquo;s less helpful when finance asks which workload drove the increase, or when an engineer wants to know whether the cluster…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-11-28T20:51:19.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1650f0ca222b",
+          "title": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+          "titleZh": "CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?",
+          "url": "https://thenewstack.io/cisa-kev-vulnerability-exposure/",
+          "summary": "One of the most important sources of vulnerability intelligence for security teams is CISA&rsquo;s Known Exploited Vulnerabilities (KEV) Catalog. It&rsquo;s public, free, and readi…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-11-28T17:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a456fe811cad",
+          "title": "Shadow AI is not just a tech problem; it’s a people problem, too",
+          "titleZh": "Shadow AI is not just a tech problem; it’s a people problem, too",
+          "url": "https://thenewstack.io/shadow-ai-employee-retention/",
+          "summary": "Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of organizations &ldquo;suspect or have evidence&…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-11-28T16:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "23a72c362117",
+          "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "titleZh": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+          "url": "https://thenewstack.io/karpathy-claude-code-map/",
+          "summary": "Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data . Seven hours and approximately 45,000 lines of code later, the agent had built an i…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-11-28T15:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "e5d94709ec6d",
+    "4639984632fb",
+    "f11db37935cd"
+  ],
+  "stats": {
+    "itemsConsidered": 34,
+    "itemsPublished": 32,
+    "itemsFiltered": 2,
+    "sourcesOk": 87,
+    "sourcesFailed": 8,
+    "totalReadMinutes": 71,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
