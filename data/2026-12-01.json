@@ -1,0 +1,1273 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01T11:09:19.491Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 42 条，覆盖 前沿科技与 AI 产业、深度长文与思考、宏观经济与资本市场、商业模式与行业深度等 11 个领域，全部读完约需 69 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "07c34626c451",
+        "reason": "MIT Technology Review，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "a58bdb97f180",
+          "title": "Piero Cipollone: Interview with The Banker",
+          "titleZh": "Piero Cipollone: Interview with The Banker",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+          "summary": "Interview with Piero Cipollone, Member of the Executive Board of the ECB, conducted by Sweta Roy on 20 November 2026 1 December 2026 How confident are you that the ECB can deliver …",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-01T08:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "775ad03eb953",
+          "title": "三座大山压顶，铜价可能尚未见底！",
+          "titleZh": "三座大山压顶，铜价可能尚未见底！",
+          "url": "https://wallstreetcn.com/articles/3787080",
+          "summary": "铜价反弹尚未扭转基本面压力，宏观政策不确定性、AI资本开支增速放缓与精炼铜供需过剩，正成为压制铜价的三重因素。 申万宏源近日发布的报告认为，当前铜价反弹更接近技术性修复，尚不具备确认趋势性底部的条件。 尽管矿端供应偏紧能够为价格提供支撑，但需求边际拉动减弱、精炼铜过剩格局可能扩大，意味着铜价上行仍面临阻力。 报告指出，过去几年AI基础设施投资扩张显著抬升了铜…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-01T09:42:18.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7c1adb330c43",
+          "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
+          "titleZh": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
+          "url": "https://wallstreetcn.com/articles/3787070",
+          "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-01T09:03:58.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6a1a36f66be7",
+          "title": "AI交易反弹动能减弱，美股期货回吐涨幅，Anthropic盘前跌超3%，油价与美债收益率同步走高",
+          "titleZh": "AI交易反弹动能减弱，美股期货回吐涨幅，Anthropic盘前跌超3%，油价与美债收益率同步走高",
+          "url": "https://wallstreetcn.com/articles/3787069",
+          "summary": "人工智能概念股的反弹正在失去动能，对AI投资回报的疑虑、持续走高的债券收益率与地缘政治风险三者叠加，令投资者在12月的首个交易日转向谨慎。全球股市涨幅明显收窄，美债延续跌势，原油在11月重挫后强劲反弹逾2%。 截至周二，美股期货回吐早盘全部涨幅，纳斯达克100指数期货基本持平，标普500指数期货涨幅收缩至0.2%，显示华尔街周一的乐观情绪正在消退。Anthr…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-01T09:02:38.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a77ba4fc30ac",
+          "title": "创业板跌近3%，稀土午后爆发，MLCC、地产逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
+          "titleZh": "创业板跌近3%，稀土午后爆发，MLCC、地产逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
+          "url": "https://wallstreetcn.com/articles/3787043",
+          "summary": "12月1日，A股全天低开低走，午后跌幅一度扩大，创业板跌3%，尾盘略有收回但未能翻红，三大股指集体收跌。稀土永磁概念直线拉升，中国稀土、北方稀土等。昨天领涨的算力硬件——新易盛、中际旭创、寒武纪集体下跌。房地产在万科A涨停带动下逆势拉升，MLCC在涨价逻辑支撑下反复活跃，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前。 多只宽基ETF尾盘显著放量，…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-01T08:16:52.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "eec85e46c940",
+          "title": "“冲存款”被叫停！银行内部存款考核写进“罚单”",
+          "titleZh": "“冲存款”被叫停！银行内部存款考核写进“罚单”",
+          "url": "https://wallstreetcn.com/articles/3787089",
+          "summary": "一家银行的存款增长了，通常被视为经营向好的信号。 但如果这笔钱从未真正“进来”过呢？ 客户存入，拿存单质押贷款，贷款再存入，循环几次，存贷两端同步放大——每一步单独看都是真实交易，但资金始终在银行体系内转圈，没有一分钱流向实体经济。这不是个别员工的小动作，背后往往有一张层层下达的考核表。 2026年，监管的罚单直接指向了考核，指向了这个业界痼疾。 “违规下达…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-01T10:58:31.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "07c34626c451",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "titleZh": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.…",
+          "whyItMatters": "",
+          "sourceName": "MIT Technology Review",
+          "publishedAt": "2026-12-01T10:25:16.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "60c91218273d",
+          "title": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+          "titleZh": "[AINews] Situational Awareness: 2 years in to \"The Decade Ahead\"",
+          "url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+          "summary": "On the surface of it, Leopold Aschenbrenner’s Situational Awareness LP (“SALP”) has done very well - five months after Situational Awareness: The Decade Ahead , it launched on Nov.…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-11-30T22:02:40.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "37d7fe4273e6",
+          "title": "Hetzner Inference API",
+          "titleZh": "Hetzner Inference API",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "summary": "Article URL: https://www.hetzner.com/ai/inference-api/ Comments URL: https://news.ycombinator.com/item?id=50712416 Points: 159 # Comments: 50",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-01T08:51:47.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e03c72a3c546",
+          "title": "Is this working?",
+          "titleZh": "Is this working?",
+          "url": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+          "summary": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are proto…",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-12-01T11:00:02.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "83146ae12105",
+          "title": "China’s technocratic era is over",
+          "titleZh": "China’s technocratic era is over",
+          "url": "https://www.semafor.com/article/12/01/2026/chinas-technocratic-era-is-over",
+          "summary": "Andy’s view Chen Jining was on his way to the very top. A fluent English speaker with a PhD in environmental systems analysis from Imperial College London, he rose to be president …",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-01T11:07:38.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ab8cdaf6a761",
+          "title": "What to expect from Huang's closed-door testimony",
+          "titleZh": "What to expect from Huang's closed-door testimony",
+          "url": "https://www.semafor.com/article/12/01/2026/what-to-expect-from-nvidia-chiefs-closed-door-testimony",
+          "summary": "Nvidia CEO Jensen Huang is set to face a daylong grilling on Tuesday in a closed-door interview under oath from the leaders of the House Foreign Affairs Committee and the select pa…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-01T09:56:59.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c97f8d01150f",
+          "title": "Witkoff, Kushner face Congress",
+          "titleZh": "Witkoff, Kushner face Congress",
+          "url": "https://www.semafor.com/article/12/01/2026/witkoff-kushner-face-congress",
+          "summary": "Special envoy Steve Witkoff is set to appear before the Senate Foreign Relations Committee for the first time on Tuesday, as lawmakers seek an update on the Trump administration’s …",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-01T09:57:32.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "cc181f02fb8b",
+          "title": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+          "titleZh": "实测 LibTV APP：把「无限画布」装进口袋，随时随地都能开始创作",
+          "url": "https://www.ifanr.com/1697071?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "你的手机相册里，大概也躺着好多条原本计划精心处理的视频。 可能是刷到惊艳的分镜转场，可能是下班路上抬头撞见的一场晚霞，又或者，是翻到某条旧消息时突然涌上心头的一段回忆。那一刻你想拍点什么的冲动是无比真实的，但只要念头一转——「得等回家打开电脑、建好工程、慢慢抽卡调分镜」，还是算了吧。 在这个 AI 几分钟就能生成一段画面的时代，杀死一个好故事的往往不是技术门…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-01T10:54:11.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "e6efe054021e",
+          "title": "China \"eroding\" U.S. military subsea advantage",
+          "titleZh": "China \"eroding\" U.S. military subsea advantage",
+          "url": "https://www.axios.com/2026/12/01/china-pla-submarines-uuvs-indopacific",
+          "summary": "China is chipping away at the U.S. military's long-held underwater edge with a combination of oceanographic research, sensor upgrades, autonomy advancements and submarine improveme…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-01T10:45:06.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9d6a2471a8f0",
+          "title": "Behind the Curtain: The Musk and media codependence",
+          "titleZh": "Behind the Curtain: The Musk and media codependence",
+          "url": "https://www.axios.com/2026/12/01/legacy-media-elon-musk-wrong",
+          "summary": "Two years ago, one of us (Jim) stood at the National Press Club and told Elon Musk that his \"You are the media now\" mantra to his X users was \"bullshit.\" Jim's point : Deep reporti…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-01T10:31:44.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "148737f6ea9d",
+          "title": "Democrats push universal health coverage for kids",
+          "titleZh": "Democrats push universal health coverage for kids",
+          "url": "https://www.axios.com/2026/12/01/democrats-children-universal-health-coverage",
+          "summary": "Democrats may make expanded government health coverage for children a top priority in the next Congress, hoping to give working families relief and end the cycles of gaining and th…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-01T10:30:07.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f41abcc8053c",
+          "title": "Senate Dems' chaos caucus tests Schumer",
+          "titleZh": "Senate Dems' chaos caucus tests Schumer",
+          "url": "https://www.axios.com/2026/12/01/senate-democrats-chuck-schumer-leadership-elections-van-hollen",
+          "summary": "Senate Democratic Leader Chuck Schumer is confident he'll keep his job Tuesday, but Chris Van Hollen's challenge exposes divisions within the newly empowered caucus. Why it matters…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-01T10:10:05.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "19b5576f3d72",
+          "title": "Microsoft AI chief reveals when AI development should stop",
+          "titleZh": "Microsoft AI chief reveals when AI development should stop",
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show",
+          "summary": "AI companies should stop developing models they can't reliably control, Microsoft AI CEO Mustafa Suleyman said in an interview for \"The Axios Show.\" Why it matters: Suleyman joined…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-01T10:00:09.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-01T11:08:53.914Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-01T11:08:53.914Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-01T11:08:53.914Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "bb3000dc45e0",
+          "title": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "titleZh": "Before Quantum Computers Scale, Someone Has to Test the Chips",
+          "url": "https://www.eetimes.com/before-quantum-computers-scale-someone-has-to-test-the-chips/",
+          "summary": "Silicon spin qubits, such as those developed by TNO, rely on tiny magnets that create a magnetic-field gradient. This helped set the qubits’ operating frequencies so they could be …",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-01T09:26:18.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9b7e73cf9bb3",
+          "title": "Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore",
+          "titleZh": "Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore",
+          "url": "https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore",
+          "summary": "In a ceremony today, Lam Research Corp. , announced it will collaborate with Singapore’s Agency for Science, Technology and Research (A*STAR) for next-generation semiconductor rese…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-11-30T22:30:40.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e05032f961a1",
+          "title": "KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore",
+          "titleZh": "KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore",
+          "url": "https://www.semiconductor-digest.com/kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore",
+          "summary": "KLA Corporation (NASDAQ: KLAC), a global leader in semiconductor process control and process-enabling technology, celebrated the opening of Building 22B at its Ang Mo Kio site, the…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-11-30T22:21:33.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "72fc700f8779",
+          "title": "Microchip Technology Plans to Separate Data Center Business Into Standalone Company",
+          "titleZh": "Microchip Technology Plans to Separate Data Center Business Into Standalone Company",
+          "url": "https://www.semiconductor-digest.com/microchip-technology-plans-to-separate-data-center-business-into-standalone-company/?utm_source=rss&utm_medium=rss&utm_campaign=microchip-technology-plans-to-separate-data-center-business-into-standalone-company",
+          "summary": "Microchip Technology Incorporated, a provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Busine…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-11-30T22:18:23.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "88224c741948",
+          "title": "Taiwan’s new F-16 fighters at risk because of delays in building shelters",
+          "titleZh": "Taiwan’s new F-16 fighters at risk because of delays in building shelters",
+          "url": "https://www.scmp.com/news/china/military/article/3376412/taiwans-new-f-16-fighters-risk-because-delays-building-shelters",
+          "summary": "Taiwan’s new US-made F-16V fighter jets may lack proper support and protection for two years because of delays in building ground facilities, a legislative watchdog has warned. The…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-01T10:00:18.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e71f28c7fb98",
+          "title": "China tackles offshore gambling in widening capital flight crackdown",
+          "titleZh": "China tackles offshore gambling in widening capital flight crackdown",
+          "url": "https://www.scmp.com/plus/economy/china-economy/article/3376428/china-tackles-offshore-gambling-widening-capital-flight-crackdown",
+          "summary": "China unveiled sweeping new rules targeting cross-border gambling, escalating a clampdown on capital flight. The measures include prohibitions on organising or promoting overseas g…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-01T09:21:33.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "28012fdbe421",
+          "title": "Unusual design: new high-speed helicopter drone set to be revealed at Zhuhai air show",
+          "titleZh": "Unusual design: new high-speed helicopter drone set to be revealed at Zhuhai air show",
+          "url": "https://www.scmp.com/news/china/military/article/3376390/unusual-design-new-high-speed-helicopter-drone-set-be-revealed-zhuhai-air-show",
+          "summary": "China appears set to unveil a high-speed helicopter drone at next week’s Zhuhai air show, highlighting Beijing’s efforts to develop a new generation of rotorcraft capable of flying…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-01T09:00:09.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5e8e0c70cc76",
+          "title": "Asia must act on Myanmar genocide verdict so Rohingya can go home",
+          "titleZh": "Asia must act on Myanmar genocide verdict so Rohingya can go home",
+          "url": "https://www.scmp.com/opinion/asia-opinion/article/3376336/asia-must-act-myanmar-genocide-verdict-so-rohingya-can-go-home",
+          "summary": "For nine years, the Rohingya waited for the world to formally recognise what had been done to them. On November 19, they gathered around a screen in the refugee camps of Cox’s Baza…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-01T08:30:07.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "af697dc2f80b",
+          "title": "Illinois launches $104M initiative to decarbonize river and lake ports",
+          "titleZh": "Illinois launches $104M initiative to decarbonize river and lake ports",
+          "url": "https://www.canarymedia.com/articles/sea-transport/illinois-initiative-decarbonize-ports",
+          "summary": "With a new federally funded initiative, Illinois aims to join the ranks of East and West Coast states that have overhauled their ports to slash emissions from vessels, trains, truc…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-01T08:30:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1d9c6639a066",
+          "title": "Big-building decarbonization laws are producing results",
+          "titleZh": "Big-building decarbonization laws are producing results",
+          "url": "https://www.canarymedia.com/articles/carbon-free-buildings/big-building-decarbonization-laws-results",
+          "summary": "In recent years, more than a dozen U.S. cities and states have set pioneering policies that force existing buildings to ratchet down their energy use or planet-warming pollution. N…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-01T08:30:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "f3782a490ff2",
+          "title": "A little ignorance can make AI more creative",
+          "titleZh": "A little ignorance can make AI more creative",
+          "url": "https://www.science.org/content/article/little-ignorance-can-make-ai-more-creative",
+          "summary": "Large language models deprived of key knowledge dream up more novel inventions, study suggests",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-01T11:08:56.944Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ec9b7f2fe6c8",
+          "title": "Inside the global effort to make sense of AI’s massive Riemann proof",
+          "titleZh": "Inside the global effort to make sense of AI’s massive Riemann proof",
+          "url": "https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof",
+          "summary": "How an ad hoc alliance of mathematicians raced to verify and prune its 17 million lines of code",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-01T11:08:56.944Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "187f67b2c440",
+          "title": "A new sustainability metric measures every nation’s bond with nature",
+          "titleZh": "A new sustainability metric measures every nation’s bond with nature",
+          "url": "https://www.science.org/content/article/new-sustainability-metric-measures-every-nation-s-bond-nature",
+          "summary": "U.N. report highlights that both rich and poor countries can score well",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-01T11:08:56.944Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "f19935be9c0a",
+          "title": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+          "titleZh": "Presentation: AI First, Quality Always: Agentic SDLC Adoption Case Study",
+          "url": "https://www.infoq.com/presentations/red-hat-agentic-ai-sdlc/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Catherine Weeks discusses Red Hat's framework for scaling agentic AI across the SDLC. She shares how engineering teams balance copilots and autonomous AI factories across organizat…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-01T11:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b342ac1a713f",
+          "title": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "titleZh": "Hugging Face Introduces Harness Adapters to Specialize Open Models for Agent Runtimes",
+          "url": "https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Hugging Face has released a reproducible recipe and open LoRA adapters that train a frozen base model, with reinforcement learning, inside the coding agent it will actually run in.…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-01T10:08:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "371cb0932625",
+          "title": "AWS once again tries to make its Amplify app platform a thing",
+          "titleZh": "AWS once again tries to make its Amplify app platform a thing",
+          "url": "https://thenewstack.io/aws-amplify-coding-agents/",
+          "summary": "AWS is taking a third swing at Amplify , the company’s service for hosting web apps and running their backends. At its re:Invent conference, AWS on Monday launched a rebuilt versio…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-01T03:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6736bd3e803b",
+          "title": "AWS says its new tool finds the bugs the best AI models miss",
+          "titleZh": "AWS says its new tool finds the bugs the best AI models miss",
+          "url": "https://thenewstack.io/aws-c2-automated-reasoning/",
+          "summary": "AWS on Monday announced Project C2, a service that uses large language models to write mathematical proofs about code in order to catch the rare bugs that the company says even tod…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-01T03:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "consumer",
+      "name": "消费、出海与品牌",
+      "description": "消费趋势迁移、跨境电商与独立站、SHEIN/TikTok/Temu 生态、新兴市场机会。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#c2410c",
+        "dark": "#fdba74"
+      },
+      "items": [
+        {
+          "id": "6245c6155d52",
+          "title": "Narwal Wants You to Stop Cleaning the Cleaner",
+          "titleZh": "Narwal Wants You to Stop Cleaning the Cleaner",
+          "url": "https://technode.com/2026/12/01/narwal-stop-cleaning-the-cleaner-hong-kong-ipo/",
+          "summary": "Editor’s note: This article is republished from Jumpstart , a TechNode Group publication. The robot has finished mopping. Your turn. Pull off the wet pads, carry them to the sink, …",
+          "whyItMatters": "",
+          "sourceName": "TechNode",
+          "publishedAt": "2026-12-01T09:55:33.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "973a126acf4d",
+          "title": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+          "titleZh": "Are excavators and mining trucks becoming robots? SANY wants to give construction machinery an AI brain",
+          "url": "https://technode.com/2026/12/01/are-excavators-and-mining-trucks-becoming-robots-sany-wants-to-give-construction-machinery-an-ai-brain/",
+          "summary": "What if excavators no longer needed human operators in their cabins, mining trucks could navigate routes and transport materials on their own, and dozens of machines at a construct…",
+          "whyItMatters": "",
+          "sourceName": "TechNode",
+          "publishedAt": "2026-12-01T02:18:28.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "07c34626c451",
+    "4639984632fb",
+    "f11db37935cd"
+  ],
+  "stats": {
+    "itemsConsidered": 42,
+    "itemsPublished": 41,
+    "itemsFiltered": 1,
+    "sourcesOk": 87,
+    "sourcesFailed": 8,
+    "totalReadMinutes": 68,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
