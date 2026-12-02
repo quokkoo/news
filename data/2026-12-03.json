@@ -1,0 +1,1314 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T17:47:48.244Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 42 条，覆盖 宏观经济与资本市场、前沿科技与 AI 产业、深度长文与思考、商业模式与行业深度等 10 个领域，全部读完约需 54 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "bd0e6d162eb3",
+        "reason": "欧洲央行公告，规则排序分数最高"
+      },
+      {
+        "itemId": "e4be8a20e6cc",
+        "reason": "欧洲央行公告，规则排序分数最高"
+      },
+      {
+        "itemId": "bb144b6d56bb",
+        "reason": "欧洲央行公告，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "bd0e6d162eb3",
+          "title": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+          "titleZh": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+          "summary": "Speech by Boris Vujčić, Vice-President of the ECB, at the ECB Conference on Financial Stability and Macroprudential Policy 2026 Frankfurt am Main, 2 December 2026 This conference c…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-02T17:30:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e4be8a20e6cc",
+          "title": "Philip R. Lane: Interview with Die Zeit",
+          "titleZh": "Philip R. Lane: Interview with Die Zeit",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+          "summary": "Interview with Philip R. Lane, Member of the Executive Board of the ECB, conducted by Kolja Rudzio on 26 November 2026 2 December 2026 Mr Lane, let’s start with an easy question: w…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bb144b6d56bb",
+          "title": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+          "titleZh": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+          "summary": "Guest lecture by Philip R. Lane, Member of the Executive Board of the ECB, at the Frankfurt School of Finance & Management, Frankfurt am Main Frankfurt am Main, 2 December 2026 It …",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-02T15:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5ac726afe89f",
+          "title": "ECB publishes new digital euro progress report",
+          "titleZh": "ECB publishes new digital euro progress report",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
+          "summary": "PRESS RELEASE 2 December 2026 Significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-02T09:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "84c7ef9ae732",
+          "title": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+          "titleZh": "Christine Lagarde: Why financial literacy matters for Europe’s future",
+          "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
+          "summary": "Keynote speech by Christine Lagarde, President of the ECB, at EMERGE Europe 2026 Amsterdam, 2 December 2026 It is a pleasure to be here at EMERGE Europe to discuss why households’ …",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-02T08:40:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a7f8b29c3d4c",
+          "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+          "titleZh": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+          "url": "https://wallstreetcn.com/articles/3787211",
+          "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-02T15:45:55.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "668df8a31cf3",
+          "title": "How renewables can work together for cheaper power",
+          "titleZh": "How renewables can work together for cheaper power",
+          "url": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+          "summary": "A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly, Thelma and Louise, and—of course—wind …",
+          "whyItMatters": "",
+          "sourceName": "MIT Technology Review",
+          "publishedAt": "2026-12-02T17:01:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "db7273c83227",
+          "title": "How new materials can beat copper for internal chip wiring",
+          "titleZh": "How new materials can beat copper for internal chip wiring",
+          "url": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+          "summary": "For decades, progress in computing has been a story about transistors getting smaller, but now the wires between those transistors are becoming a major bottleneck. “When we make tr…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-02T17:05:18.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1dcb48a2b36e",
+          "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "titleZh": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+          "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+          "summary": "This is today’s edition of The Download , our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips we…",
+          "whyItMatters": "",
+          "sourceName": "MIT Technology Review",
+          "publishedAt": "2026-12-02T13:10:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "059c19c098ba",
+          "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+          "titleZh": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-na…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-02T15:52:27.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.3,
+          "scores": {
+            "importance": 8,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b5176c472823",
+          "title": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+          "titleZh": "Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines",
+          "url": "https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/",
+          "summary": "Amazon has agreed to pay California $20 million to settle long-running claims that the e-commerce giant routinely and illegally disposed of hazardous waste, medical waste, and conf…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-02T16:32:33.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.2,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0ae8876307d6",
+          "title": "Objections to \"AI\"",
+          "titleZh": "Objections to \"AI\"",
+          "url": "https://eugenrochko.com/robots",
+          "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 393 # Comments: 541",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-02T14:34:39.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.05,
+          "scores": {
+            "importance": 8,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://eugenrochko.com/robots"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7965eb774088",
+          "title": "Don't Trust People Who Talk Like This",
+          "titleZh": "Don't Trust People Who Talk Like This",
+          "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+          "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 624 # Comments: 280",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-02T12:37:23.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.05,
+          "scores": {
+            "importance": 8,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "90e43f6d062d",
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "titleZh": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "Hugging Face",
+          "publishedAt": "2026-12-02T15:59:23.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "a091dc377024",
+          "title": "A Christian brick startup shows faith-based consumerism entering the toy aisle",
+          "titleZh": "A Christian brick startup shows faith-based consumerism entering the toy aisle",
+          "url": "https://www.axios.com/2026/12/02/christian-consumerism-toys-legos-movies",
+          "summary": "Christian brands are heading into Christmas with a new pitch: Faith-based toys can be as polished as anything else under the tree. Why it matters: Christian companies are trying to…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-02T16:00:47.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a92e4f3e5b04",
+          "title": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+          "titleZh": "Lutnick reschedules Senate testimony, which now will be behind closed doors",
+          "url": "https://www.axios.com/2026/12/02/lutnick-senate-testimony-nvidia",
+          "summary": "Commerce Secretary Howard Lutnick will appear before a Senate panel regarding the Nvidia scandal a week later than initially scheduled, the Senate Banking Committee confirmed Wedne…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-02T17:06:51.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5a0ae9700a8d",
+          "title": "美国人笑完了“姐姐”，中国家庭却笑不出来",
+          "titleZh": "美国人笑完了“姐姐”，中国家庭却笑不出来",
+          "url": "https://www.huxiu.com/article/4910416.html?f=rss",
+          "summary": "本文来自微信公众号： 秦朔朋友圈 ，作者：毛大庆 美国喜综《周六夜现场》（Saturday Night Live，简称SNL）最近播了一个小品，竟然在全美引发了一场关于家庭照护的社会讨论。 小品的情节并不复杂。一个男人站出来介绍一种免费的老年护理服务，名字叫“姐姐”。他一本正经地告诉观众，你的姐姐可以全天候照顾年迈的父母，而且完全免费。 接下来，剧情开始展示…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-02T16:09:58.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5b62f70726bf",
+          "title": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+          "titleZh": "Top AI builders are telling us plainly: They don't trust themselves to control what they're making",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea",
+          "summary": "The most powerful AI companies, once again, are begging to be slowed down or stopped — acknowledging that otherwise their own creations could slip beyond human control. Why it matt…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-02T10:39:56.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d72c55e47ca0",
+          "title": "Trump's roadmap to paying for medical AI",
+          "titleZh": "Trump's roadmap to paying for medical AI",
+          "url": "https://www.axios.com/2026/12/02/trump-roadmap-pay-medical-ai",
+          "summary": "The Trump administration is taking the most concrete steps yet to make AI a form of clinical care that's covered by insurance — and not just a tool to help doctors on a per case ba…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-02T10:30:35.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-02T17:47:32.586Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-02T17:47:32.586Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-02T17:47:32.586Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "318ce5776d45",
+          "title": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+          "titleZh": "Analog IC Company SG Micro: Global Strategy, Innovation, and the Road Ahead",
+          "url": "https://www.eetimes.com/analog-ic-company-sg-micro-global-strategy-innovation-and-the-road-ahead/",
+          "summary": "In this exclusive interview at electronica, we sit down with SG Micro to dive into its global strategic direction, recent expansion efforts, and how it is building a stronger prese…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-02T16:35:17.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8237a5f5356c",
+          "title": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+          "titleZh": "How Nordic Semiconductor is Building the Complete Wireless IoT Solution",
+          "url": "https://www.eetimes.com/how-nordic-semiconductor-is-building-the-complete-wireless-iot-solution/",
+          "summary": "In an interview with EE Times, Jo Uthus explains how developer tools, security, and edge AI come together in Nordic’s wireless IoT solution. Nitin Dahad of EE Times talks to Jo Uth…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-02T14:53:12.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "44644a437bcb",
+          "title": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+          "titleZh": "BIWIN Enterprise SSDs: AI Performance, Capacity Density, and Data Center Resilience",
+          "url": "https://www.eetimes.com/biwin-enterprise-ssds-ai-performance-capacity-density-and-data-center-resilience/",
+          "summary": "At electronica 2026, BIWIN highlights how enterprise storage can support AI performance, cyber resilience, and energy efficiency. In this interview, Will Lin, president of BIWIN, o…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-02T14:19:20.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ff80dcfad61f",
+          "title": "Can AI Master the Art of Analog Design?",
+          "titleZh": "Can AI Master the Art of Analog Design?",
+          "url": "https://www.eetimes.com/can-ai-master-the-art-of-analog-design/",
+          "summary": "Much of the early conversation around AI for chip design has focused on code (generating RTL, interpreting specifications, building testbenches or helping engineers debug digital d…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "c6cb75914d38",
+          "title": "North Korea’s Kim stops in Tianjin on way home from China state visit",
+          "titleZh": "North Korea’s Kim stops in Tianjin on way home from China state visit",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3376628/north-koreas-kim-stops-tianjin-way-home-china-state-visit",
+          "summary": "North Korean leader Kim Jong-un wound up his first state visit to China in the port city of Tianjin on Wednesday, after talks in Beijing during which he called building ties with C…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-02T17:32:17.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "577a252970ba",
+          "title": "GOP sweats midterm repeat in Louisiana runoff",
+          "titleZh": "GOP sweats midterm repeat in Louisiana runoff",
+          "url": "https://www.politico.com/news/2026/12/02/louisiana-election-runoff-2026-01187591",
+          "summary": "The blue wave nearly wiped out Republicans last month. Now, they're scrambling to make sure it doesn’t wash over the bayou. Outside GOP groups are spending heavily to boost Louisia…",
+          "whyItMatters": "",
+          "sourceName": "Politico",
+          "publishedAt": "2026-12-02T15:00:00.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5e55a467a32b",
+          "title": "House Democrat #260 has a warning for his party",
+          "titleZh": "House Democrat #260 has a warning for his party",
+          "url": "https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948",
+          "summary": "ROCHESTER, Minnesota — Jake Johnson will likely be the last Democrat elected in 2026’s historically large blue wave election — and he’s already warning that he’ll be among the firs…",
+          "whyItMatters": "",
+          "sourceName": "Politico",
+          "publishedAt": "2026-12-02T10:00:00.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.05,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "3676417d8b21",
+          "title": "DC council passes sweeping energy, utility reform legislation",
+          "titleZh": "DC council passes sweeping energy, utility reform legislation",
+          "url": "https://www.utilitydive.com/news/dc-council-passes-sweeping-energy-utility-reform-legislation/876161/",
+          "summary": "The final version softens a provision that would have tied utilities’ return on equity to a fluctuating U.S. Treasury benchmark.",
+          "whyItMatters": "",
+          "sourceName": "Utility Dive",
+          "publishedAt": "2026-12-02T17:17:32.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.5,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "014795932f4f",
+          "title": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
+          "titleZh": "Ontario to stand up Canada’s ‘first multi-utility flexibility market’",
+          "url": "https://www.utilitydive.com/news/ontario-to-stand-up-canadas-first-multi-utility-flexibility-market/876129/",
+          "summary": "The initiative will tap the province’s growing distributed energy portfolio alongside a separate, related effort to plan for long-range grid flexibility investments.",
+          "whyItMatters": "",
+          "sourceName": "Utility Dive",
+          "publishedAt": "2026-12-02T15:05:31.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.5,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "23d15942b9ec",
+          "title": "This US startup is testing its novel carbon-capture system in Canada",
+          "titleZh": "This US startup is testing its novel carbon-capture system in Canada",
+          "url": "https://www.canarymedia.com/articles/carbon-capture/startup-testing-carbon-capture-in-canada",
+          "summary": "The holiday cards and cardboard packages now traveling to our mailboxes began their journeys at paper mills. These facilities burn lots of fossil fuels and woody waste to generate …",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-02T13:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "625cd7cf3176",
+          "title": "People from the Global South are severely underrepresented in clinical trials",
+          "titleZh": "People from the Global South are severely underrepresented in clinical trials",
+          "url": "https://www.science.org/content/article/people-global-south-are-severely-underrepresented-clinical-trials",
+          "summary": "Analysis of more than 78,000 trials conducted over 24 years reveals extent of global inequalities",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-02T17:47:34.622Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ba6cb45ac4b3",
+          "title": "European satellite reveals a trove of giant planets",
+          "titleZh": "European satellite reveals a trove of giant planets",
+          "url": "https://www.science.org/content/article/european-satellite-reveals-trove-giant-planets",
+          "summary": "Gaia’s latest data could yield thousands of distant worlds other techniques struggle to find",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-02T17:47:34.622Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "afe9f32fa6b0",
+          "title": "Congress passes pro-development bill that guts cultural heritage protections",
+          "titleZh": "Congress passes pro-development bill that guts cultural heritage protections",
+          "url": "https://www.science.org/content/article/congress-passes-pro-development-bill-guts-cultural-heritage-protections",
+          "summary": "Legislation narrows requirements for archaeological and environmental reviews",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-02T17:47:34.622Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "e6883f0ef485",
+          "title": "Datadog State of Java Report",
+          "titleZh": "Datadog State of Java Report",
+          "url": "https://www.infoq.com/news/2026/12/datadog-java-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Datadog, a leading observability company, have released a detailed report on the state of the Java ecosystem. The report is based on directly observed data about how Java is actual…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "41547e5c97a4",
+          "title": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+          "titleZh": "e2e: Runs Agent Test Steps Through Your Own Claude Code or Codex Login over ACP",
+          "url": "https://www.infoq.com/news/2026/12/e2e-agent-tests/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "e2e, the open-source agentic testing framework formerly called TesterArmy, released version 0.23. It lets developers run agent-driven test steps through existing Claude Code or Cod…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-02T15:59:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8ecb3fb589c3",
+          "title": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+          "titleZh": "Uber Redesigns Ads Marketplace with Modular Architecture and Isolated Fleets",
+          "url": "https://www.infoq.com/news/2026/12/uber-generalized-ads-marketplace/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Uber has redesigned its ads marketplace for formats, supply sources, and buying models across Eats, Rider, and offsite channels. The architecture separates supply, orchestration, a…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-02T14:53:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "82b2d4a7fbb5",
+          "title": "What EDB and Altinity want to make boring about AI databases",
+          "titleZh": "What EDB and Altinity want to make boring about AI databases",
+          "url": "https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/",
+          "summary": "An AI agent can help a developer build a dashboard in an afternoon. The database behind it still has to answer the query, enforce access rules, and be there tomorrow. That&rsquo;s …",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-02T17:25:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "crypto",
+      "name": "加密与金融科技",
+      "description": "稳定币与支付基础设施、RWA、ETF 与机构资金流、监管框架、链上数据异动。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        4
+      ],
+      "accent": {
+        "light": "#a16207",
+        "dark": "#fde047"
+      },
+      "items": [
+        {
+          "id": "6101ba5d9f38",
+          "title": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+          "titleZh": "GoMining buys first wholly owned US Bitcoin mine in Texas for $7 million",
+          "url": "https://www.theblock.co/news/business/2026-12-02-gomining-buys-texas-bitcoin-mining-facility-reeves-county-449514",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-02T17:10:01.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "dd9f7431cc91",
+          "title": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+          "titleZh": "Alpaca wins FINRA approval to custody and clear tokenized stocks",
+          "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-02T16:50:18.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "904ca9d6ed88",
+          "title": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+          "titleZh": "Bitmine Chairman Tom Lee makes first open-market BMNR buy in 16 months",
+          "url": "https://www.theblock.co/news/markets/2026-12-02-bitmine-tom-lee-first-open-market-bmnr-buy-16-months-449036",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-02T15:21:15.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "bd0e6d162eb3",
+    "e4be8a20e6cc",
+    "bb144b6d56bb"
+  ],
+  "stats": {
+    "itemsConsidered": 42,
+    "itemsPublished": 42,
+    "itemsFiltered": 0,
+    "sourcesOk": 88,
+    "sourcesFailed": 7,
+    "totalReadMinutes": 54,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
