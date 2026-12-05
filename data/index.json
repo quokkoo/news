@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T11:13:21.365Z",
+  "updatedAt": "2026-12-05T03:47:13.007Z",
   "days": [
+    {
+      "date": "2026-12-05",
+      "itemCount": 37,
+      "topPickTitles": [
+        "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+        "Superlinear Returns",
+        "How to Do Great Work"
+      ],
+      "degradedMode": true
+    },
     {
       "date": "2026-12-04",
       "itemCount": 38,
