@@ -1,0 +1,1006 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T03:45:37.344Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 33 条，覆盖 深度长文与思考、前沿科技与 AI 产业、宏观经济与资本市场、商业模式与行业深度等 8 个领域，全部读完约需 76 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "362764626e84",
+          "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
+          "titleZh": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
+          "url": "https://wallstreetcn.com/articles/3787469",
+          "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化，大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产。 Atreides Management首席投资官Gavin Baker最新透露，许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到”。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T02:56:22.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b6e5023a3879",
+          "title": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型",
+          "titleZh": "Minimax伙伴日：闫俊杰称M4自评“只有50分”、在国产算力上推理速度快2-3倍，团队透露将发最大安全模型",
+          "url": "https://wallstreetcn.com/articles/3787470",
+          "summary": "MiniMax举办2026伙伴日，创始人闫俊杰正面复盘M3失利，并详述M4技术路径与下一步计划。 MiniMax创始人闫俊杰周日在上海西岸举办的2026伙伴日上发表主旨演讲，题为“Dare to Dream, Build in the Open”。他坦承旗下上一代语言模型M3“做得不好”，并披露M4的研发过程。 他表示，M4目前“在我们内部认为可能只做到了5…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T02:42:52.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "411c80c40b13",
+          "title": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完",
+          "titleZh": "比特币“量子崩盘”、黄金的机会来了？高盛、瑞银齐声看多：想卖金的都已卖完",
+          "url": "https://wallstreetcn.com/articles/3787467",
+          "summary": "美国国家安全局（NSA）上周发出“立即转向后量子”的紧急指令，直接点燃市场对比特币加密安全性的担忧。比特币自通知发出后累计下跌26%，上周五夜间跌破4.2万美元，本周一最低触及4.08万美元。与此同时，黄金期货从周二夜间约3600美元的低点回升，周末收于3783美元，涨幅约5%。 资金面的信号同样鲜明。据美银首席策略师Michael Hartnett的数据，…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T01:26:13.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "298866e636e2",
+          "title": "美股23小时交易，对A股影响几何？",
+          "titleZh": "美股23小时交易，对A股影响几何？",
+          "url": "https://wallstreetcn.com/articles/3787465",
+          "summary": "美国证券交易委员会已批准五家交易所（Nasdaq、NYSEArca、CboeEDGX、MEMX、24X）实施“23/5”交易制度，计划于当地时间2026年12月6日晚正式启动：每周5天、每日23小时连续开放交易，仅保留20:00-21:00一小时维护窗口。 美股交易时段将大幅延伸至亚洲交易时间。以美东冬令时计，A股交易时段（北京时间9:30–15:00，对应…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T00:49:45.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "cb39bc8d78a6",
+          "title": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
+          "titleZh": "大摩：M4比M3提价60%但仍有竞争力，维持增持MiniMax、目标价300港元",
+          "url": "https://wallstreetcn.com/articles/3787474",
+          "summary": "摩根士丹利在12月4日发布的研报中指出，MiniMax新旗舰模型M4以2.74万亿总参数、660亿激活参数追平国内3万亿参数阵营，在反蒸馏后的基准测试中击败此前国内最强的K3.1。该行维持MiniMax“增持”评级，目标价300港元不变，对应12月3日收盘价132.60港元有126%的上行空间。 报告称，M4定价较上一代旗舰M3上调约60%，但在国内前沿Pr…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T03:05:37.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6b8344d0804c",
+          "title": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+          "titleZh": "美国司法部长：目前没有证据显示英伟达及黄仁勋涉嫌犯罪",
+          "url": "https://wallstreetcn.com/articles/3787473",
+          "summary": "美国司法部长Todd Blanche当地时间12月6日表示，司法部目前没有证据表明英伟达或其首席执行官黄仁勋涉嫌犯罪。这是美国司法部方面首次就这一问题作出明确表态，此前相关说法主要来自特朗普、副总统万斯以及国会听证场合。 据彭博7日报道，Blanche是在ABC《This Week》节目中作出上述表述的。他同时表示，司法部正在对多家可能违反美国出口管制法律的…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-07T03:03:21.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "b375905727a5",
+          "title": "The Case for AI Systems Engineering",
+          "titleZh": "The Case for AI Systems Engineering",
+          "url": "https://latent.space/p/aisys/",
+          "summary": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026 . It’s been 3.5 years since the Rise of the AI Engineer , and, one million AI Engineers later , I confess that I’ve …",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-06T21:52:58.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fdf4e9005050",
+          "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "titleZh": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+          "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+          "summary": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, runni…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-06T21:40:29.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "64a08b919c41",
+          "title": "The New York Times’ retention play",
+          "titleZh": "The New York Times’ retention play",
+          "url": "https://www.semafor.com/article/12/06/2026/new-york-times-retention-play",
+          "summary": "The New York Times has made itself a player in video journalism — and now it’s scrambling to keep its talent from going to TV. On Tuesday, the paper hosted an intimate gathering of…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-07T01:18:51.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5b08e4c2e0e4",
+          "title": "The right's favorite therapist says he didn't use AI to write columns. Media outlets are taking his word for it.",
+          "titleZh": "The right's favorite therapist says he didn't use AI to write columns. Media outlets are taking his word for it.",
+          "url": "https://www.semafor.com/article/12/06/2026/the-rights-favorite-therapist-says-he-didnt-use-ai-to-write-columns-media-outlets-are-taking-his-word-for-it",
+          "summary": "The Scoop The New York Times reported earlier this year that in dozens of tests of Pangram, “the detector never failed at distinguishing slop from human writing.” But the paper, as…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-07T02:54:05.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f99139b59395",
+          "title": "Survey finds conspiracy thinking widespread in America",
+          "titleZh": "Survey finds conspiracy thinking widespread in America",
+          "url": "https://www.semafor.com/article/12/06/2026/survey-finds-conspiracy-thinking-widespread-in-america",
+          "summary": "Half of US adults think that the official version of major news events is usually a cover story for what really happened, according to new surveys from Echelon Research and data fi…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-07T01:18:23.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "35c443502c6b",
+          "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "titleZh": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+          "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+          "summary": "Article URL: https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi Comments URL: https://news.ycombinator.com/item?id=50787332 Points: 515 # Comments: 30…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-06T20:21:36.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "63df706f902f",
+          "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "titleZh": "Claude now burns your own tokens preparing bug reports for Anthropic",
+          "url": "https://twitter.com/game00dev/status/2129709935953076495",
+          "summary": "Article URL: https://twitter.com/game00dev/status/2129709935953076495 Comments URL: https://news.ycombinator.com/item?id=50788769 Points: 202 # Comments: 50",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-06T22:53:09.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "67a1331fcd44",
+          "title": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+          "titleZh": "体量直逼 ET7！全新 ET5T 越级归来，旅行车正在成为主流",
+          "url": "https://www.ifanr.com/1699139?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "还是有很多人喜欢小一点的车。 11 月下旬的用户活动上，蔚来创始人李斌用这句话，解释了为什么 ET5 轿车与 EC6 在明年没有改款计划。 而在另一边，早已跑出独立产品 IP 的全新 ET5T，却迎来了新一代的跃级升级，李斌在谈及新车时直言： ET5T 有着个人兼顾小家庭的产品定位，适当增大的尺寸能够更好地满足这部分用户的需求。 在最近密集曝光的全新 ET5…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-07T02:51:15.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "4f413a505bf2",
+          "title": "迟到的FSD，还能搅动中国汽车市场吗？",
+          "titleZh": "迟到的FSD，还能搅动中国汽车市场吗？",
+          "url": "https://www.huxiu.com/article/4911379.html?f=rss",
+          "summary": "本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳 技术仍有优势，商业窗口已变。 定焦One（dingjiaoone）原创 等了两年多，特斯拉FSD在中国市场终于有了新的进展。 12月4日晚间，特斯拉开始向中国大陆车主分批推送新版辅助驾驶功能，首批覆盖Model 3、Model Y、Model S和Model X四个车系的10个车型版本，仅…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T00:54:48.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8231026.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b4509ce06fda",
+          "title": "告别星巴克，中年人挤进自习室",
+          "titleZh": "告别星巴克，中年人挤进自习室",
+          "url": "https://www.huxiu.com/article/4911340.html?f=rss",
+          "summary": "本文来自微信公众号：表外表里，作者：陈梓洁，编辑：杨静，题图来自：视觉中国 菜菜软磨硬泡，终于从父母那里拿了两万元积蓄，在老家县城开了家自习室。 那是两年前，她回老家备考，找遍整个县城，发现在大城市“一座难求”的自习室，县里竟然一家都没有。身边不少返乡备考的同学，都在苦苦寻求一个安静的学习环境。 捕捉到机会，菜菜考研上岸后，立刻拉来家里投资，短短几周时间就把…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-06T23:15:15.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8230896.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ba1be5d92f6f",
+          "title": "AI时代的小国命运，形势比想象更严峻",
+          "titleZh": "AI时代的小国命运，形势比想象更严峻",
+          "url": "https://www.huxiu.com/article/4911432.html?f=rss",
+          "summary": "本文来自微信公众号： 冰川思享号 ，作者：职场黄皮书 小国在经济、政治上，从来受制于大国。但似乎没有哪一项技术，像AI这样让小国受制得如此彻底。 最近看到一则消息： 南非总统西里尔·拉马福萨：“我们拒绝被甩在后面，也拒绝沦为消费者。我们希望跻身人工智能开发者的行列。”该国正投入570万美元，以与美国和中国竞争。 这条消息来自南非科技媒体及南非政府新闻署的报道…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T03:26:57.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "88974f8b947a",
+          "title": "B站成为“童站”之后，最流行的事情是互相指责对方“够童”",
+          "titleZh": "B站成为“童站”之后，最流行的事情是互相指责对方“够童”",
+          "url": "https://www.huxiu.com/article/4911422.html?f=rss",
+          "summary": "本文来自微信公众号：3DM游戏网，作者：子鲤，题图来自：视觉中国 “童”，《新华字典》中对这个字最核心的含义解释是“小孩子、未成年的”，属于标准的中性字。 不过，你可能不知道的是，在古人口中，“童”很多时候其实是个贬义词，意为“愚昧、浅陋”。比如出自《易经·观卦》里的“童观”一词，代表见解幼稚浅薄；出自《国语·晋语四》的“童昏”一词，被用来指代一个人愚昧无知…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T03:25:42.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b189908ce625",
+          "title": "GTA6大卖，游戏公司还敢冒险吗？",
+          "titleZh": "GTA6大卖，游戏公司还敢冒险吗？",
+          "url": "https://www.huxiu.com/article/4911430.html?f=rss",
+          "summary": "本文来自微信公众号： 经济观察网 ，作者：艾凌馨 《侠盗猎车手6》（GTA6）创商业神话背后，是超过八年的开发周期和十亿美元级别的成本估算。当一款游戏的投入达到如此规模，还有多少公司玩得起超级大作？ 等待了13年，《侠盗猎车手6》（GTA6）终于在11月19日正式发售。发行商Take-Two公布的估算显示，游戏首日全球零售销售额达到37.9亿美元，创下了娱乐…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T03:21:43.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-07T03:45:22.491Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-07T03:45:22.491Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-07T03:45:22.491Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "d1465158fd17",
+          "title": "China sends mice into orbit for world-first wireless brain experiment",
+          "titleZh": "China sends mice into orbit for world-first wireless brain experiment",
+          "url": "https://www.scmp.com/news/china/science/article/3377020/china-sends-mice-orbit-world-first-wireless-brain-experiment",
+          "summary": "China has sent four mice into orbit – two carrying wireless brain implants – in what researchers describe as the world’s first experiment to record brain activity wirelessly from a…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-07T03:00:10.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8ec0ea076804",
+          "title": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
+          "titleZh": "Ex-public security official Meng Qingfeng, who led Operation Fox Hunt, under investigation",
+          "url": "https://www.scmp.com/news/china/politics/article/3377050/ex-public-security-official-meng-qingfeng-who-led-operation-fox-hunt-under-investigation",
+          "summary": "Meng Qingfeng, a former vice-minister of public security who oversaw Beijing’s campaign to track down fugitive officials, is under investigation for suspected “serious violations o…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-07T01:32:35.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b25881a39c80",
+          "title": "Diehard desert lichen gene boosts wheat yield by one-third in western China trial",
+          "titleZh": "Diehard desert lichen gene boosts wheat yield by one-third in western China trial",
+          "url": "https://www.scmp.com/news/china/science/article/3376642/diehard-desert-lichen-gene-boosts-wheat-yield-one-third-western-china-trial",
+          "summary": "It can survive the scorching heat of the Gobi Desert, the freezing wastelands of Antarctica and temperatures as low as minus 196 degrees Celsius (minus 320.8 degrees Fahrenheit). N…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-07T01:00:17.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "395e3a4586c8",
+          "title": "A good shake makes bubbles unpoppable, engineers discover",
+          "titleZh": "A good shake makes bubbles unpoppable, engineers discover",
+          "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+          "summary": "Bubbles made of water and other liquids can last for days—even when poked and prodded",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-07T03:45:24.775Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b3d6e0a02301",
+          "title": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+          "titleZh": "Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome",
+          "url": "https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome",
+          "summary": "Move to create more coherent approach to European R&D should have gone further, some researchers say",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-07T03:45:24.775Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8cf112a0bda2",
+          "title": "Ancient islanders ferried wallabies across the open sea",
+          "titleZh": "Ancient islanders ferried wallabies across the open sea",
+          "url": "https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea",
+          "summary": "Animals may have been packed onboard as a “living pantry” 42,000 years ago",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-07T03:45:24.775Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "311d2791a2b3",
+          "title": "The migration pattern that turns rollback into a config change, not a fire drill",
+          "titleZh": "The migration pattern that turns rollback into a config change, not a fire drill",
+          "url": "https://thenewstack.io/compute-pointer-migration-rollback/",
+          "summary": "Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number &mdash; how long it takes to get back to a working state, and how many peopl…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-06T16:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9274465c0ac8",
+          "title": "Try again, please: Why coding agents should go back and check their work.",
+          "titleZh": "Try again, please: Why coding agents should go back and check their work.",
+          "url": "https://thenewstack.io/coding-agents-try-again/",
+          "summary": "If at first you don’t succeed, try, try again . It&rsquo;s a saying so old that nobody is quite sure who said it first, although it was popularized in Edward Hickson’s “ Moral Song…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-06T16:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "dd2f60b478d1",
+          "title": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
+          "titleZh": "Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up",
+          "url": "https://thenewstack.io/camille-fournier-system-context/",
+          "summary": "Camille Fournier, author of The Manager&rsquo;s Path and Platform Engineering , opened her Monster Scale Summit keynote earlier this year with a rule from the architect Eliel Saari…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-06T15:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ee65563ac047",
+          "title": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "titleZh": "AWS re:Invent 2026: AI Agents, Infrastructure and Databases among the Highlights",
+          "url": "https://www.infoq.com/news/2026/12/aws-reinvent-2026-highlights/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "The 2026 edition of AWS re:Invent took place in Las Vegas from November 30 to December 4. Artificial intelligence featured prominently in the announcements, with AWS introducing ne…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-06T20:07:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.7,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 33,
+    "itemsPublished": 32,
+    "itemsFiltered": 1,
+    "sourcesOk": 84,
+    "sourcesFailed": 11,
+    "totalReadMinutes": 74,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
