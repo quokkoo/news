@@ -1,0 +1,1298 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T07:51:09.197Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 42 条，覆盖 宏观经济与资本市场、深度长文与思考、前沿科技与 AI 产业、商业模式与行业深度等 11 个领域，全部读完约需 81 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "d50150d91658",
+        "reason": "欧洲央行公告，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "d50150d91658",
+          "title": "Philip R. Lane: Interview with Le Monde",
+          "titleZh": "Philip R. Lane: Interview with Le Monde",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+          "summary": "Interview with Philip R. Lane, Member of the Executive Board of the ECB, conducted by Eric Albert on 5 December 2026 8 December 2026 Growth in the eurozone is expected to be around…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-08T07:30:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a401cabde413",
+          "title": "【风口研报】DeepSeek再出手布局!产业消息催化不断 人形机器人有望迎商业化拐点",
+          "titleZh": "【风口研报】DeepSeek再出手布局!产业消息催化不断 人形机器人有望迎商业化拐点",
+          "url": "https://stock.eastmoney.com/news/1405,202612083950006831.html",
+          "summary": "A股三大指数今日集体上涨，截止收盘，沪指涨1.08%，收报3639.59点；深证成指涨1.59%，收报10768.18点；创业板指涨1.51%，收报2335.84点。沪深京三市成交额15687亿，较上一交易日缩量165亿。行业板块大部分上涨，航天装备、贵金属、机器人、半导体板块涨幅居前，仅有白酒、银行、核力发电板块下跌。个股方面，上涨股票数量超过5200只，…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-08T07:15:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c986087da9bd",
+          "title": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
+          "titleZh": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
+          "url": "https://stock.eastmoney.com/news/11228,202612083949998194.html",
+          "summary": "对于过去两个交易日市值剧烈蒸发、股价累计重挫逾13%的英伟达而言，眼下正陷入一场前所未有的“生死时速”。 据知名海外科技媒体Semafor援引知情人士披露，英伟达财务团队目前仍在加班加点赶制上周五推迟披露的10-Q季报，并预计将于美东时间周三敲定递交。 之所以迫切要卡在这一天，逻辑并不难理解——各公司只能申请一次为期5天的延期来提交季度申报文件，逾期则属于违…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-08T07:01:36.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "743eb02d64a9",
+          "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+          "titleZh": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+          "url": "https://finance.eastmoney.com/news/1345,202612083949996979.html",
+          "summary": "A股三大指数今日集体上涨，截止收盘，沪指涨1.08%，收报3639.59点；深证成指涨1.59%，收报10768.18点；创业板指涨1.51%，收报2335.84点。沪深京三市成交额15687亿，较上一交易日缩量165亿。 行业板块大部分上涨，航天装备、贵金属、机器人、半导体板块涨幅居前，仅有白酒、银行、核力发电板块下跌。 个股方面，上涨股票数量超过5200…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-08T07:00:55.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f15224b5b947",
+          "title": "一个月三次部署！五大基金公司详解稳市新信号",
+          "titleZh": "一个月三次部署！五大基金公司详解稳市新信号",
+          "url": "https://stock.eastmoney.com/news/11215,202612083949981440.html",
+          "summary": "12月7日，中共中央政治局召开会议，对明年宏观政策、扩大内需、科技创新、房地产及资本市场等作出系统部署，一系列新表述、新变化引发市场高度关注。 尤其值得关注的是，继11月两次国务院常务会议对资本市场稳市机制进行部署后，此次政治局会议明确提出“完善资本市场稳市机制，促进资本市场平稳健康发展”，将稳市机制纳入明年经济工作部署。 在多家基金公司看来，此次会议释放出…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-08T06:26:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "47a8e637ee6a",
+          "title": "特斯拉上海工厂将由上汽接手？特斯拉中国内部人士予以否认",
+          "titleZh": "特斯拉上海工厂将由上汽接手？特斯拉中国内部人士予以否认",
+          "url": "https://finance.eastmoney.com/news/11262,202612083949971812.html",
+          "summary": "近日，社交媒体再度流传特斯拉拟出售上海工厂部分资产的消息，并称潜在接手方为上汽集团。12月8日，特斯拉中国一位内部人士向新黄河大鱼财经记者否认了上述消息。这并非特斯拉首次回应出售中国业务的传闻。 今年7月31日，有媒体报道称，特斯拉考虑出售中国业务，为未来与SpaceX的潜在合并铺路。彼时，特斯拉中国方面向新黄河大鱼财经记者回应，出售中国业务为不实消息。同日…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-08T06:09:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "f0493c949fb5",
+          "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+          "titleZh": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+          "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+          "summary": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year. On our best-papers episode with alphaXiv , we asked ev…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-08T04:26:52.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "24d9343b7752",
+          "title": "RSI's human factors",
+          "titleZh": "RSI's human factors",
+          "url": "https://www.interconnects.ai/p/rsis-human-factors",
+          "summary": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks pag…",
+          "whyItMatters": "",
+          "sourceName": "Interconnects",
+          "publishedAt": "2026-12-07T22:01:39.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "126e4f0e92bc",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "titleZh": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "url": "https://simonwillison.net/2026/Dec/7/llm/",
+          "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other pro…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-07T23:57:32.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9c4898d6927f",
+          "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+          "titleZh": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+          "url": "https://latent.space/p/multiply/",
+          "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-07T22:44:03.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f6f2f00dcd36",
+          "title": "A web app for running live transcription through Cohere Transcribe 2",
+          "titleZh": "A web app for running live transcription through Cohere Transcribe 2",
+          "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+          "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Cl…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-07T21:46:56.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.05,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "45147e8dfd5d",
+          "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "titleZh": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
+          "url": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
+          "summary": "NASA released the first seven images from the new Nancy Grace Roman Space Telescope on Monday, showcasing the observatory's unique combination of deep imaging and wide angle viewin…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-08T02:25:21.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bd6ca00307fd",
+          "title": "Post-quantum SSH on the Hub",
+          "titleZh": "Post-quantum SSH on the Hub",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "Hugging Face",
+          "publishedAt": "2026-12-08T00:00:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "feb03ee1a7dd",
+          "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "titleZh": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "summary": "Article URL: https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/ Comments URL: https://news.ycombinator.com/item?id=508…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-08T01:43:08.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "889cc0aee1e4",
+          "title": "一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市",
+          "titleZh": "一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市",
+          "url": "https://www.huxiu.com/article/4911737.html?f=rss",
+          "summary": "本文来自微信公众号： 投融湾智库 ，作者：投融产业官，原文标题：《一年造 91 艘船，新接的订单比造完的还多出七成，这是个县级市》 三艘LNG双燃料动力船，同一天从靖江的长江边出海。其中一艘长399.9米、能装2.4万个标准集装箱，拖它的编队排开740米长、82米宽，过江阴大桥的时候，江豚从船队激起的浪里跃出来。 这是2026年前十个月里发生的事。这十个月，…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-08T03:20:24.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8232546.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5fba09b71aac",
+          "title": "被Claude封号逼疯的中国人，已经飞去非洲农村收账号了",
+          "titleZh": "被Claude封号逼疯的中国人，已经飞去非洲农村收账号了",
+          "url": "https://www.huxiu.com/article/4911733.html?f=rss",
+          "summary": "本文来自微信公众号： 跳海大院 ，作者：院办Tree “凌晨三点，在非洲布隆迪的原始部落，一位从没上过学的五十多岁大妈，在AI智能体Claude Code上写了三行代码，还敲了几十个简体中文页面，并消耗了500万Token。” 与此同时，位于旧金山的Claude母公司Anthropic的工作人员，在后台看到了非洲大妈的这番操作，陷入了沉思：传说中的瓦坎达难道…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-08T03:10:18.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "cnBeta",
+              "url": "https://www.cnbeta.com.tw/articles/tech/1589858.htm"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2753d3390cca",
+          "title": "物理AI第一章，为什么是智驾？",
+          "titleZh": "物理AI第一章，为什么是智驾？",
+          "url": "https://www.huxiu.com/article/4911666.html?f=rss",
+          "summary": "本文来自微信公众号： 锦缎 ，作者：海星 物理AI是今年最炙手可热的概念之一。 有多热？仅国内市场，上半年具身智能赛道的融资额就接近1000亿元，已经超过了2025年全年；百亿估值的独角兽，从3家膨胀到至少22家。 但真正同时做到\"大脑+本体\"一体化、还跑出规模化商业场景的玩家，几乎只有一类：智能驾驶。 智能驾驶是产业公认第一个规模落地的场景，世界模型、端到…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T23:59:26.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8232555.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6ae88c028bda",
+          "title": "i人吃出万亿级“一人食”",
+          "titleZh": "i人吃出万亿级“一人食”",
+          "url": "https://www.huxiu.com/article/4911665.html?f=rss",
+          "summary": "本文来自微信公众号： 斑马消费 ，作者：陈碧婷 12月7日，袁记食品在港交所敲钟，实现了2026年港股内地餐饮企业IPO“0的突破”。4773家门店，上市首日锁定32.73亿港元市值。 袁记卖的东西很常见：饺子、云吞、生面。堂食和外带在同一间店里，顾客坐下吃一碗馄饨，还顺手买一袋回家。这可能就是很多单身族的日常生活。 随着一人户家庭的增多，人与人之间的线下社…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-07T23:57:04.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8232171.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7707d7b8b36a",
+          "title": "“中国羽绒服之王”，盯上了夏天的生意",
+          "titleZh": "“中国羽绒服之王”，盯上了夏天的生意",
+          "url": "https://www.huxiu.com/article/4911814.html?f=rss",
+          "summary": "本文来自微信公众号： 金角财经 ，作者：麦麦颖 波司登也想学安踏。 11月30日，上海市市场监管局经营者集中公示栏披露，波司登创始人高德康及其关联实体，拟收购运动品牌乐卡克（Le Coq Sportif）中国运营主体的55%股权。 交易完成后，高德康方面将与日本运动服饰巨头迪桑特公司（下称“日本迪桑特”）分别持有55%和45%的股权，共同掌控乐卡克的中国业务…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-08T07:42:10.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-08T07:50:54.376Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-08T07:50:54.376Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-08T07:50:54.376Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "55dc13e40cbb",
+          "title": "Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging",
+          "titleZh": "Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging",
+          "url": "https://www.semiconductor-digest.com/fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging/?utm_source=rss&utm_medium=rss&utm_campaign=fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging",
+          "summary": "FUJIFILM Corporation has begun producing samples of film-type photosensitive polyimide for advanced semiconductor packaging, a new addition to its ZEMATES lineup of photosensitive …",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-07T17:40:29.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9c529be293ec",
+          "title": "Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India",
+          "titleZh": "Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India",
+          "url": "https://www.semiconductor-digest.com/palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india/?utm_source=rss&utm_medium=rss&utm_campaign=palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india",
+          "summary": "Palomino Laboratories, Inc., an artificial intelligence (AI) interconnect technology company, today announced the opening of two new design centers: the Company’s Silicon Valley De…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-07T17:36:30.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d3d34f1ec41c",
+          "title": "Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography",
+          "titleZh": "Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography",
+          "url": "https://www.semiconductor-digest.com/deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography/?utm_source=rss&utm_medium=rss&utm_campaign=deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography",
+          "summary": "Deca Technologies Inc. (Deca), a U.S.-based provider of advanced packaging technology to the semiconductor industry, has signed a memorandum of understanding (MOU) with Nikon Corpo…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-07T17:26:50.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "00d8185b6c76",
+          "title": "Advantest Introduces Edge AI Platform for Semiconductor Test Operations",
+          "titleZh": "Advantest Introduces Edge AI Platform for Semiconductor Test Operations",
+          "url": "https://www.semiconductor-digest.com/advantest-introduces-edge-ai-platform-for-semiconductor-test-operations/?utm_source=rss&utm_medium=rss&utm_campaign=advantest-introduces-edge-ai-platform-for-semiconductor-test-operations",
+          "summary": "Semiconductor test equipment supplier Advantest Corporation today announced the next-generation ACS Edge 4.0—AI-Powered Edge, a core component of the Advantest Cloud Solutions Real…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-07T17:22:15.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "341017ec4122",
+          "title": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+          "titleZh": "Sea level rise: At least one-third of land on tropical atolls to ‘become unsafe’ by 2100",
+          "url": "https://www.carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+          "summary": "Print article Share More than one-third of “currently safe” land on atolls – low-lying, tropical islands ringed by coral reefs – could be flooded or permanently inundated by the ce…",
+          "whyItMatters": "",
+          "sourceName": "Carbon Brief",
+          "publishedAt": "2026-12-07T20:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "078014e9f971",
+          "title": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+          "titleZh": "Q&A: How the IPCC narrowly avoided a financial ‘precipice’ – and what happens next",
+          "url": "https://www.carbonbrief.org/qa-how-the-ipcc-narrowly-avoided-a-financial-precipice-and-what-happens-next",
+          "summary": "Print article Share Article Contents Expand menu Close Why was the meeting online? Why was the AR7 timeline discussion deferred? What was agreed – and not agreed – for the IPCC’s b…",
+          "whyItMatters": "",
+          "sourceName": "Carbon Brief",
+          "publishedAt": "2026-12-07T17:30:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.05,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "c329ec8eb495",
+          "title": "Findings upend long-held ideas about how brain’s key gateway works",
+          "titleZh": "Findings upend long-held ideas about how brain’s key gateway works",
+          "url": "https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works",
+          "summary": "Studies reveal new rules for penetrating the blood-brain barrier, suggesting better ways to deliver therapies",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-08T07:50:57.022Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "82eb9da13bd5",
+          "title": "NASA’s Roman telescope reveals its first sweeping views",
+          "titleZh": "NASA’s Roman telescope reveals its first sweeping views",
+          "url": "https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views",
+          "summary": "The survey observatory will map vast stretches of the sky and hunt for tens of thousands of planets",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-08T07:50:57.022Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "395e3a4586c8",
+          "title": "A good shake makes bubbles unpoppable, engineers discover",
+          "titleZh": "A good shake makes bubbles unpoppable, engineers discover",
+          "url": "https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover",
+          "summary": "Bubbles made of water and other liquids can last for days—even when poked and prodded",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-08T07:50:57.022Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "b7891ecc6c04",
+          "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "titleZh": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "summary": "An hour-long coding task can take hundreds of model calls. Most of them are routine: read a file, run a test, fix an import. A few decide whether the task succeeds. Send every call…",
+          "whyItMatters": "",
+          "sourceName": "GitHub Blog",
+          "publishedAt": "2026-12-07T16:54:29.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c4f4f57a3e8b",
+          "title": "Devin is no longer just a coding agent — now it hacks software, too",
+          "titleZh": "Devin is no longer just a coding agent — now it hacks software, too",
+          "url": "https://thenewstack.io/cognition-devin-red-teaming/",
+          "summary": "Cognition on Monday launched Devin Red Teaming, a managed penetration testing service that uses swarms of autonomous coding agents to find and fix security vulnerabilities in live …",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-07T21:27:59.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f19e2bbb5ec2",
+          "title": "Your AI search pilot worked. Elastic asks what it will cost to keep it running.",
+          "titleZh": "Your AI search pilot worked. Elastic asks what it will cost to keep it running.",
+          "url": "https://thenewstack.io/ai-search-production-costs/",
+          "summary": "For an enterprise moving AI search from pilot to production, retrieval quality is only part of the decision. While a standalone vector database may return good results quickly when…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-07T19:54:17.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "57157c2625ae",
+          "title": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+          "titleZh": "Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits",
+          "url": "https://thenewstack.io/amodei-frontier-ai-legislation/",
+          "summary": "Anthropic CEO Dario Amodei is taking responsibility for mistakes in his company&rsquo;s leaked federal AI legislative proposal , conceding in a lengthy post on X early Monday that …",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-07T18:59:44.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "consumer",
+      "name": "消费、出海与品牌",
+      "description": "消费趋势迁移、跨境电商与独立站、SHEIN/TikTok/Temu 生态、新兴市场机会。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#c2410c",
+        "dark": "#fdba74"
+      },
+      "items": [
+        {
+          "id": "d981a9082227",
+          "title": "AI materials startup Kairos Materials raises nearly $100 million in Pre-A funding",
+          "titleZh": "AI materials startup Kairos Materials raises nearly $100 million in Pre-A funding",
+          "url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+          "summary": "Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund. Participants include funds…",
+          "whyItMatters": "",
+          "sourceName": "TechNode",
+          "publishedAt": "2026-12-08T06:15:53.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "cc3608f957b6",
+          "title": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+          "titleZh": "MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs",
+          "url": "https://technode.com/2026/12/08/minimax-open-sources-mflashkv-shifting-ai-inference-cache-from-hbm-to-ssds/",
+          "summary": "MiniMax has open-sourced MFlashKV, an infrastructure component used by its M4 model to store long-context inference data on SSDs rather than keeping the entire cache in expensive h…",
+          "whyItMatters": "",
+          "sourceName": "TechNode",
+          "publishedAt": "2026-12-08T06:15:48.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ce46eace250a",
+          "title": "Alibaba launches HappyWan video model with 45-second generation and 70 reference inputs",
+          "titleZh": "Alibaba launches HappyWan video model with 45-second generation and 70 reference inputs",
+          "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+          "summary": "Alibaba has launched HappyWan, a video generation model that produces clips up to 45 seconds long in a single pass, with dialogue, music and sound effects generated alongside the v…",
+          "whyItMatters": "",
+          "sourceName": "TechNode",
+          "publishedAt": "2026-12-08T06:15:45.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "crypto",
+      "name": "加密与金融科技",
+      "description": "稳定币与支付基础设施、RWA、ETF 与机构资金流、监管框架、链上数据异动。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        4
+      ],
+      "accent": {
+        "light": "#a16207",
+        "dark": "#fde047"
+      },
+      "items": [
+        {
+          "id": "83c1e01f15ec",
+          "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+          "titleZh": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-08T07:38:25.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f0bf7a37022b",
+          "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+          "titleZh": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+          "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-08T05:40:00.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "06474f46e93f",
+          "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+          "titleZh": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+          "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "The Block",
+          "publishedAt": "2026-12-08T05:13:03.000Z",
+          "topic": "crypto",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "d50150d91658",
+    "4639984632fb",
+    "f11db37935cd"
+  ],
+  "stats": {
+    "itemsConsidered": 42,
+    "itemsPublished": 41,
+    "itemsFiltered": 1,
+    "sourcesOk": 81,
+    "sourcesFailed": 14,
+    "totalReadMinutes": 80,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
