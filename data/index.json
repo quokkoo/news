@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-10T10:43:47.147Z",
+  "updatedAt": "2026-12-11T11:45:04.843Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "itemCount": 42,
+      "topPickTitles": [
+        "Four not-quite-breakthroughs that will shape 2027",
+        "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "Superlinear Returns"
+      ],
+      "degradedMode": true
+    },
     {
       "date": "2026-12-10",
       "itemCount": 40,
