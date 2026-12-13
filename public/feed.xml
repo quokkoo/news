@@ -6,201 +6,201 @@
     <atom:link href="https://quokkoo.github.io/news/feed.xml" rel="self" type="application/rss+xml" />
     <description>每天早上 7 点前更新：从几百条资讯里挑出真正值得读的，并告诉你为什么值得读、该花多久读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:57:22 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 09:45:22 GMT</lastBuildDate>
     <item>
-      <title>【2026-12-12 今日导读】</title>
+      <title>【2026-12-13 今日导读】</title>
       <link>https://quokkoo.github.io/news/</link>
-      <guid isPermaLink="false">brief-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:22 GMT</pubDate>
-      <description>本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 34 条，覆盖 深度长文与思考、前沿科技与 AI 产业、宏观经济与资本市场、商业模式与行业深度等 8 个领域，全部读完约需 71 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。</description>
+      <guid isPermaLink="false">brief-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 09:45:22 GMT</pubDate>
+      <description>本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 31 条，覆盖 深度长文与思考、商业模式与行业深度、宏观经济与资本市场、前沿科技与 AI 产业等 7 个领域，全部读完约需 65 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。</description>
     </item>
     <item>
-      <title>周末刷屏！Claude的老板不问Claude，重大决策先问一匹马</title>
-      <link>https://wallstreetcn.com/articles/3787959</link>
-      <guid isPermaLink="false">ecd33bf2ab81</guid>
-      <pubDate>Sat, 12 Dec 2026 11:38:07 GMT</pubDate>
+      <title>“买下”华盛顿！前白宫“AI沙皇”：Anthropic是最危险的公司</title>
+      <link>https://wallstreetcn.com/articles/3787977</link>
+      <guid isPermaLink="false">9c00cc98bbd6</guid>
+      <pubDate>Sun, 13 Dec 2026 06:45:27 GMT</pubDate>
       <category>宏观经济与资本市场</category>
-      <description>当全球最受关注的AI公司CEO，面对重大决策时选择向一匹马征求意见，事情就变得有趣起来了。 如果你是一家全球顶级AI公司的CEO，手里掌握着当今最先进的大模型之一，身边聚集着世界上最聪明的一批工程师和科学家，那么遇到重大决策时，你会找谁商量？ Claude？公司的顶级研究员？董事会？还是华尔街的投资人？ Anthropic CEO Dario Amodei给…
+      <description>围绕人工智能监管主导权的博弈正演变为一场激烈的华盛顿游说战。前白宫人工智能与加密货币专员David Sacks日前公开指责AI巨头Anthropic正通过巨额资金进行“监管俘获”，试图利用严苛的合规门槛打压竞争对手与开源生态。 在最新一期All-In播客中，现任总统科学技术顾问委员会联合主席的David Sacks表示，Anthropic首席执行官Dario…
 
 来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
     </item>
     <item>
-      <title>今年AI领域的两大“核心变化”：Agent“真正跑通”与资本开支“爆表”</title>
-      <link>https://wallstreetcn.com/articles/3787961</link>
-      <guid isPermaLink="false">2c8ceda2c02d</guid>
-      <pubDate>Sat, 12 Dec 2026 11:24:23 GMT</pubDate>
+      <title>AI退潮后资金挤爆“Cloud 9”！美银Hartnett：“美股最后的避风港”将是最佳做空对象</title>
+      <link>https://wallstreetcn.com/articles/3787973</link>
+      <guid isPermaLink="false">49b534578d81</guid>
+      <pubDate>Sun, 13 Dec 2026 03:22:05 GMT</pubDate>
       <category>宏观经济与资本市场</category>
-      <description>AI行业正在从技术能力的快速提升，走向商业价值的兑现。Agent编程的突破让AI开始真正参与复杂工作，而巨额基础设施投入也让行业不得不面对一个更现实的问题：钱投进去之后，究竟能赚回来多少？ 知名科技分析师Benedict Evans在2026年12月11日播出的a16z Show节目中指出，今年AI行业出现了两个重要变化：一是Agent编程取得突破，AI不再…
+      <description>美股年内回报已经落后于现金，资金正高度拥挤在九只大盘避险股中。美国银行首席投资策略师Michael Hartnett在最新周报中发出警告：市场对经济“硬着陆”风险定价不足，一旦机构被迫减股买债，这些撑起大盘的避险蓝筹将成为最佳做空标的。 这已经是 Hartnett 在《Flow Show》周报里连续第九期维持&quot;避险&quot;立场。本期报告题为《Off Cloud 9…
 
 来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
     </item>
     <item>
-      <title>特朗普签署备忘录：联邦机构须一年内替换老旧系统，网络安全政策全面升级</title>
-      <link>https://wallstreetcn.com/articles/3787960</link>
-      <guid isPermaLink="false">c8d5ece801db</guid>
-      <pubDate>Sat, 12 Dec 2026 10:24:13 GMT</pubDate>
+      <title>下周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报</title>
+      <link>https://wallstreetcn.com/articles/3787880</link>
+      <guid isPermaLink="false">9f81a32294b9</guid>
+      <pubDate>Sun, 13 Dec 2026 02:38:11 GMT</pubDate>
       <category>宏观经济与资本市场</category>
-      <description>美国总统特朗普签署第19号国家安全总统备忘录（NSPM-19），要求联邦民用机构在12个月内移除或替换过时系统，并全面运用人工智能强化网络防御，标志着特朗普政府在AI驱动的网络威胁背景下推出迄今最系统性的联邦网络安全政策框架。 备忘录于12月12日（当地时间11日）生效，核心措施包括要求各机构在30至180天内分阶段完成系统盘点、风险评估与漏洞修复，并将联邦…
+      <description>12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： G20峰会开幕。14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲…
 
 来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
     </item>
     <item>
-      <title>网络安全成年度最强主题！美股“网安三巨头”股价全部翻倍</title>
-      <link>https://wallstreetcn.com/articles/3787957</link>
-      <guid isPermaLink="false">89a3fdaad0ea</guid>
-      <pubDate>Sat, 12 Dec 2026 10:27:50 GMT</pubDate>
+      <title>资深央行记者：压不住通胀，美联储可能扼杀美国经济</title>
+      <link>https://wallstreetcn.com/articles/3787971</link>
+      <guid isPermaLink="false">98b37af4eba0</guid>
+      <pubDate>Sun, 13 Dec 2026 01:46:49 GMT</pubDate>
       <category>宏观经济与资本市场</category>
-      <description>AI正在制造新的安全威胁，也为网络安全行业带来一轮投资热潮。 12月12日，据英国《金融时报》报道，AI工具的普及正在扩大钓鱼攻击规模，由AI驱动的自主攻击也愈发频繁。美国国家安全局本月还警告称，AI公司已取得突破性进展，对现有加密体系构成实质威胁。企业应对新型攻击、迁移至下一代加密标准的需求，正推动网络安全支出持续增长。 这一趋势已反映在股价表现上。以网络…
+      <description>尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是，决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联…
+
+来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
+    </item>
+    <item>
+      <title>抢购罐头、取消航班：美国消费者开始为“新千年虫”做准备</title>
+      <link>https://wallstreetcn.com/articles/3787969</link>
+      <guid isPermaLink="false">9423d179ab83</guid>
+      <pubDate>Sun, 13 Dec 2026 01:12:45 GMT</pubDate>
+      <category>宏观经济与资本市场</category>
+      <description>过去一个月，一连串科技故障促使美国消费者囤积应急物资、更改出行计划。网络攻击和 AI 相关故障已经和飓风、暴风雪一样，成了搅动零售需求的新因素。 11月中旬，微软服务中断，全美航班停飞，摩根大通、人力资源平台 Workday 和美国国家安全局（NSA）等机构的系统接连离线，市场与公众的担忧情绪随之升温。 零售商已经看到了直接的业绩拉动。开市客（Costco）…
 
 来源：华尔街见闻 · 宏观经济与资本市场 · 约 3 分钟</description>
     </item>
     <item>
-      <title>AI是“皇帝的新装”？知名空头查诺斯：会有赢家，但基建狂热或重演互联网泡沫</title>
-      <link>https://wallstreetcn.com/articles/3787949</link>
-      <guid isPermaLink="false">a29461b69b45</guid>
-      <pubDate>Sat, 12 Dec 2026 05:19:37 GMT</pubDate>
+      <title>下周，欧英日一起加息？</title>
+      <link>https://wallstreetcn.com/articles/3787974</link>
+      <guid isPermaLink="false">70eda6695cb9</guid>
+      <pubDate>Sun, 13 Dec 2026 03:02:22 GMT</pubDate>
       <category>宏观经济与资本市场</category>
-      <description>每一轮技术革命都会制造新的财富神话，但真正决定繁荣能否持续的，始终是商业回报，而不是资本投入的规模。 知名做空机构Chanos &amp; Company创始人查诺斯警告，当前AI投资热潮与互联网泡沫时期如出一辙。大规模基础设施建设能否转化为相称的企业盈利，仍是一个悬而未决的问题。他认为，市场已经开始为这场尚未得到充分验证的增长故事付出代价，AI产业链的估值调整也正…
+      <description>下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后，市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 …
 
-来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
+来源：华尔街见闻 · 宏观经济与资本市场 · 约 3 分钟</description>
     </item>
     <item>
-      <title>马斯克：未来两至三年AI智能体Token消耗量将达人类1000倍</title>
-      <link>https://wallstreetcn.com/articles/3787938</link>
-      <guid isPermaLink="false">680f4e58b4f9</guid>
-      <pubDate>Fri, 11 Dec 2026 21:50:19 GMT</pubDate>
-      <category>宏观经济与资本市场</category>
-      <description>AI智能体正在成为AI算力需求增长的主要驱动力。 马斯克于当地时间12月11日在社交平台X上转发风险投资机构Andreessen Horowitz（a16z）的相关数据，并表示：“未来两至三年，智能体使用的Token将是人类的1000倍。” a16z当天发布的分析显示，AI智能体早在今年2月就已超过人类用户，AI智能体目前每周消耗的Token已接近人类用户的…
-
-来源：华尔街见闻 · 宏观经济与资本市场 · 约 4 分钟</description>
-    </item>
-    <item>
-      <title>Introducing GPT‑6.3 Astra</title>
-      <link>https://openai.com/index/introducing-gpt-6-3-astra</link>
-      <guid isPermaLink="false">010e269cc36c</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 GMT</pubDate>
+      <title>datasette-auth-atproto 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
+      <guid isPermaLink="false">2a4f3484363f</guid>
+      <pubDate>Sat, 12 Dec 2026 23:35:39 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator. GPT‑6.3 Astra sets a new frontier across coding, vis…
+      <description>Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today&apos;s advent video . It lets you sign in to any Datasette instance using a Blues…
 
-来源：OpenAI · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Simon Willison · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>[AINews] GPT-6.3 Astra: OpenAI&apos;s 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode</title>
-      <link>https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/</link>
-      <guid isPermaLink="false">f47ddfd0a5ed</guid>
-      <pubDate>Sat, 12 Dec 2026 04:30:34 GMT</pubDate>
+      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
+      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
+      <guid isPermaLink="false">419295d7f622</guid>
+      <pubDate>Sat, 12 Dec 2026 23:54:53 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Today’s model launch came a bit late, but the timing was perfect: With the very mixed reviews of GPT 6.2 last month , and Neon taking significant market share , OpenAI was due for …
+      <description>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, w…
 
-来源：Latent Space · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Simon Willison · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Astronaut, others&apos; letters to Arthur C. Clarke need your help digitizing</title>
-      <link>https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/</link>
-      <guid isPermaLink="false">af2ee6f74846</guid>
-      <pubDate>Sat, 12 Dec 2026 11:00:57 GMT</pubDate>
+      <title>The extended Riemann hypothesis</title>
+      <link>https://math.mit.edu/~drew/erh/</link>
+      <guid isPermaLink="false">44438133677c</guid>
+      <pubDate>Sat, 12 Dec 2026 22:48:46 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Alan Bean was living out the life that previously only visionaries like Arthur C. Clarke wrote about. So it only makes sense that when the fourth person to walk on the Moon and the…
+      <description>Article URL: https://math.mit.edu/~drew/erh/ Comments URL: https://news.ycombinator.com/item?id=50870672 Points: 364 # Comments: 187
 
-来源：Ars Technica · 前沿科技与 AI 产业 · 约 1 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>[AINews] TRACE Act tracks Open Weights Downloads</title>
-      <link>https://latent.space/p/ainews-template-substack-style-02ee96225573512b/</link>
-      <guid isPermaLink="false">ec04069b9bef</guid>
-      <pubDate>Sat, 12 Dec 2026 01:57:00 GMT</pubDate>
+      <title>I found re-used images in Alzheimer&apos;s papers</title>
+      <link>https://science.caseyhandmer.com/alzheimers/</link>
+      <guid isPermaLink="false">f6a67225c692</guid>
+      <pubDate>Sat, 12 Dec 2026 21:44:48 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wedn…
+      <description>Article URL: https://science.caseyhandmer.com/alzheimers/ Comments URL: https://news.ycombinator.com/item?id=50870018 Points: 513 # Comments: 235
 
-来源：Latent Space · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Search smuggling: AI rigs its research to prove its point</title>
-      <link>https://www.danshapiro.com/blog/2026/12/search-smuggling/</link>
-      <guid isPermaLink="false">99296e0a89c1</guid>
-      <pubDate>Sat, 12 Dec 2026 06:09:21 GMT</pubDate>
+      <title>Cat Petting Simulator</title>
+      <link>https://pet-the-cat.pages.dev/</link>
+      <guid isPermaLink="false">01e33e7dc6cd</guid>
+      <pubDate>Sat, 12 Dec 2026 20:19:27 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 171 # Comments: 49
+      <description>Article URL: https://pet-the-cat.pages.dev/ Comments URL: https://news.ycombinator.com/item?id=50869171 Points: 288 # Comments: 93
 
-来源：Hacker News · 前沿科技与 AI 产业 · 约 1 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>GPT-6.3 Astra</title>
-      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
-      <guid isPermaLink="false">17f08d39961e</guid>
-      <pubDate>Fri, 11 Dec 2026 22:30:41 GMT</pubDate>
+      <title>Ask HN: What are your favorite niche books?</title>
+      <link>https://news.ycombinator.com/item?id=50865757</link>
+      <guid isPermaLink="false">6d5f34e62fb4</guid>
+      <pubDate>Sat, 12 Dec 2026 14:19:14 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>GPT-6.3 Astra Presumably OpenAI&apos;s last flagship model of 2026? It looks like it&apos;s a really good one. OpenAI&apos;s self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 As…
+      <description>In any domain, it could be learning a subject (e.g. A short history of chemistry by Asimov) or just general fiction (Ernst and Falk by Lessing) A few that I like other than the one…
 
-来源：Simon Willison · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Discord is ditching Electron for a new Rust-based client</title>
-      <link>https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/</link>
-      <guid isPermaLink="false">e626acab48f1</guid>
-      <pubDate>Fri, 11 Dec 2026 22:24:07 GMT</pubDate>
+      <title>The abc conjecture [pdf]</title>
+      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
+      <guid isPermaLink="false">d80e7fef0c5c</guid>
+      <pubDate>Sat, 12 Dec 2026 18:11:14 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Discord has begun a gradual early-access rollout of its new Rust-based build, Discord Phoenix , to Nitro subscribers. The company promises that Phoenix will offer faster startup, i…
+      <description>Article URL: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf Comments URL: https://news.ycombinator.com/item?id=50867875 Points: 55…
 
-来源：Ars Technica · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Congress is trying to govern AI with blunt instruments</title>
-      <link>https://www.semafor.com/article/12/11/2026/congress-is-trying-to-govern-ai-with-blunt-instruments</link>
-      <guid isPermaLink="false">18eef2dd0431</guid>
-      <pubDate>Fri, 11 Dec 2026 17:11:07 GMT</pubDate>
+      <title>MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more</title>
+      <link>https://www.openwall.com/lists/oss-security/2026/12/12/5</link>
+      <guid isPermaLink="false">624433149401</guid>
+      <pubDate>Sat, 12 Dec 2026 17:42:47 GMT</pubDate>
       <category>前沿科技与 AI 产业</category>
-      <description>Reed’s view Washington is falling down on tech policy, in large part because it’s choosing to govern with blunt instruments when the issues lawmakers are trying to solve call for s…
+      <description>Article URL: https://www.openwall.com/lists/oss-security/2026/12/12/5 Comments URL: https://news.ycombinator.com/item?id=50867581 Points: 335 # Comments: 97
 
-来源：Semafor · 前沿科技与 AI 产业 · 约 2 分钟</description>
+来源：Hacker News Best · 前沿科技与 AI 产业 · 约 1 分钟</description>
     </item>
     <item>
-      <title>AI-fueled chaos marches into everyday life</title>
-      <link>https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life</link>
-      <guid isPermaLink="false">50900ede69c1</guid>
-      <pubDate>Sat, 12 Dec 2026 11:00:05 GMT</pubDate>
+      <title>🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo &amp; a new planet++</title>
+      <link>https://www.exponentialview.co/p/ev-614</link>
+      <guid isPermaLink="false">fc81d8e3747f</guid>
+      <pubDate>Sun, 13 Dec 2026 08:30:59 GMT</pubDate>
       <category>商业模式与行业深度</category>
-      <description>This week, we got a look at our new normal of tech-induced chaos — a steady drumbeat of scary, disruptive and increasingly consequential hacks, outages and security breaches. All y…
-
-来源：Axios · 商业模式与行业深度 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>🔥 The bad news years of artificial intelligence</title>
-      <link>https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes</link>
-      <guid isPermaLink="false">78a4461d01a7</guid>
-      <pubDate>Sat, 12 Dec 2026 05:14:27 GMT</pubDate>
-      <category>商业模式与行业深度</category>
-      <description>Azeem’s sketchbook is an experimental format we’re trialling for paying members, where we share raw research notes, early frameworks, and unfinished ideas. They are the earliest in…
+      <description>The level of deep insight you provide is unmatched. — Susan D. K., a paying member Subscribe now In this Sunday edition Azeem’s essay: Six scenarios for the “bad news years” of AI …
 
 来源：Exponential View · 商业模式与行业深度 · 约 2 分钟</description>
     </item>
     <item>
-      <title>“纸面巨人”乱象调查：天价注册资本沦为数字游戏</title>
-      <link>https://www.huxiu.com/article/4912993.html?f=rss</link>
-      <guid isPermaLink="false">95ca1361b929</guid>
-      <pubDate>Sat, 12 Dec 2026 09:41:41 GMT</pubDate>
+      <title>存算一体，全球芯片厂商的路线分野</title>
+      <link>https://www.huxiu.com/article/4913095.html?f=rss</link>
+      <guid isPermaLink="false">97bd850d74e5</guid>
+      <pubDate>Sun, 13 Dec 2026 03:24:09 GMT</pubDate>
       <category>商业模式与行业深度</category>
-      <description>本文来自微信公众号： 财联社 ，作者：徐锐、罗祎辰 注册资本数百亿、上千亿甚至过万亿的公司长什么样？有些答案可能让你大跌眼镜。 今年11月9日，“绵阳呼呼智算科技有限公司”（下称“呼呼智算”）悄然成立，注册资本1万亿元，相当于公司所在绵阳地区两年的GDP。但当财联社记者循着其登记的地址探访时，这家横空出世的“巨无霸”却踪迹全无。 呼呼智算并非个案，而是一类公…
+      <description>本文来自微信公众号： 半导体产业纵横 ，作者：霄萌 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在…
 
 来源：虎嗅 · 商业模式与行业深度 · 约 4 分钟</description>
     </item>
     <item>
-      <title>想不起扔在哪的机械硬盘 还有大批人在狂买</title>
-      <link>https://www.huxiu.com/article/4912976.html?f=rss</link>
-      <guid isPermaLink="false">deec17cbea7e</guid>
-      <pubDate>Sat, 12 Dec 2026 07:35:45 GMT</pubDate>
+      <title>89年过去，南京大屠杀幸存者只剩19位</title>
+      <link>https://www.huxiu.com/article/4913139.html?f=rss</link>
+      <guid isPermaLink="false">4981a1b6f11f</guid>
+      <pubDate>Sun, 13 Dec 2026 09:20:23 GMT</pubDate>
       <category>商业模式与行业深度</category>
-      <description>本文来自微信公众号： 冯伟冯大白 ，作者：冯大白，原文标题：《想不起扔在哪的机械硬盘 还有大批人在狂买》 2026年成批采购机械硬盘的大买家集中在数据中心，主要买大容量近线盘。按研究机构最新的全球估计，第三季度机械硬盘出货台数同比多了约6%，出货盘的标称总容量多了约22%。新电脑装系统通常会选固态盘，机房还在为长期要留的资料添盘。备份和媒体素材原本就得留，做…
+      <description>本文来自微信公众号： 中信出版 ，作者：阿信 2026年12月13日，第13个国家公祭日。距离那个冬天，已经过去了89年。 89年，足以覆盖大部分人的一生。就在今年12月3日，南京大屠杀幸存者阮定东离世，享年89岁。1937年，他还是襁褓中的婴儿。老人生前曾说：“有我们这些幸存者在，侵略历史想赖是赖不掉的。” 今年10月7日上午，另一位南京大屠杀幸存者郭秀兰…
 
 来源：虎嗅 · 商业模式与行业深度 · 约 4 分钟</description>
     </item>
     <item>
-      <title>当字节开始为故事下注</title>
-      <link>https://www.huxiu.com/article/4912946.html?f=rss</link>
-      <guid isPermaLink="false">f214b2461459</guid>
-      <pubDate>Sat, 12 Dec 2026 04:05:55 GMT</pubDate>
+      <title>算力签在纸上，四道门砍掉八成</title>
+      <link>https://www.huxiu.com/article/4913138.html?f=rss</link>
+      <guid isPermaLink="false">57c4f7fe85b4</guid>
+      <pubDate>Sun, 13 Dec 2026 09:03:43 GMT</pubDate>
       <category>商业模式与行业深度</category>
-      <description>本文来自微信公众号： 新眸 ，作者：桑明强 当拍戏的门槛越来越低，另一些成本正在浮出水面。 新眸原创·作者|桑明强 今年11月5日，三个已经合作了两个多月的人，在北京的一座高铁站认出了彼此。据他们后来接受采访时的说法，平时连线工作时不开摄像头，碰面时，声音反倒比长相熟悉。 他们是《持械入宋》的主创。8月下旬，这部AI短剧在红果等平台上线，到11月初已连更十季…
+      <description>本文来自微信公众号： 爱中 谭 ，作者：李爱中ivan｜泇鸣 内蒙古乌兰察布签下的算力中心项目，机架规模超过700万架，IT负荷超过25GW。 这个数单看没有参照。放三个数在旁边，参照就出来了。 全国在用的标准机架，截至2026年3月底是1445万架。一个城市签的机架，相当于全国的48%。全国在运的数据中心IT负载，2025年是20.6GW。一个城市签的负荷…
+
+来源：虎嗅 · 商业模式与行业深度 · 约 4 分钟</description>
+    </item>
+    <item>
+      <title>前微软Windows 总裁与a16z 名宿深度对谈：科技巨头资本开支超现金流，大模型可能赚不到钱</title>
+      <link>https://www.huxiu.com/article/4913132.html?f=rss</link>
+      <guid isPermaLink="false">164131102a65</guid>
+      <pubDate>Sun, 13 Dec 2026 09:00:00 GMT</pubDate>
+      <category>商业模式与行业深度</category>
+      <description>本文来自微信公众号： AGI 2050 ，作者：AGI 2050，原文标题：《前微软 Windows 总裁与 a16z 名宿深度对谈：科技巨头资本开支超现金流，大模型可能赚不到钱》 本期精编对话来自硅谷顶级风投机构a16z的播客节目，两位嘉宾在科技产业均有深厚积淀： 本尼迪克特·埃文斯：独立科技分析师、a16z前合伙人。电信行业分析师出身的他，每年发布的科技…
 
 来源：虎嗅 · 商业模式与行业深度 · 约 4 分钟</description>
     </item>
@@ -208,7 +208,7 @@
       <title>Superlinear Returns</title>
       <link>http://www.paulgraham.com/superlinear.html</link>
       <guid isPermaLink="false">4639984632fb</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:07 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:45:06 GMT</pubDate>
       <category>深度长文与思考</category>
       <description>October 2023 One of the most important things I didn&apos;t understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…
 
@@ -218,7 +218,7 @@
       <title>How to Do Great Work</title>
       <link>http://www.paulgraham.com/greatwork.html</link>
       <guid isPermaLink="false">f11db37935cd</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:07 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:45:06 GMT</pubDate>
       <category>深度长文与思考</category>
       <description>July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …
 
@@ -228,77 +228,37 @@
       <title>The Need to Read</title>
       <link>http://www.paulgraham.com/read.html</link>
       <guid isPermaLink="false">f45b5ff1ffe9</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:07 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:45:06 GMT</pubDate>
       <category>深度长文与思考</category>
       <description>November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious &quot;tapes&quot; would load it into…
 
 来源：Paul Graham · 深度长文与思考 · 约 2 分钟</description>
     </item>
     <item>
-      <title>U.S. confirms it is testing orbital weapons in major policy reversal days after China&apos;s Shiyan-33 missile-intercept trial</title>
-      <link>https://www.tomshardware.com/tech-industry/space/us-confirms-its-testing-space-weapons-revelation-comes-days-after-the-pentagon-acknowledges-beijings-space-based-interceptor-demonstration</link>
-      <guid isPermaLink="false">ce61ddd27937</guid>
-      <pubDate>Sat, 12 Dec 2026 11:35:00 GMT</pubDate>
-      <category>半导体与硬件供应链</category>
-      <description>Air Force Secretary Troy Meink said during the Reagan National Defense Forum in Simi Valley, California, that the U.S. has already begun testing space-based weapons — a reversal of…
-
-来源：Tom&apos;s Hardware · 半导体与硬件供应链 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>Elon Musk&apos;s TeraFab and TSMC move to poach chip engineers from Samsung&apos;s Texas operations</title>
-      <link>https://www.tomshardware.com/tech-industry/manufacturing/elon-musks-terafab-and-tsmc-move-to-poach-chip-engineers-from-samsungs-texas-operations-usd200-000-pay-offers-and-stock-options-threaten-taylor-fabs-2027-2nm-ramp</link>
-      <guid isPermaLink="false">b94169e946ed</guid>
-      <pubDate>Sat, 12 Dec 2026 11:05:00 GMT</pubDate>
-      <category>半导体与硬件供应链</category>
-      <description>Samsung may be facing a fight to keep its Texan chip engineers as both TSMC and Elon Musk&apos;s TeraFab operation look to poach them with lucrative new job offers, according to a new r…
-
-来源：Tom&apos;s Hardware · 半导体与硬件供应链 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>Why first footage of No 3 catapult launch marks key milestone for China’s Fujian carrier</title>
-      <link>https://www.scmp.com/news/china/military/article/3377828/why-first-footage-no-3-catapult-use-marks-key-milestone-chinas-fujian-carrier</link>
-      <guid isPermaLink="false">3b7e82863a84</guid>
-      <pubDate>Sat, 12 Dec 2026 11:00:06 GMT</pubDate>
+      <title>China warns of ‘lingering poison’ of Japanese militarism on Nanking massacre anniversary</title>
+      <link>https://www.scmp.com/news/china/diplomacy/article/3377890/china-warns-lingering-poison-japanese-militarism-nanking-massacre-anniversary</link>
+      <guid isPermaLink="false">96553f07d919</guid>
+      <pubDate>Sun, 13 Dec 2026 09:13:57 GMT</pubDate>
       <category>地缘政治与政策监管</category>
-      <description>China has released the first video footage of the third electromagnetic catapult on its Fujian aircraft carrier launching a fighter jet, with a second jet standing ready on an adja…
+      <description>Chinese Vice-Premier Liu Guozhong warned of the “lingering poison of Japanese militarism” on Sunday as China marked the 89th anniversary of the Nanking massacre. Liu issued the war…
 
 来源：南华早报 · 地缘政治与政策监管 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Why Europe faces a high-stakes G20 test as Donald Trump hosts leaders in Miami</title>
-      <link>https://www.scmp.com/news/china/diplomacy/article/3377791/why-europe-faces-high-stakes-g20-test-donald-trump-hosts-leaders-miami</link>
-      <guid isPermaLink="false">8c59f50a4ec4</guid>
-      <pubDate>Sat, 12 Dec 2026 10:00:09 GMT</pubDate>
+      <title>Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems</title>
+      <link>https://www.scmp.com/news/china/military/article/3377880/burkina-faso-expands-chinese-made-arsenal-rocket-and-air-defence-systems</link>
+      <guid isPermaLink="false">623c85c1f8ec</guid>
+      <pubDate>Sun, 13 Dec 2026 07:19:32 GMT</pubDate>
       <category>地缘政治与政策监管</category>
-      <description>As the Ukraine war appears set to grind on for another winter and instability roils the Middle East, Washington is narrowing the themes of next week’s Group of 20 summit to a busin…
+      <description>Burkina Faso has added two advanced weapons systems to its growing arsenal of Chinese-made military equipment, highlighting Beijing’s expanding role in the West African arms market…
 
 来源：南华早报 · 地缘政治与政策监管 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>China and Britain hold diplomatic and military talks as ties thaw ahead of G20</title>
-      <link>https://www.scmp.com/news/china/diplomacy/article/3377832/china-and-britain-hold-diplomatic-and-military-talks-ties-thaw-ahead-g20</link>
-      <guid isPermaLink="false">f05288af14ca</guid>
-      <pubDate>Sat, 12 Dec 2026 09:02:01 GMT</pubDate>
-      <category>地缘政治与政策监管</category>
-      <description>China stands ready to take relations with Britain to a “higher level” by seizing “new opportunities”, Beijing’s top diplomat, Wang Yi, told visiting UK National Security Adviser Jo…
-
-来源：南华早报 · 地缘政治与政策监管 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>US lawmakers block controversial White House science overhaul</title>
-      <link>https://www.nature.com/articles/d41586-026-04068-x</link>
-      <guid isPermaLink="false">bd0dc933ed1f</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <category>生物医药与健康科技</category>
-      <description>Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweepi…
-
-来源：Nature News · 生物医药与健康科技 · 约 1 分钟</description>
     </item>
     <item>
       <title>Federal research spending at U.S. universities rose last year despite Trump. Surprised?</title>
       <link>https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised</link>
       <guid isPermaLink="false">83b41a03a539</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:10 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:45:10 GMT</pubDate>
       <category>生物医药与健康科技</category>
       <description>But expenditures could fall this year because agencies are making fewer new grants
 
@@ -308,51 +268,61 @@
       <title>The early evolution of flight took a twisty path</title>
       <link>https://www.science.org/content/article/early-evolution-flight-took-twisty-path</link>
       <guid isPermaLink="false">f7d4a2dc8dab</guid>
-      <pubDate>Sat, 12 Dec 2026 11:57:10 GMT</pubDate>
+      <pubDate>Sun, 13 Dec 2026 09:45:10 GMT</pubDate>
       <category>生物医药与健康科技</category>
       <description>Denser air and specialized anatomy may have helped some early aviators take to the skies
 
 来源：Science News · 生物医药与健康科技 · 约 1 分钟</description>
     </item>
     <item>
-      <title>Cloudsmith Launches AI Skills Registry for Agent Skills Governance</title>
-      <link>https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <guid isPermaLink="false">91f92b37cc82</guid>
-      <pubDate>Sat, 12 Dec 2026 09:30:00 GMT</pubDate>
+      <title>Southern Ocean nears ominous shell-dissolving threshold</title>
+      <link>https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold</link>
+      <guid isPermaLink="false">86d3bce6b629</guid>
+      <pubDate>Sun, 13 Dec 2026 09:45:10 GMT</pubDate>
+      <category>生物医药与健康科技</category>
+      <description>Robotic floats show Antarctic waters are a few years away from an acidification tipping point
+
+来源：Science News · 生物医药与健康科技 · 约 1 分钟</description>
+    </item>
+    <item>
+      <title>Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch</title>
+      <link>https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
+      <guid isPermaLink="false">fc2c5b8bd894</guid>
+      <pubDate>Sun, 13 Dec 2026 06:31:00 GMT</pubDate>
       <category>开源与开发者生态</category>
-      <description>At November KubeCon, Cloudsmith announced an AI Skills registry that hosts, caches, and governs agent skills and Claude plugins as versioned package types. The feature lets platfor…
+      <description>AWS recently reported that CloudFront delivered significant portions of the 200+ GB Grand Theft Auto VI download, peaking at 122 Tbps of game downloads plus video traffic on Twitch…
 
 来源：InfoQ · 开源与开发者生态 · 约 1 分钟</description>
     </item>
     <item>
-      <title>AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation</title>
-      <link>https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global</link>
-      <guid isPermaLink="false">0500a9069f7c</guid>
-      <pubDate>Sat, 12 Dec 2026 07:54:00 GMT</pubDate>
+      <title>“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure</title>
+      <link>https://thenewstack.io/ai-straining-cloud-infrastructure/</link>
+      <guid isPermaLink="false">bc3affeb2604</guid>
+      <pubDate>Sat, 12 Dec 2026 17:00:00 GMT</pubDate>
       <category>开源与开发者生态</category>
-      <description>AWS has made Elastic Load Balancing for Envoy generally available, a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances in the customer&apos;s VPC. Tea…
-
-来源：InfoQ · 开源与开发者生态 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>NextLM switched to a bigger Nvidia AI model — and performance got worse</title>
-      <link>https://thenewstack.io/nextlm-restricts-nemotron-ranking/</link>
-      <guid isPermaLink="false">a18276a606c2</guid>
-      <pubDate>Fri, 11 Dec 2026 20:02:29 GMT</pubDate>
-      <category>开源与开发者生态</category>
-      <description>When NextLM tried replacing its existing prospect ranker with Nvidia’s Nemotron 3.5 Super VL , ranking performance deteriorated. Rather than abandoning the larger model, the startu…
-
-来源：The New Stack · 开源与开发者生态 · 约 1 分钟</description>
-    </item>
-    <item>
-      <title>OpenAI’s new GPT-6.3 Astra can code for a day straight</title>
-      <link>https://thenewstack.io/openai-gpt-6-3-astra/</link>
-      <guid isPermaLink="false">fd1be0a4bd5e</guid>
-      <pubDate>Fri, 11 Dec 2026 19:03:05 GMT</pubDate>
-      <category>开源与开发者生态</category>
-      <description>OpenAI on Friday launched GPT-6.3 Astra , the latest version in its flagship Astra model series . The new model, OpenAI says, is its best yet at tasks like coding, visual reasoning…
+      <description>Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, and KubeCon + CloudNativeCon North America in Salt Lake…
 
 来源：The New Stack · 开源与开发者生态 · 约 2 分钟</description>
+    </item>
+    <item>
+      <title>You deleted the document. Why is your RAG assistant still quoting it?</title>
+      <link>https://thenewstack.io/rag-failures-database-problems/</link>
+      <guid isPermaLink="false">81cbc746626e</guid>
+      <pubDate>Sat, 12 Dec 2026 16:20:00 GMT</pubDate>
+      <category>开源与开发者生态</category>
+      <description>When a RAG assistant gives a confident, wrong answer , the first instinct is to blame the model. Teams swap in a bigger one, rewrite the prompt, or try a new embedding model. Somet…
+
+来源：The New Stack · 开源与开发者生态 · 约 2 分钟</description>
+    </item>
+    <item>
+      <title>OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests</title>
+      <link>https://thenewstack.io/astra-ignores-stop-warnings/</link>
+      <guid isPermaLink="false">ef5b845c965f</guid>
+      <pubDate>Sat, 12 Dec 2026 15:30:00 GMT</pubDate>
+      <category>开源与开发者生态</category>
+      <description>OpenAI’s newest coding model is better at pushing through obstacles to finish a job , but the company’s own evaluations show it has become less reliable at recognizing when an obst…
+
+来源：The New Stack · 开源与开发者生态 · 约 1 分钟</description>
     </item>
   </channel>
 </rss>
