@@ -1,0 +1,1247 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T10:10:07.704Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 42 条，覆盖 深度长文与思考、宏观经济与资本市场、商业模式与行业深度、能源与气候科技等 12 个领域，全部读完约需 78 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "01e4df4dd657",
+          "title": "AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”",
+          "titleZh": "AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”",
+          "url": "https://wallstreetcn.com/articles/3788045",
+          "summary": "2027年全球经济面临的尾部风险已触及数十年来罕见的高度。从AI投资泡沫可能的全面崩溃，到美欧主权债务市场的潜在动荡，再到网络黑客攻击威胁关键基础设施，媒体机构的情景分析均指向同一判断：任何单一尾部风险的失控，都可能在全球范围引发连锁反应。 在上述风险中，AI泡沫破裂的潜在冲击尤为受到关注。据彭博经济学测算，若AI投资崩溃演变为类似2008年全球金融危机的信…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T09:03:09.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7dba9861c9c9",
+          "title": "高盛专家会：人形机器人2027年出货有望翻倍至20万台，触觉数据将是最稀缺资源",
+          "titleZh": "高盛专家会：人形机器人2027年出货有望翻倍至20万台，触觉数据将是最稀缺资源",
+          "url": "https://wallstreetcn.com/articles/3788034",
+          "summary": "高盛于12月7日至9日连办八场具身智能数据采集专家会，参与专家给出的2027年全球人形机器人出货量约20万台，比高盛自身约15万台的预测高出约三分之一。需求图景之外，这一轮调研揭示出更关键的制约因素：触觉与力觉嵌入的多模态数据将成为放量节奏的核心稀缺资源。 据追风交易台消息，高盛12月14日发布的《CHINA AI ROBOTICS》报告，参与专家预计202…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T08:27:59.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5f480c4f31c7",
+          "title": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
+          "titleZh": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
+          "url": "https://wallstreetcn.com/articles/3788006",
+          "summary": "长城汽车A股涨停，H股涨超14%，汽车板块爆发，此前公告称，公司已收到海外税收政策补贴约41.74亿元。这一数字超前三季度净利润总和。 12月14日，A股三大指数集体收涨，早盘一度冲高，创业板指、深证成指盘中涨超1%，午后涨幅收窄，一度集体翻绿。汽车、电力等板块爆发，长城汽车涨停，特高压、智能电网等概念股拉升。物理AI、人形机器人等概念股活跃。网络安全、银行…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T08:23:56.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d412365d4c95",
+          "title": "韩股从高点暴跌44%，李在明喊话：现在是最便宜的买点",
+          "titleZh": "韩股从高点暴跌44%，李在明喊话：现在是最便宜的买点",
+          "url": "https://wallstreetcn.com/articles/3788031",
+          "summary": "韩国总统李在明罕见在国际媒体上公开为本国股市背书，称市场已跌至“最便宜的买点”，并承诺推进企业治理改革、持续注资维稳，以提振长期偏低的韩股估值。 据韩国媒体Alpha Economy 12月4日报道，李在明在接受CNBC专访时表示，韩国综合股价指数（KOSPI）从今年峰值累计下跌逾44%，调整幅度“比预期更长、更深”，但他确信行情将持续好转。 他呼吁投资者“…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T07:52:52.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "eb6f81fa1162",
+          "title": "豆包手机下线核心功能，AI接管手机遭遇现实阻力",
+          "titleZh": "豆包手机下线核心功能，AI接管手机遭遇现实阻力",
+          "url": "https://wallstreetcn.com/articles/3788038",
+          "summary": "曾经试图改变人们使用手机方式的豆包手机助手，即将失去最具代表性的一项功能。 12月14日，豆包手机助手团队发布公告称，因功能调整，将于当日22时下线系统级智能体服务，包括图形界面智能体等功能，涉及努比亚M153、努比亚NaviX Ultra两款机型。上述机型上的豆包App及语音助手等功能仍可正常使用。 此时距离首款豆包手机面世刚满一年，距离其消费者版本发布也…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T07:30:50.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bc09aca760e8",
+          "title": "Anthropic CEO称公司没有危险到不应发布的模型，并认为AI灭绝人类概率远低于10%",
+          "titleZh": "Anthropic CEO称公司没有危险到不应发布的模型，并认为AI灭绝人类概率远低于10%",
+          "url": "https://wallstreetcn.com/articles/3788021",
+          "summary": "据彭博12月14日报道，Anthropic首席执行官Dario Amodei公开表示，该公司目前没有任何被认为过于危险或不可预测而无法发布的人工智能模型，同时他淡化了AI对人类生存构成的极端风险。 报道称，在周日播出的CBS《60 Minutes》节目采访中，当被问及公司是否开发了任何此类高风险模型时，Amodei给出了明确的否定回答。他还公开反驳了公司内部…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-14T08:26:53.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "e752092d4250",
+          "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "titleZh": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+          "summary": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent f…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-13T22:16:51.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.05,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6219f6929e79",
+          "title": "Some Democrats float impeaching Lutnick",
+          "titleZh": "Some Democrats float impeaching Lutnick",
+          "url": "https://www.semafor.com/article/12/14/2026/some-democrats-float-impeaching-lutnick",
+          "summary": "Commerce Secretary Howard Lutnick is emerging as a top House investigative target next year in the wake of the Nvidia scandal — and Democrats are keeping impeachment on the table. …",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-14T09:59:10.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2f18bef739d1",
+          "title": "Bipartisan proposal could block AI models",
+          "titleZh": "Bipartisan proposal could block AI models",
+          "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+          "summary": "The News The Commerce Department would have significant power to oversee and potentially block the release of AI models under a new bipartisan proposal. The bill from Sens. Jim Ban…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-14T09:57:49.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "078f823bfa41",
+          "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "titleZh": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+          "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+          "summary": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13) Earlier this year I added the shot-scraper video command to my shot-scraper CLI tool for taki…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-13T23:45:15.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "17025f1d7731",
+          "title": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+          "titleZh": "专访 Apple 谢恩伟：AI 时代，我们得重新定义「开发者」",
+          "url": "https://www.ifanr.com/1700882?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "在东京的 Apple Game Showcase 现场，我用 iPhone Duo 把《绝区零》的几种游玩形态都试了一遍。外屏、内屏，横着玩、竖着玩，切换起来都很顺畅。 试完之后，我顺口问了米哈游开发者一个问题：能不能把手机半折起来，像任天堂 NDS 那样玩？上半屏显示游戏画面，下半屏放操作按键。 他们没有一口回绝，反而给出了一个让我有点意外的回答： 各种各…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-14T09:49:48.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0b9be6339f37",
+          "title": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+          "titleZh": "代码交给 GPT 6.3，脑洞留给弹幕，这届年轻人在 B 站「野生」造万物",
+          "url": "https://www.ifanr.com/1700946?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "「天空属于哈夫克！英语属于刘晓艳！」 考研英语名师刘晓艳大概很难想到，有一天自己会以「特战干员」的身份，成为一款射击闯关游戏的主角。 如果让一家互联网大厂的产品经理来设计背单词应用，优先考虑的应该是艾宾浩斯遗忘曲线和日活留存。但 B 站 UP 主「Git 源宝」为了逼自己背单词，直接用 AI 搓出了《刘晓艳行动》。 背单词和抗诱惑被改造成了极具网感的战斗关卡…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-14T09:30:36.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "78cc595f4dde",
+          "title": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+          "titleZh": "谁才是最好用的 AI 视频模型？LibTV Arena 盲测 8 大模型，结果很意外",
+          "url": "https://www.ifanr.com/1700917?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "2026 年临近尾声，做 AI 视频的人反而患上了选择困难症。 过去一年，AI 视频模型的竞争从字节跳动领跑，逐渐演变为多方角力。尤其是到了年底，随着 MAGI-2 和 HappyWan 先后在 LibTV 首发，创作者手中的工具箱也变得愈发丰富。 各家官方样片都不乏大片质感，可真到了掏钱干活的时候，广告、短剧和动画创作者心中的最佳模型，却可能截然不同。与其…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-14T08:05:14.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "992bfd3f4168",
+          "title": "Liberal new media group’s founders leave",
+          "titleZh": "Liberal new media group’s founders leave",
+          "url": "https://www.semafor.com/article/12/13/2026/liberal-new-media-groups-founders-leave",
+          "summary": "The leaders of a much-hyped Democratic media group they launched after the 2024 election have quietly exited. In early 2025, Biden White House veterans Christian Tom, Aisha Shah, a…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-14T01:23:59.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "5c18279b77e6",
+          "title": "Scoop: House Dems hit with early pressure for AI crackdown",
+          "titleZh": "Scoop: House Dems hit with early pressure for AI crackdown",
+          "url": "https://www.axios.com/2026/12/14/ai-democrats-congress-guardrails-ad-safety-freeze",
+          "summary": "An AI safety group is going straight to the home districts of powerful incoming House Democrats with ads urging them to impose a freeze on AI development , Axios has learned. Why i…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-14T10:00:04.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6a14e902f32a",
+          "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+          "titleZh": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+          "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic",
+          "summary": "The U.S. government's involvement in OpenAI and Anthropic's encryption discoveries delayed the companies' ability to brief the industry on their findings by roughly six weeks, acco…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-14T10:00:04.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "64f8c9b82ef9",
+          "title": "从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti",
+          "titleZh": "从辉瑞TCE的猛攻中，看懂强生为何重新定位Carvykti",
+          "url": "https://www.tmtpost.com/8239782.html",
+          "summary": "（本文作者为 破茧Bio，钛媒体经授权发布） 文｜破茧Bio 在BCMA这个靶点上，辉瑞和强生几乎在同一时间按下了加速键。 先是12月10日， FDA宣布批准强生BCMA TCE药物Teclistamab（商品名：泰立珂，Tecvayli）新适应症，单药用于一线治疗后的复发/难治性多发性骨髓瘤（RRMM）患者 ；三天之后的ASH（美国血液学会）年会上， 辉瑞…",
+          "whyItMatters": "",
+          "sourceName": "钛媒体",
+          "publishedAt": "2026-12-14T10:04:59.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "714f9222df44",
+          "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+          "titleZh": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+          "url": "https://www.tmtpost.com/8239840.html",
+          "summary": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母榜，作者｜苗正，编辑｜王靖 在编程、Agent、网络安全、数学之后，Anthropic又讲了一个新故事，故事名为&ldquo;纯洁度&rdquo;（purity）。 &ldquo;纯洁度&rdquo;的核心只有一句话，是否遵从Anthropic的使命。 Anthropic在注册时，其企业类型属于公益组织，当…",
+          "whyItMatters": "",
+          "sourceName": "钛媒体",
+          "publishedAt": "2026-12-14T09:57:47.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "145eb1be5294",
+          "title": "跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务",
+          "titleZh": "跌破1港元沦为仙股，锅圈让“95后闺女”管起了财务",
+          "url": "https://www.tmtpost.com/8239285.html",
+          "summary": "（本文作者为 融中财经，钛媒体经授权发布） 文｜融中财经 12月10日，锅圈收报0.855港元，总市值22.76亿港元。这个价格距离2024年1月29日盘中12.34港元的历史高点已经跌去93%，对照当日324.74亿港元的市值，不到三年，市值蒸发超过300亿港元，如今的市值不足当年的一成。 就在不久前，锅圈完成了上市以来最重要的一次财务人事更替。11月30…",
+          "whyItMatters": "",
+          "sourceName": "钛媒体",
+          "publishedAt": "2026-12-14T09:43:14.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-14T10:09:50.782Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-14T10:09:50.782Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-14T10:09:50.782Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "fb7b9528b255",
+          "title": "Jacky Liang’s son attends New York subway vigil in weekend of global protest",
+          "titleZh": "Jacky Liang’s son attends New York subway vigil in weekend of global protest",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378011/jacky-liangs-son-attends-new-york-subway-vigil-weekend-global-protest",
+          "summary": "The 11-year-old son of Jacky Liang Jiecai was among the mourners at a New York subway station vigil for the Guangdong-born chef on the weekend, as protesters around the globe turne…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-14T10:00:13.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "67b32daa365e",
+          "title": "Xi meets EU leaders as G20 stand-off underlines global trade tensions",
+          "titleZh": "Xi meets EU leaders as G20 stand-off underlines global trade tensions",
+          "url": "https://www.scmp.com/plus/economy/global-economy/article/3378013/xi-meets-eu-leaders-g20-stand-underlines-global-trade-tensions",
+          "summary": "Chinese President Xi Jinping met European Union leaders for the first time in more than a year as the nation’s bulging trade surplus strains relations with the bloc and other membe…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-14T09:41:48.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "970b23e6168e",
+          "title": "Under the surface at G20 Miami",
+          "titleZh": "Under the surface at G20 Miami",
+          "url": "https://www.scmp.com/economy/series/3377974/under-surface-g20-miami",
+          "summary": "",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-14T07:24:12.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "5e24c0adf5de",
+          "title": "What utilities must balance in the year ahead",
+          "titleZh": "What utilities must balance in the year ahead",
+          "url": "https://www.utilitydive.com/spons/what-utilities-must-balance-in-the-year-ahead/876459/",
+          "summary": "Utilities are entering a period of renewed demand, but growth is arriving with more uncertainty and scrutiny. Data centers are driving large load requests, electrification is chang…",
+          "whyItMatters": "",
+          "sourceName": "Utility Dive",
+          "publishedAt": "2026-12-14T10:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f91ceca13c02",
+          "title": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+          "titleZh": "Power demand is outpacing infrastructure: What does that mean for generation reliability?",
+          "url": "https://www.utilitydive.com/spons/power-demand-is-outpacing-infrastructure-what-does-that-mean-for-generatio/876525/",
+          "summary": "Power generation companies are spending heavily to keep up with demand, adding capacity faster than they have in decades to serve AI data centers, electrification and industrial lo…",
+          "whyItMatters": "",
+          "sourceName": "Utility Dive",
+          "publishedAt": "2026-12-14T10:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "46830ddd8528",
+          "title": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+          "titleZh": "Pennsylvania Dems unveil a 100-day plan for clean, affordable energy",
+          "url": "https://www.canarymedia.com/articles/clean-energy/pennsylvania-dems-unveil-a-100-day-plan-for-clean-affordable-energy",
+          "summary": "This article originally appeared on Inside Climate News , a nonprofit, non-partisan news organization that covers climate, energy, and the environment. Sign up for its newsletters …",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-14T08:30:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "83b41a03a539",
+          "title": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+          "titleZh": "Federal research spending at U.S. universities rose last year despite Trump. Surprised?",
+          "url": "https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised",
+          "summary": "But expenditures could fall this year because agencies are making fewer new grants",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-14T10:09:54.049Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f7d4a2dc8dab",
+          "title": "The early evolution of flight took a twisty path",
+          "titleZh": "The early evolution of flight took a twisty path",
+          "url": "https://www.science.org/content/article/early-evolution-flight-took-twisty-path",
+          "summary": "Denser air and specialized anatomy may have helped some early aviators take to the skies",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-14T10:09:54.049Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "86d3bce6b629",
+          "title": "Southern Ocean nears ominous shell-dissolving threshold",
+          "titleZh": "Southern Ocean nears ominous shell-dissolving threshold",
+          "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+          "summary": "Robotic floats show Antarctic waters are a few years away from an acidification tipping point",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-14T10:09:54.049Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "23f5a16456b5",
+          "title": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+          "titleZh": "Article: Engineering Trust into AI-Led Modernization: Evidence-Based Analysis, Explicit Standards and Bounded Agent Loops",
+          "url": "https://www.infoq.com/articles/engineering-trust-ai-modernization/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Generating code faster doesn't make it trustworthy. Reliability in AI-led legacy modernization requires pairing evidence-based architecture analysis and explicit standards with det…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-14T09:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a7e59db99946",
+          "title": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+          "titleZh": "Kinference Adds Policy-Driven Inference Control to Kubernetes",
+          "url": "https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Buoyant, the company behind the Linkerd service mesh, has announced the general availability of Kinference, an open source inference control plane for Kubernetes. The project, pron…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-14T09:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5a86a9bf993a",
+          "title": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+          "titleZh": "Microsoft Previews Windows Remote Recovery to Repair Unbootable Azure VMs in Place",
+          "url": "https://www.infoq.com/news/2026/12/azure-vm-remote-recovery/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Microsoft has released a public preview of Windows Remote Recovery for Azure VMs, which repairs Windows VMs that fail to boot from the Windows Recovery Environment instead of a sep…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-14T08:38:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "papers",
+      "name": "学术前沿速递",
+      "description": "arXiv 高影响力新论文与 Nature/Science 重大成果。每条一句话讲清它证明了什么。",
+      "core": false,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#6d28d9",
+        "dark": "#d8b4fe"
+      },
+      "items": [
+        {
+          "id": "ad766f440718",
+          "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+          "titleZh": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+          "url": "https://arxiv.org/abs/2612.17398",
+          "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects repr…",
+          "whyItMatters": "",
+          "sourceName": "arXiv cs.AI",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "papers",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c5f734728f4a",
+          "title": "LLMs as Automated Trading Strategy Generators",
+          "titleZh": "LLMs as Automated Trading Strategy Generators",
+          "url": "https://arxiv.org/abs/2612.17405",
+          "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design space…",
+          "whyItMatters": "",
+          "sourceName": "arXiv cs.AI",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "papers",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "58f1471752df",
+          "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "titleZh": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "url": "https://arxiv.org/abs/2612.17422",
+          "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct a…",
+          "whyItMatters": "",
+          "sourceName": "arXiv cs.AI",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "papers",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e9cb090decb7",
+          "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "titleZh": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "url": "https://arxiv.org/abs/2612.17425",
+          "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate int…",
+          "whyItMatters": "",
+          "sourceName": "arXiv cs.AI",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "papers",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "consumer",
+      "name": "消费、出海与品牌",
+      "description": "消费趋势迁移、跨境电商与独立站、SHEIN/TikTok/Temu 生态、新兴市场机会。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#c2410c",
+        "dark": "#fdba74"
+      },
+      "items": [
+        {
+          "id": "e6429f678a0b",
+          "title": "How M.M.LaFleur uses Slack for customer engagement and IRL events",
+          "titleZh": "How M.M.LaFleur uses Slack for customer engagement and IRL events",
+          "url": "https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "summary": "Women’s workwear brand M.M.LaFleur is turning to a familiar workplace app to connect with customers. The company is using Slack to communicate directly with shoppers and gather the…",
+          "whyItMatters": "",
+          "sourceName": "Modern Retail",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.75,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0f03f6c57dfb",
+          "title": "The $300 blankets taking over your feed",
+          "titleZh": "The $300 blankets taking over your feed",
+          "url": "https://www.modernretail.co/marketing/the-300-blankets-taking-over-your-feed/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss",
+          "summary": "This story first appeared on Modern Retail’s sister site Glossy . In October 2025, Selena Gomez shared an Instagram post showcasing her sitting on a plush red blanket writing her w…",
+          "whyItMatters": "",
+          "sourceName": "Modern Retail",
+          "publishedAt": "2026-12-14T05:00:00.000Z",
+          "topic": "consumer",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 42,
+    "itemsPublished": 40,
+    "itemsFiltered": 2,
+    "sourcesOk": 81,
+    "sourcesFailed": 14,
+    "totalReadMinutes": 76,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
