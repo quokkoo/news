@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:12:17.439Z",
+  "updatedAt": "2026-12-16T09:56:50.164Z",
   "sources": {
     "wsj-markets": {
       "name": "WSJ Markets",
@@ -49,7 +49,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 16
+          "itemCount": 18
         },
         {
           "date": "2026-12-14",
@@ -91,7 +91,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 33
+          "itemCount": 25
         },
         {
           "date": "2026-12-14",
@@ -343,7 +343,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 6
         },
         {
           "date": "2026-12-14",
@@ -385,7 +385,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 53
+          "itemCount": 54
         },
         {
           "date": "2026-12-14",
@@ -427,8 +427,8 @@
       "history": [
         {
           "date": "2026-12-16",
-          "ok": true,
-          "itemCount": 80
+          "ok": false,
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -461,8 +461,8 @@
           "itemCount": 0
         }
       ],
-      "consecutiveFailures": 0,
-      "successRate7d": 0.7142857142857143
+      "consecutiveFailures": 1,
+      "successRate7d": 0.5714285714285714
     },
     "fed-press": {
       "name": "美联储公告",
@@ -512,7 +512,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 1
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -723,7 +723,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 15
+          "itemCount": 10
         },
         {
           "date": "2026-12-14",
@@ -807,7 +807,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 15
+          "itemCount": 11
         },
         {
           "date": "2026-12-14",
@@ -853,7 +853,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 3
+          "itemCount": 1
         },
         {
           "date": "2026-12-14",
@@ -895,7 +895,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 4
+          "itemCount": 2
         },
         {
           "date": "2026-12-14",
@@ -936,9 +936,8 @@
       "history": [
         {
           "date": "2026-12-16",
-          "ok": false,
-          "itemCount": 0,
-          "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
+          "ok": true,
+          "itemCount": 2
         },
         {
           "date": "2026-12-14",
@@ -974,8 +973,8 @@
           "error": "Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: \u001f"
         }
       ],
-      "consecutiveFailures": 1,
-      "successRate7d": 0.42857142857142855
+      "consecutiveFailures": 0,
+      "successRate7d": 0.5714285714285714
     },
     "google-research": {
       "name": "Google Research",
@@ -983,7 +982,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 1
         },
         {
           "date": "2026-12-14",
@@ -1114,7 +1113,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 1
+          "itemCount": 2
         },
         {
           "date": "2026-12-14",
@@ -1198,7 +1197,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 3
+          "itemCount": 6
         },
         {
           "date": "2026-12-14",
@@ -1240,7 +1239,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 29
+          "itemCount": 31
         },
         {
           "date": "2026-12-14",
@@ -1282,7 +1281,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 12
+          "itemCount": 5
         },
         {
           "date": "2026-12-14",
@@ -1414,7 +1413,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 8
+          "itemCount": 12
         },
         {
           "date": "2026-12-14",
@@ -1540,7 +1539,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 80
         },
         {
           "date": "2026-12-14",
@@ -1583,7 +1582,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 17
+          "itemCount": 18
         },
         {
           "date": "2026-12-14",
@@ -1625,7 +1624,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 11
+          "itemCount": 13
         },
         {
           "date": "2026-12-14",
@@ -1877,7 +1876,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 6
+          "itemCount": 5
         },
         {
           "date": "2026-12-14",
@@ -2045,7 +2044,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 1
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -2171,7 +2170,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 59
+          "itemCount": 65
         },
         {
           "date": "2026-12-14",
@@ -2213,7 +2212,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 6
+          "itemCount": 8
         },
         {
           "date": "2026-12-14",
@@ -2338,9 +2337,8 @@
       "history": [
         {
           "date": "2026-12-16",
-          "ok": false,
-          "itemCount": 0,
-          "error": "Request timed out after 15000ms"
+          "ok": true,
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -2374,8 +2372,8 @@
           "error": "Status code 403"
         }
       ],
-      "consecutiveFailures": 1,
-      "successRate7d": 0.7142857142857143
+      "consecutiveFailures": 0,
+      "successRate7d": 0.8571428571428571
     },
     "semiconductor-digest": {
       "name": "Semiconductor Digest",
@@ -2383,7 +2381,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 6
+          "itemCount": 5
         },
         {
           "date": "2026-12-14",
@@ -2467,7 +2465,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 7
+          "itemCount": 1
         },
         {
           "date": "2026-12-14",
@@ -2509,7 +2507,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 27
+          "itemCount": 30
         },
         {
           "date": "2026-12-14",
@@ -2636,7 +2634,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 1
         },
         {
           "date": "2026-12-14",
@@ -2678,7 +2676,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 5
         },
         {
           "date": "2026-12-14",
@@ -2769,7 +2767,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 18
+          "itemCount": 14
         },
         {
           "date": "2026-12-14",
@@ -2811,7 +2809,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 14
+          "itemCount": 17
         },
         {
           "date": "2026-12-14",
@@ -2902,7 +2900,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 10
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -2986,7 +2984,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 0
+          "itemCount": 2
         },
         {
           "date": "2026-12-14",
@@ -3070,7 +3068,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 1
+          "itemCount": 2
         },
         {
           "date": "2026-12-14",
@@ -3112,7 +3110,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 5
+          "itemCount": 6
         },
         {
           "date": "2026-12-14",
@@ -3329,7 +3327,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 10
+          "itemCount": 19
         },
         {
           "date": "2026-12-14",
@@ -3371,7 +3369,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 5
+          "itemCount": 4
         },
         {
           "date": "2026-12-14",
@@ -3412,8 +3410,9 @@
       "history": [
         {
           "date": "2026-12-16",
-          "ok": true,
-          "itemCount": 120
+          "ok": false,
+          "itemCount": 0,
+          "error": "Status code 403"
         },
         {
           "date": "2026-12-14",
@@ -3448,8 +3447,8 @@
           "itemCount": 120
         }
       ],
-      "consecutiveFailures": 0,
-      "successRate7d": 0.7142857142857143
+      "consecutiveFailures": 1,
+      "successRate7d": 0.5714285714285714
     },
     "arxiv-lg": {
       "name": "arXiv cs.LG",
@@ -3503,8 +3502,9 @@
       "history": [
         {
           "date": "2026-12-16",
-          "ok": true,
-          "itemCount": 0
+          "ok": false,
+          "itemCount": 0,
+          "error": "Status code 403"
         },
         {
           "date": "2026-12-14",
@@ -3541,8 +3541,8 @@
           "itemCount": 120
         }
       ],
-      "consecutiveFailures": 0,
-      "successRate7d": 0.42857142857142855
+      "consecutiveFailures": 4,
+      "successRate7d": 0.2857142857142857
     },
     "arxiv-econ": {
       "name": "arXiv econ.GN",
@@ -3648,7 +3648,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 10
+          "itemCount": 0
         },
         {
           "date": "2026-12-14",
@@ -3781,7 +3781,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 3
+          "itemCount": 1
         },
         {
           "date": "2026-12-14",
@@ -3865,7 +3865,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 17
+          "itemCount": 19
         },
         {
           "date": "2026-12-14",
@@ -3998,7 +3998,7 @@
         {
           "date": "2026-12-16",
           "ok": true,
-          "itemCount": 1
+          "itemCount": 6
         },
         {
           "date": "2026-12-14",
