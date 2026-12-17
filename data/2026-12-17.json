@@ -1,0 +1,1255 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T02:44:30.653Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 40 条，覆盖 前沿科技与 AI 产业、深度长文与思考、宏观经济与资本市场、商业模式与行业深度等 9 个领域，全部读完约需 73 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "6ce1b25c54d5",
+        "reason": "Latent Space，规则排序分数最高"
+      },
+      {
+        "itemId": "5bf03467eb13",
+        "reason": "Hacker News Best 等 2 家报道，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "31b97cf73896",
+          "title": "美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”",
+          "titleZh": "美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”",
+          "url": "https://wallstreetcn.com/articles/3788304",
+          "summary": "美国住宅市场正发出自金融危机以来最强烈的警报信号。 全美第二大住宅开发商Lennar周四公布的第四季度财报大幅逊于预期，季度净利润较去年同期暴跌97%，公司股价盘后随即重挫8.3%。与此同时，美国全国住宅建筑商协会（NAHB）信心指数跌至15年低点，行业整体陷入停滞。CEO Stuart Miller在财报声明中直言，\"四季度市场持续出现实质性恶化\"，并警告…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T02:37:02.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ed4308f92746",
+          "title": "股价暴跌！欧洲汽车巨头Stellantis“现金流吃紧”，被曝推迟向供应商付款",
+          "titleZh": "股价暴跌！欧洲汽车巨头Stellantis“现金流吃紧”，被曝推迟向供应商付款",
+          "url": "https://wallstreetcn.com/articles/3788301",
+          "summary": "Stellantis正面临自身成立以来最严峻的财务压力，股价今年已累计下跌逾70%，成为欧洲Stoxx 600指数中表现最差的成分股。 据彭博12月16日报道，至少四家Stellantis供应商正面临年末款项被推迟至2027年才能结清的困境，其中一笔金额超过5000万欧元（约5400万美元）。消息人士称，这一局面部分源于Stellantis主动要求延期付款，…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T01:31:47.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5fa258b0716b",
+          "title": "算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单",
+          "titleZh": "算力融资打开局面？高盛创建新架构激活“黄仁勋5000亿授信”，Anthropic“融资”170亿美元成首单",
+          "url": "https://wallstreetcn.com/articles/3788281",
+          "summary": "AI龙头Anthropic正寻求通过大规模债务融资扩充算力储备，若交易达成，将成为英伟达今年宣布的5000亿美元合作框架落地的首笔交易。 据美东时间12月16日周三的媒体报道，Anthropic正与贷款方洽谈筹集约170亿美元债务融资，所得资金将用于购买英伟达芯片。 高盛、阿波罗全球管理公司（Apollo Global Management）和黑石正在参与安…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T01:30:13.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "54d5a50862a2",
+          "title": "Meta数据中心建设延误40%：AI基建\"最可信\"玩家暴露行业系统性风险",
+          "titleZh": "Meta数据中心建设延误40%：AI基建\"最可信\"玩家暴露行业系统性风险",
+          "url": "https://wallstreetcn.com/articles/3788302",
+          "summary": "Meta今年数据中心建设目标出现重大缺口，令整个AI基础设施投资叙事承压。作为全美信用评级最高的数据中心自建方，Meta的延误不仅是一家公司的执行问题，更折射出AI基建行业一个结构性矛盾：芯片迭代周期以月计，建筑施工周期以年计，两者之间的错位无法单靠资本投入解决。 据Wired杂志援引内部文件及现任与前任员工访谈报道，Meta为2026年底设定了新增2.1吉…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T01:12:38.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e1ef91d36c13",
+          "title": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场",
+          "titleZh": "从\"下一个iPhone\"到\"感觉像死产品\"：苹果Vision Pro黯然退场",
+          "url": "https://wallstreetcn.com/articles/3788299",
+          "summary": "苹果公司正悄然为其最雄心勃勃的硬件赌注画上句号。这款曾被寄予厚望、被视为足以媲美iPhone的Vision Pro头显，在上市不足三年后，已走向实质性的退场。 据彭博周四报道，Vision Pro目前在苹果美国99%的零售门店均无法通过线上下单完成门店自取，而这曾是购买该产品的主要渠道。在苹果全美269家门店中，仅加利福尼亚州、伊利诺伊州和新泽西州各一家门店…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T00:34:06.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "9cd9b86fbd26",
+          "title": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与",
+          "titleZh": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与",
+          "url": "https://wallstreetcn.com/articles/3788298",
+          "summary": "Anthropic与芯片架构巨头Arm正联手推动一项让AI智能体直接操控实体设备的软件标准，参与方涵盖英飞凌、恩智浦、优傲机器人、AWS及甲骨文。 据彭博12月17日报道，两家公司周三（12月16日）宣布，已共同开发模型硬件标准（Model Hardware Standard，MHS）。该标准由Anthropic于今年早些时候推出，旨在通过统一接口让AI智能…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-17T00:18:29.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "6ce1b25c54d5",
+          "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "titleZh": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+          "url": "https://latent.space/p/dyno/",
+          "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-17T02:22:56.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5bf03467eb13",
+          "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "titleZh": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "summary": "According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to …",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-16T23:44:46.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.6,
+          "scores": {
+            "importance": 8,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50927980"
+            }
+          ],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6c7552660708",
+          "title": "Building planetary resilience against disease outbreaks",
+          "titleZh": "Building planetary resilience against disease outbreaks",
+          "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+          "summary": "Today, we're sharing how we are bringing Google Earth AI to public health to help partners strengthen anticipatory action and health system preparedness against disease threats. As…",
+          "whyItMatters": "",
+          "sourceName": "Google Research",
+          "publishedAt": "2026-12-16T21:50:44.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bbe63e2593fa",
+          "title": "I don't want your goddamn Claude output",
+          "titleZh": "I don't want your goddamn Claude output",
+          "url": "https://news.ycombinator.com/item?id=50927814",
+          "summary": "Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-16T23:28:40.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.35,
+          "scores": {
+            "importance": 8,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50927814"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b7c95cb7b4f5",
+          "title": "Datasette Enrichments (Datasette Advent Day 16)",
+          "titleZh": "Datasette Enrichments (Datasette Advent Day 16)",
+          "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+          "summary": "Datasette Enrichments (Datasette Advent Day 16) Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data us…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-16T23:54:15.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f4a737193cbe",
+          "title": "Micron and Apple expand partnership with American-made memory",
+          "titleZh": "Micron and Apple expand partnership with American-made memory",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "summary": "Article URL: https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/ Comments URL: https://news.ycombinator.com/item?id=50920167 Point…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-16T14:29:14.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 8,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 3,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/"
+            },
+            {
+              "sourceName": "Semiconductor Digest",
+              "url": "https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/?utm_source=rss&utm_medium=rss&utm_campaign=micron-and-apple-expand-partnership-with-american-made-memory"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bca6833f2823",
+          "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "titleZh": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+          "url": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+          "summary": "Reviews site RTINGS recently uncovered references to its benchmarks within some TVs’ firmware, raising questions about whether manufacturers are tweaking code to make their devices…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-16T19:46:55.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b9a77f868cf6",
+          "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "titleZh": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+          "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+          "summary": "A shadowy operation trying to recruit foreign nationals to fight for the Russian military in Ukraine used AI-generated images, vibe-coded software, and social media apps such as Fa…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-16T18:47:34.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "d46b543b5b77",
+          "title": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
+          "titleZh": "\"Somebody's got to talk\": House Dems swarm ICE on four fronts",
+          "url": "https://www.axios.com/2026/12/17/house-democrats-ice-markwayne-mullin",
+          "summary": "At least four committees are plotting new oversight efforts on Markwayne Mullin's Department of Homeland Security in 2027, with a particular focus on ICE. \"Somebody's got to talk,\"…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-17T00:42:50.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "335962d0a1c1",
+          "title": "\"They capitulated\": House Democrats' tea party is off to a rough start",
+          "titleZh": "\"They capitulated\": House Democrats' tea party is off to a rough start",
+          "url": "https://www.axios.com/2026/12/17/house-democrats-left-dsa-bloc-jeffries-speaker",
+          "summary": "The left's dream of a perpetual civil war with Speaker-designate Hakeem Jeffries (D-N.Y.) is falling apart. Why it matters: Jeffries' feat of getting his harshest critics to cave w…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-17T00:26:21.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f28401445b30",
+          "title": "民航局回应充电宝新规，我们的充电宝还能带上飞机吗？",
+          "titleZh": "民航局回应充电宝新规，我们的充电宝还能带上飞机吗？",
+          "url": "https://www.huxiu.com/article/4914194.html?f=rss",
+          "summary": "本文来自微信公众号： 爱范儿 ，作者：发现明日产品的，编辑：肖钦鹏，原文标题：《民航局回应充电宝新规，我们的充电宝还能带上飞机吗？| 附选购攻略》 不儿，刚买的充电宝，怎么又要被淘汰了？ 根据中国民航局最新公布的一份征求意见稿，以后旅客想要带充电宝登机，除了要有3C认证，还必须符合今年3月颁布的充电宝新国标。双BUFF加持，上飞机才能畅通无阻。 与此同时，新…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-17T02:39:27.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d11a5a22e200",
+          "title": "沿海港口打响汽车货源争夺战",
+          "titleZh": "沿海港口打响汽车货源争夺战",
+          "url": "https://www.huxiu.com/article/4914190.html?f=rss",
+          "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 重庆的车，为什么从福州和钦州同时出海？ 10月7日，中远海特“玉衡先锋”轮从福州港江阴港区启航，驶往中东。船上装载的3356辆汽车中，近2000辆产自重庆。这是江阴港区第一次成批接到川渝地区的汽车。 一天后，广西钦州港，“常荣口”轮载着2727辆国产汽车驶往阿曼杜库姆港。为了接下其中一批从重庆工厂搭乘火…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-17T02:36:14.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "285fd5507c3b",
+          "title": "硅谷押注的“AI同事”正在撤退：不是模型不够强，是判断层的账压根算不过来",
+          "titleZh": "硅谷押注的“AI同事”正在撤退：不是模型不够强，是判断层的账压根算不过来",
+          "url": "https://www.huxiu.com/article/4914186.html?f=rss",
+          "summary": "本文来自微信公众号： 发宏商业 ，作者：发宏商业 文｜作者：发宏商业（郎发宏）2026年12月17日消费者第一视角一致性营销 这篇文章在AI行业是通用的，它主要告诉你AI和专家的核心区别在哪里。 Gartner在2025年6月扔出的那个预测，到2026年底回头看，不像预言，更像一份尸检报告的提前泄露：超过40%的Agentic AI项目将在2027年底前被取…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-17T02:19:31.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-17T02:44:20.916Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-17T02:44:20.916Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-17T02:44:20.916Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "f7e09f608a23",
+          "title": "IBM Explains How Quantum Will Make Billions by 2030",
+          "titleZh": "IBM Explains How Quantum Will Make Billions by 2030",
+          "url": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+          "summary": "On Dec. 10, IBM said it expects its annual quantum book of business to approach $5 billion by 2030 and sees the potential for $30 billion in annual quantum revenue within a decade.…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-16T23:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1cd6b29d8249",
+          "title": "UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform",
+          "titleZh": "UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform",
+          "url": "https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/?utm_source=rss&utm_medium=rss&utm_campaign=umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform",
+          "summary": "United Microelectronics Corporation (NYSE: UMC, TWSE: 2303) (“UMC”) and Silicon Box today announced a collaboration to advance the commercialization of panel-level packaging soluti…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-16T21:45:23.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "82e3e03bff1b",
+          "title": "The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply",
+          "titleZh": "The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply",
+          "url": "https://www.semiconductor-digest.com/the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply/?utm_source=rss&utm_medium=rss&utm_campaign=the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply",
+          "summary": "According to Yole Group , the advanced packaging market was worth $55 billion in 2025 and is expected to double to $109 billion by 2031, when it should account for the majority of …",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-16T14:05:36.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7d2bceed4840",
+          "title": "High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond",
+          "titleZh": "High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond",
+          "url": "https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/?utm_source=rss&utm_medium=rss&utm_campaign=high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond",
+          "summary": "High numerical aperture (NA) extreme ultraviolet (EUV) lithography is about to become a shared resource. An ASML high NA scanner is being installed in the new NanoFab Reflection cl…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-16T14:05:35.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "efdae5cc804f",
+          "title": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
+          "titleZh": "Chinese rig tests new depths. Could it be the first to drill in the Mariana Trench?",
+          "url": "https://www.scmp.com/news/china/science/article/3378344/chinese-rig-tests-new-depths-could-it-be-first-drill-mariana-trench",
+          "summary": "Chinese scientists have completed offshore sea trials for the world’s first full-ocean-depth seabed core drilling rig system, which could one day operate in the deepest part of the…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-17T01:00:15.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2bca36983928",
+          "title": "Beijing ‘not ready’ for AI guard rails talks: analysts",
+          "titleZh": "Beijing ‘not ready’ for AI guard rails talks: analysts",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378389/beijing-not-ready-ai-guard-rails-talks-analysts",
+          "summary": "Beijing is not ready to discuss frontier AI governance because it has not yet made up its mind on key aspects of the fast-moving technology and does not want to limit its options, …",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-17T00:27:02.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "018b77e13421",
+          "title": "Opinion | Congressional Sanity on Chip Exports - WSJ",
+          "titleZh": "Opinion | Congressional Sanity on Chip Exports - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRlE3anJOYzlTT3N4cE4wTGE1cjE1THZwcTBoZFp6NWVqdWVjSjdTdXJQd0xIa2NoWGdUUXl5emFaX0MzTm44SjVCamE5VmkxVHZzQ3NDWTNUTU5ZcFRFSmhwWHZHRGVHcXpTMmljVU9ka0gxcmdIbEtqX0JTdVlQU0xVTG4?oc=5",
+          "summary": "Opinion | Congressional Sanity on Chip Exports WSJ",
+          "whyItMatters": "",
+          "sourceName": "出口管制（Google News）",
+          "publishedAt": "2026-12-16T22:47:00.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "WSJ World News",
+              "url": "https://www.wsj.com/opinion/chip-exports-restrictions-congress-nvidia-b11d9c73?mod=rss_worldnews"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f3648faabd67",
+          "title": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+          "titleZh": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+          "url": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+          "summary": "Rep. Chris Deluzio has hired Sen. John Fetterman’s former finance director as he gears up to launch a primary challenge against the fellow Pennsylvania Democrat. Deluzio is bringin…",
+          "whyItMatters": "",
+          "sourceName": "Politico",
+          "publishedAt": "2026-12-16T22:33:54.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.05,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "97c8c75042a9",
+          "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+          "titleZh": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+          "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+          "summary": "Print article Share The world’s coral reefs will face a mass bleaching event over the next six months, resulting in “catastrophic” damage, including to the Great Barrier Reef, acco…",
+          "whyItMatters": "",
+          "sourceName": "Carbon Brief",
+          "publishedAt": "2026-12-16T23:01:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "87e131540731",
+          "title": "A long-fought plan to burn wood for power finally dies in Massachusetts",
+          "titleZh": "A long-fought plan to burn wood for power finally dies in Massachusetts",
+          "url": "https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies",
+          "summary": "A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high asthma rates has come to an end. In November letters posted to the city o…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-16T20:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d4c3ea7119b4",
+          "title": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+          "titleZh": "Fervo gets $4.8B boost from Trump’s DOE to expand next-gen geothermal",
+          "url": "https://www.canarymedia.com/articles/geothermal/fervo-loan-doe-energy-dominance-financing-enhanced-geothermal-utah",
+          "summary": "Fervo Energy has secured a $4.8 billion loan commitment from the U.S. Department of Energy to expand its flagship geothermal power project in southwestern Utah. On Wednesday, Fervo…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-16T19:51:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "596ed38daac0",
+          "title": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+          "titleZh": "Ancient Peruvians built big to withstand—and benefit from—El Niño",
+          "url": "https://www.science.org/content/article/ancient-peruvians-built-big-withstand-and-benefit-el-niño",
+          "summary": "Dams, canals, and more helped ancient people survive and thrive amid extreme weather",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-17T02:44:22.800Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a9e2669461b3",
+          "title": "OpenAI Foundation emerges as a major funder of biomedical research",
+          "titleZh": "OpenAI Foundation emerges as a major funder of biomedical research",
+          "url": "https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research",
+          "summary": "With an estimated $160 billion in assets, the new philanthropy announces $200 million in grants for TB and newborn mortality",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-17T02:44:22.800Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fb7184efda4d",
+          "title": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
+          "titleZh": "Human pathogen takes ‘violent’ approach to invading our cellular command centers",
+          "url": "https://www.science.org/content/article/human-pathogen-takes-violent-approach-invading-our-cellular-command-centers",
+          "summary": "Bacterium physically forces its way into the nucleus, offering insights into peculiar microbial lifestyle",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-17T02:44:22.800Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "985c331370eb",
+          "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "titleZh": "Show HN: I'm 80 and built a wisdom playground with AI",
+          "url": "https://wisdomtable.ai/",
+          "summary": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Show HN",
+          "publishedAt": "2026-12-16T23:02:25.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d7410d8f4545",
+          "title": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+          "titleZh": "Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time",
+          "url": "https://thenewstack.io/gemini-live-duplex-voice/",
+          "summary": "Google on Wednesday launched Gemini Live 1 and Gemini Live Duplex 1 , two new AI models for powering real-time voice agents. Both models are based on Gemini 4 Live, which Google la…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-16T23:01:14.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d0228187c08a",
+          "title": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+          "titleZh": "Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected",
+          "url": "https://thenewstack.io/anthropic-arm-hardware-standard/",
+          "summary": "Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let authorized AI agents discover and coordina…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-16T22:25:06.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f40c366b5ba0",
+          "title": "Developers are putting AI agents to work. Can they see the full picture?",
+          "titleZh": "Developers are putting AI agents to work. Can they see the full picture?",
+          "url": "https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/",
+          "summary": "OpenSearchCon Europe is back for another two-day event on April 7-8, 2027 , in Berlin, bringing together the growing OpenSearch community in the EU for all things search and analyt…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-16T18:05:47.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "6ce1b25c54d5",
+    "5bf03467eb13",
+    "4639984632fb"
+  ],
+  "stats": {
+    "itemsConsidered": 40,
+    "itemsPublished": 40,
+    "itemsFiltered": 0,
+    "sourcesOk": 83,
+    "sourcesFailed": 12,
+    "totalReadMinutes": 73,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
