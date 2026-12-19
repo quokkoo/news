@@ -1,0 +1,1215 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T01:36:33.639Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 39 条，覆盖 深度长文与思考、前沿科技与 AI 产业、宏观经济与资本市场、商业模式与行业深度等 9 个领域，全部读完约需 74 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "558670622b48",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月19日",
+          "titleZh": "华尔街见闻早餐FM-Radio | 2026年12月19日",
+          "url": "https://wallstreetcn.com/articles/3788478",
+          "summary": "华见早安之声 要闻精选 中国 部署明年“三农”工作，中共中央总书记作出重要指示，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 国常会：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国家标准体系建设指南发布，到2028年至少完成100项关键标准。 外交部回应美国贸易部长称将出台新措施追踪芯片去向：…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-18T23:20:54.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f8b56f85811b",
+          "title": "仅次于疫情时期！美国养老金年底前或购入630亿美元股票，但反弹或削弱买盘规模",
+          "titleZh": "仅次于疫情时期！美国养老金年底前或购入630亿美元股票，但反弹或削弱买盘规模",
+          "url": "https://wallstreetcn.com/articles/3788475",
+          "summary": "随着年底临近，华尔街预计美国养老金将在月末、季末和年末叠加的再平衡窗口期购入约630亿美元的美国股票，这一规模创下二十五年来第二大单月买入预期。 根据高盛衍生品交易台的最新测算，这一潜在买盘仅次于2020年3月新冠疫情爆发初期。 与此同时，摩根大通给出的更宽口径预测显示，全球相关机构再平衡带来的净股票买入规模已从一周前的1000亿美元升至1400亿美元，并预…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-18T23:04:50.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0fbbff3a4897",
+          "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+          "titleZh": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
+          "url": "https://wallstreetcn.com/articles/3788471",
+          "summary": "AI投资热潮支撑美国经济增长，挥之不去的通胀压力则意味着，美联储的紧缩周期可能远未结束。 美东时间12月18日周五，美国国会预算办公室（CBO）发布最新经济预测，全面上调未来几年的经济增长、通胀及利率预期，同时下调失业率预期。按第四季度同比口径计算，CBO预计2026年美国实际GDP增长2.6%，高于今年2月预测的2.2%。 CBO预计，美联储将继续加息，有…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-18T23:03:06.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1985fffa1e60",
+          "title": "7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验",
+          "titleZh": "7.6万亿美元期权到期，标普强势突破7300点！高盛警告：下周一才是真正的考验",
+          "url": "https://wallstreetcn.com/articles/3788476",
+          "summary": "美股年末逼空行情愈演愈烈，但随着创纪录规模的期权集中到期，支撑这轮反弹的技术性买盘正逐渐减弱。 美东时间12月18日周五，标普500指数开盘仅约一小时便突破7250点这一关键期权行权价，最终收涨1.46%突破7300点。与此同时，美光重挫6%，英伟达涨势放缓。 据高盛衍生品专家Brian Garrett的最新报告，周五约有7.6万亿美元名义价值的期权到期，规…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-18T23:03:01.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f3b539e9ac9e",
+          "title": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+          "titleZh": "美光绩后重挫无阻美股指三连涨，Anthropic大涨市值首破2万亿，布油三连涨",
+          "url": "https://wallstreetcn.com/articles/3788416",
+          "summary": "AI投资回报担忧有所缓和，科技股反弹逐渐向其他板块扩散。美国股市周五延续反弹，三大股指连续第三个交易日收高，标普500指数本周上涨3.33%，录得11月下旬以来首次周线上涨。 周五，标普500指数上涨1.46%，纳斯达克综合指数上涨1.92%，道指上涨1.23%。标普500指数较12月15日的低点反弹约6%，创2025年4月以来最佳三日表现。11个标普500…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-18T22:47:03.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fc9d7b796088",
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "titleZh": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "summary": "December 2026 18 December 2026 External communication Progress report on the digital euro project On 2 December 2026 the ECB published a report on the digital euro project outlinin…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-18T14:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "41988d0fec5f",
+          "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "titleZh": "Chemists turn carbon dioxide from the air into recyclable plastic",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+          "summary": "Manufacturing and disposing of plastics pump carbon dioxide into the atmosphere. The idea of running this process backward and making plastics using CO 2 itself as a raw material o…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T23:23:02.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.5,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2dfba4a9c2dc",
+          "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "titleZh": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+          "url": "https://latent.space/p/databricks-unity-ontology/",
+          "summary": "This week Databricks announced the open-sourcing of Unity Ontology, a context layer for data that was previously known as Genie Ontology. This follows on from last month’s release …",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-18T17:59:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5c3503ccf600",
+          "title": "Foxfire is the key to this wooden necklace's green glow",
+          "titleZh": "Foxfire is the key to this wooden necklace's green glow",
+          "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+          "summary": "Aristotle recorded the earliest known observation of the foxfire phenomenon—the bioluminescent glow produced by certain species of fungi glomming onto decaying wood—around 382 BCE,…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T19:40:03.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "709188ff12e8",
+          "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "titleZh": "PBS station learned “important lessons” after losing access to 50TB of data",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+          "summary": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T22:55:08.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.2,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e99aba874fca",
+          "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "titleZh": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+          "url": "https://latent.space/p/atlassian/",
+          "summary": "Watch the annotated episode on YouTube : 📺 https://youtu.be/5AC_gIAjrtg When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in r…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-18T15:00:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b5a166200ebf",
+          "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "titleZh": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+          "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+          "summary": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since …",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T17:23:52.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e6bf4f3b1663",
+          "title": "Edible \"battery noodles\" used to power implants",
+          "titleZh": "Edible \"battery noodles\" used to power implants",
+          "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
+          "summary": "Batteries take up most of the space in pacemakers and other electronic implants, and replacing or recharging them can be challenging. In a new study in Science, a team led by Huish…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T17:00:17.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "15fdce6dd2d7",
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "titleZh": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "summary": "A propellant-loading test on Friday signaled the activation of SpaceX's new Starship launch pad at NASA's Kennedy Space Center, bringing the rocket's Florida debut within reach as …",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-18T21:06:44.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "2dce76383d2b",
+          "title": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
+          "titleZh": "Gemini 又上新了，人人可用的新模型再次刷新AI 斩杀线",
+          "url": "https://www.huxiu.com/article/4914796.html?f=rss",
+          "summary": "本文来自微信公众号： APPSO ，作者：发现明日产品的，原文标题：《刚刚，Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线》 看完前两天关于Gemini的爆料，我总算有点明白，为什么最近半年Gemini的崛起速度如此惊人。 据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入AI研发和算力分配，推动更多资源向Gemini倾斜。部分长期…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-18T22:31:52.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "爱范儿",
+              "url": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4e91ab04ce9f",
+          "title": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
+          "titleZh": "阿里/字节/腾讯施压，存储大厂长协遭砍？",
+          "url": "https://www.huxiu.com/article/4914803.html?f=rss",
+          "summary": "本文来自微信公众号： 芯智讯 ，编辑：芯智讯-浪客剑，作者：芯智讯-浪客剑 12月18日消息，据美国科技媒体《The Information》援引四名参与相关谈判的知情人士透露，阿里巴巴、字节跳动和腾讯正在分别与三星电子、SK海力士进行协商，试图削减此前签署的多年期存储芯片供应协议中约定的采购量，部分客户还提出了降价要求。 目前，相关谈判仍在进行当中，尚不清…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T01:13:34.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fbf17d43fc76",
+          "title": "时装秀场照见的，是少数人的繁华？",
+          "titleZh": "时装秀场照见的，是少数人的繁华？",
+          "url": "https://www.huxiu.com/article/4914802.html?f=rss",
+          "summary": "本文来自微信公众号： 香帅的金融江湖 ，作者：香帅团队 今年上半年还在抱怨，这两年时装秀实在乏善可陈，大家清一水的“静奢”，老钱风，主打一个性冷淡——毫无秀场“秀感”。DIOR是一整个土绿茶十足的阿依莲风，CHANEL除了涨价外，越来越大妈范，全靠模特脸和身材撑……总之是让人感觉没劲。 前几天刷到几个27年秀场，眼前一亮，明亮的雪纺，繁复的裙摆，金银线的刺绣…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T01:09:08.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "13cc6bb61907",
+          "title": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家",
+          "titleZh": "美国禁止零份额的中国汽车进入，却被日韩再次偷了家",
+          "url": "https://www.huxiu.com/article/4914801.html?f=rss",
+          "summary": "本文来自微信公众号： BusinessCars ，作者：Roomy，原文标题：《一周股评 |美国禁止零份额的中国汽车进入，却被日韩再次偷了家》 评一周车股，察百态车市。 “要支棱起来了？” 12月14日早盘，长城汽车直线涨停，报12.78元，当日成交4.62亿元，近5日涨4.33%，最新市值1096亿元。港股市场，长城一度飙涨15%。 “为什么涨停？” 刚睡…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T01:06:23.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b1093fa9fd3d",
+          "title": "年轻女孩，疯抢“女装界泡泡玛特”",
+          "titleZh": "年轻女孩，疯抢“女装界泡泡玛特”",
+          "url": "https://www.huxiu.com/article/4914800.html?f=rss",
+          "summary": "本文来自微信公众号： 大橘财经 ，作者：周琦 0.01元能买到什么？ 在TWOI杭州双主题快闪店，0.01元原本可以换来一次进店预约资格，但在二手平台出现了几十元乃至数百元的转卖标价。 溢价的不只“入门券”。 观察者网注意到，在二手平台上，原价几十元的发夹被炒至200元，而在成都门店外，也有不少黄牛拎着购物袋，向路过的消费者兜售店内的热门商品。 其线上销售同…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T01:03:25.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-19T01:36:26.278Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-19T01:36:26.278Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-19T01:36:26.278Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "ffe07dc19936",
+          "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "titleZh": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+          "url": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+          "summary": "The NSA and the biggest names in tech want a fast move to post-quantum cryptography. But what about the hardware required to support the move? What happened On Dec. 2, the NSA advi…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-19T01:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "82722caa1cdd",
+          "title": "Spain Creates One Semiconductor Company Every Month",
+          "titleZh": "Spain Creates One Semiconductor Company Every Month",
+          "url": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+          "summary": "BARCELONA, Spain — Alfonso Gabarrón, managing director of the Spanish Semiconductor Industry Association (AESEMI), expected up to 600 attendees when CHIPNATION 2026 opened at the W…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-18T21:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c6db01f0bd26",
+          "title": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+          "titleZh": "CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers",
+          "url": "https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers",
+          "summary": "CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300 mm silicon wafer. To be present…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-18T17:38:29.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e7bddd7df418",
+          "title": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+          "titleZh": "Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash",
+          "url": "https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/?utm_source=rss&utm_medium=rss&utm_campaign=imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash",
+          "summary": "This week, at the 2026 International Electron Devices Meeting (2026 IEDM), imec, a world-leading research and innovation hub in advanced semiconductor technologies, in collaboratio…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-18T17:31:50.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "cbd87d55ab01",
+          "title": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
+          "titleZh": "2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational",
+          "url": "https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational",
+          "summary": "More than two years after a top US military commander outlined his vision of turning the Taiwan Strait into an “unmanned hellscape” for Chinese forces, Washington still faces indus…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-19T00:00:11.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "419de40d3029",
+          "title": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+          "titleZh": "US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys",
+          "url": "https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys",
+          "summary": "In the final days of its two-year tenure, the US Congress passed bipartisan legislation this week to speed up arms transfers to Taiwan and strengthen oversight of foreign purchases…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-18T23:40:22.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d159ab33fea5",
+          "title": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+          "titleZh": "US defence bill stalls over Iran war, putting China chip curbs in jeopardy",
+          "url": "https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy",
+          "summary": "Washington’s 65-year streak that has seen bipartisan passage of the National Defense Authorization Act (NDAA) by year-end is on the brink of breaking amid heated opposition to fund…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-18T23:17:34.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "出口管制（Google News）",
+              "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNYXd6M0xLbEg3R194cEdhRFNPZXA2SXVDWVEySFA4WkJvbTVnaGV0M3ZlWUdzLUpqM2ZLekZCRVVBeldObkIxNFBxdUxyUy0zTWZ4aHU4N0R2bmcxRkViQnF1VTJDTFdCckdtR3ZnX3J2d2JrMThlWVVLNVBNVm15RDhNS0hYS0s0VnJQeE9hUEp4NUtuYWdlaENya3E3eU8tcjN5Yl9aQXZLUDlueDN5OUxvRU5mdFZ0MzJSYm1faXlWUdIBwgFBVV95cUxQaThEeFdIX2ZiN2ZJOTZSOENaeWRzNF9YQ1IxRDFWNi1na0NGczZhTzg3a19MRWxQZ3FKSk1KZTh4Qm1Qcmw2TWcwNm1TMkZKRmFob2xlUDhJZHl1SXZ0Tm40SXRuX296OXY0dU5vbmdCbWNManZrU0dOU1o2VkhzVzFQeldQVEhidjY2X3VHS2dqOUJQY1l5UEtfTno4cVpqYXU5Wi1iRlFILURSUGxTMlFmdHNyc2d1cUVhMzczdk9XZw?oc=5"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "bc204b11477d",
+          "title": "In major reversal, Farm Bill restores funding for farmers to go solar",
+          "titleZh": "In major reversal, Farm Bill restores funding for farmers to go solar",
+          "url": "https://www.canarymedia.com/articles/food-and-farms/farm-bill-restores-rural-energy-for-america-program",
+          "summary": "On Friday, the Senate passed the Farm Bill, a sweeping piece of legislation that governs crop insurance, ethanol regulations, food assistance, and more. The version now heading to …",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-18T17:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "171460e48954",
+          "title": "The 10 biggest US clean energy stories of 2026",
+          "titleZh": "The 10 biggest US clean energy stories of 2026",
+          "url": "https://www.canarymedia.com/articles/clean-energy/biggest-us-clean-energy-stories-2026",
+          "summary": "This analysis and news roundup come from the Canary Media Weekly newsletter. Sign up to get it every Friday. Phew. We’ve nearly made it through a year that started with a war and e…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-18T16:42:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4af21196cbe9",
+          "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+          "titleZh": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
+          "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests",
+          "summary": "Print article Share The Democratic Republic of the Congo (DRC) has pledged to cut its greenhouse gas emissions by 21% by 2035. The country submitted a new UN climate pledge – calle…",
+          "whyItMatters": "",
+          "sourceName": "Carbon Brief",
+          "publishedAt": "2026-12-18T12:10:52.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.05,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "02d3fe97df96",
+          "title": "UV light reveals a hidden glowing world in fossil leaves",
+          "titleZh": "UV light reveals a hidden glowing world in fossil leaves",
+          "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+          "summary": "A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-19T01:36:28.066Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1642123e1c6d",
+          "title": "Scientists discover entire family of weird particles called tetraquarks",
+          "titleZh": "Scientists discover entire family of weird particles called tetraquarks",
+          "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+          "summary": "Yet exact nature of odd particles remains murky, some theorists say",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-19T01:36:28.066Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f8fdc95ac9d6",
+          "title": "A mischievous mathematician creates physical objects that defy intuition",
+          "titleZh": "A mischievous mathematician creates physical objects that defy intuition",
+          "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+          "summary": "In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in the age of AI",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-19T01:36:28.066Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "18b11c2fe991",
+          "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+          "titleZh": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+          "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+          "summary": "On Friday, Meta launched Muse Glimmer 1.5 , a new dense 30B open-weight model that easily outperforms recent Chinese models in its class, while also still being small enough to run…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-18T21:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "085616c47d9a",
+          "title": "Why JetBrains is betting on a future beyond the IDE",
+          "titleZh": "Why JetBrains is betting on a future beyond the IDE",
+          "url": "https://thenewstack.io/jetbrains-ai-technical-debt/",
+          "summary": "For more than a quarter century, JetBrains has helped software developers get better at what they do. Now, artificial intelligence is prompting the company to reconsider precisely …",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-18T19:13:52.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7cd48613440f",
+          "title": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+          "titleZh": "OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway",
+          "url": "https://thenewstack.io/openai-gpt-live-video/",
+          "summary": "By the time you finish correcting an AI voice agent, it may have already written the wrong information to your database. On Friday, OpenAI released GPT-Live-1.2 , extending its ful…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-18T18:10:53.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c17a52435976",
+          "title": "How to choose the best coding LLM for your team",
+          "titleZh": "How to choose the best coding LLM for your team",
+          "url": "https://thenewstack.io/choose-best-coding-llm/",
+          "summary": "The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull requests , the answer was &ldquo;no&rdquo; for roughly half…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-18T18:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 39,
+    "itemsPublished": 39,
+    "itemsFiltered": 0,
+    "sourcesOk": 82,
+    "sourcesFailed": 13,
+    "totalReadMinutes": 74,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
