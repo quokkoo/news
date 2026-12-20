@@ -1,0 +1,886 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T01:22:52.032Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 30 条，覆盖 深度长文与思考、前沿科技与 AI 产业、商业模式与行业深度、生物医药与健康科技等 8 个领域，全部读完约需 73 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "8ddc3bf71a17",
+          "title": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
+          "titleZh": "年内94家企业终止IPO：北交所占比近六成 有企业主动撤回后仍被监管追责",
+          "url": "https://finance.eastmoney.com/news/11158,202612203959802117.html",
+          "summary": "12月17日，中国盐业股份有限公司(下称中盐股份)撤回沪市主板IPO申请，从受理到撤回历时352天。这是年内又一家停在“入口关”前的企业。 中新经纬根据交易所IPO终止审核信息统计，截至12月17日，年内沪深北交易所共有94家拟IPO(首次公开募股)企业终止审核(撤材料+终止注册)。业内人士认为，企业主动撤回上市申请，是基本面、监管压力与估值环境三重因素共振…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-20T00:22:19.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b51cd6317359",
+          "title": "融资计划终止 东微半导迎68家机构调研",
+          "titleZh": "融资计划终止 东微半导迎68家机构调研",
+          "url": "https://finance.eastmoney.com/news/1345,202612203959801194.html",
+          "summary": "上周（12月13日至18日），机构调研热情比前一周有所降温。根据Wind统计，有161家上市公司接受机构投资者调研，仅约前一周一半。单家企业组织的调研机构数量也有所下滑，上周东微半导（688261）接待68家机构调研领跑各公司，海伦哲、新和成、亿嘉和等接待约40家机构调研。 从调研方向来看，具身智能概念股接待调研机构数量较为集中，企业资本运作动向也受到瞩目。…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-20T00:04:13.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "27f885ae15ab",
+          "title": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子",
+          "titleZh": "硅基浪潮来袭！AI重构经济逻辑 增长与信心的答案在哪？读懂这三个例子",
+          "url": "https://fund.eastmoney.com/news/11383,202612203959800176.html",
+          "summary": "失业与低物价，在相当长一段时期内，是宏观经济与资本市场备受关注的两大问题。 低物价本身并不可怕，它是良性供给体系扩张带来的伴生现象。但失业带来的影响更为直接。伴随着数字经济发展、无人工厂持续推广，叠加AI时代到来，大量劳动者难以参与到资本增值环节，失业率抬升已经成为全球范围内普遍面临的现实问题。 “在一个机器越来越多执行过去只有人类才能胜任任务的时代，我们作…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-19T23:34:30.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "90b999a7b114",
+          "title": "联手华为卖过5万辆，华境开始“单立门户”",
+          "titleZh": "联手华为卖过5万辆，华境开始“单立门户”",
+          "url": "https://wallstreetcn.com/articles/3788517",
+          "summary": "作者 | 周智宇 靠国民车起家的上汽通用五菱，旗下华境的平均成交价已达17万至18万元，成为上汽通用五菱目前售价最高的产品序列。 从2026年5月8日华境S六座版上市到12月18日，华境累计交付突破5万辆。同一天，华境在母体造车资质下获增补新品牌，定于2027年二季度启用新标。 这发生在车圈一个微妙的错位里。多数自主集团正忙着合并子品牌、收缩渠道，华为乾崑合…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-19T14:48:26.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 5,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1280fb3c3336",
+          "title": "台积电给中国车芯吃定心丸：持续保障车规产能，明年启动 3nm 合作",
+          "titleZh": "台积电给中国车芯吃定心丸：持续保障车规产能，明年启动 3nm 合作",
+          "url": "https://wallstreetcn.com/articles/3788516",
+          "summary": "作者 | 周智宇 12月19日，在2026地平线技术生态大会上，台积电（中国）有限公司总经理罗镇球明确表态，台积电一直与中国汽车产业保持紧密协作，我们持续优化资源配置，全力为中国车企以及地平线这样的核心芯片设计业伙伴，提供稳定、可靠的车规级先进工艺以及产能支持，助力客户产品能够顺利地量产交付。 这一公开露面恰逢中国车规芯片供应链神经最为紧绷的窗口期。11月中…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-19T14:46:58.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0030a9306608",
+          "title": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
+          "titleZh": "谁能决定美国AI基建的成败？高盛点名数据中心建设关键州",
+          "url": "https://wallstreetcn.com/articles/3788496",
+          "summary": "美国数据中心扩张的真正瓶颈，正从电网和设备转向州议会的会期日程。 高盛Carly Davenport团队在最新研报中，按2027年各州会期排出时间表：全球最大数据中心市场弗吉尼亚会期仅45天，2月27日休会；第二大市场得州两年才开一次会，5月31日前谈不拢，就要等到2029年。 高盛同时给出一个比市场更平静的判断。得州、佐治亚、俄亥俄虽在11月选出民主党州长…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-19T11:48:35.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.2,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "4e7ee3ffd584",
+          "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "titleZh": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+          "url": "https://news.ycombinator.com/item?id=50968901",
+          "summary": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbit…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-19T19:18:21.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50968901"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0bd5897402fb",
+          "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "titleZh": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+          "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+          "summary": "Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research . This is a major step in the story we…",
+          "whyItMatters": "",
+          "sourceName": "Interconnects",
+          "publishedAt": "2026-12-19T14:24:43.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e8c7c51f12f3",
+          "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "titleZh": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+          "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+          "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the ne…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-19T23:56:01.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b3ba7caba0f8",
+          "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "titleZh": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "summary": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been u…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-19T18:29:30.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=50968353"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ade40aefefcd",
+          "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "titleZh": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+          "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+          "summary": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into tw…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-19T21:46:30.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3e2754004418",
+          "title": "Quoting Maciej Cegłowski",
+          "titleZh": "Quoting Maciej Cegłowski",
+          "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+          "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged da…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-19T21:53:24.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7a3483d01bd5",
+          "title": "Don't pay Claude API rates",
+          "titleZh": "Don't pay Claude API rates",
+          "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+          "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 352 # Comments: 177",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-19T22:47:07.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a83e9340db37",
+          "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+          "titleZh": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+          "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+          "summary": "Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon With Christmas around the corner and Black Friday behind us, you might th…",
+          "whyItMatters": "",
+          "sourceName": "The Verge",
+          "publishedAt": "2026-12-19T18:00:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "f9fa7923b014",
+          "title": "为什么汽车上的塑料件越来越多？",
+          "titleZh": "为什么汽车上的塑料件越来越多？",
+          "url": "https://www.huxiu.com/article/4914988.html?f=rss",
+          "summary": "本文来自微信公众号： 汽车财报 ，作者：汽车财报工作室 12月19日，持续两个多月的尊界V800制动踏板支架断裂事件有了调查结果。 在此前的舆论讨论中，一个受到广泛关注的问题是，一辆售价超过百万元的豪华汽车，为什么会在制动踏板支架这样重要的零部件上使用塑料？ 当然，最终真相大白，调查结论将原因指向结构强度设计，并未归咎于材料本身。 尽管如此，公众的追问并非毫…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T17:40:52.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8246815.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f30beaa03c4e",
+          "title": "梁杰财葬礼36小时，千千万万的Jacky不想沉默",
+          "titleZh": "梁杰财葬礼36小时，千千万万的Jacky不想沉默",
+          "url": "https://www.huxiu.com/article/4915000.html?f=rss",
+          "summary": "本文来自微信公众号： 新周刊 ，作者：张文曦，编辑：桃子酱 42岁的中国籍厨师梁杰财(Jacky Liang)在纽约遇袭身亡两周后，当地时间12月18日，其亲友在位于布鲁克林湾脊区65街1275号的万寿殡仪馆为他举行了告别仪式。 “那个本应该和我一起面对未来、和我生活几年的人，他已经不能再开口说话了。”梁杰财表弟吴继明表示。 “今天，我站在这里并不是我比任何…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-20T00:49:37.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a12d12910787",
+          "title": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住",
+          "titleZh": "年收入38亿的基层医疗明星企业，被6.3亿元对赌债务困住",
+          "url": "https://www.huxiu.com/article/4914996.html?f=rss",
+          "summary": "本文来自微信公众号： 动脉网 ，作者：张晓旭 年底将至，又一家拟上市公司的对赌条款即将触发股权赎回。 据基层医疗终端服务提供商“好医生云医疗”的招股书披露，按公司与上市前投资方的约定，若公司未能在2026年底前完成上市或被并购，投资方有权要求赎回股份（当然，投资方也可不要求赎回），账面权益股份赎回负债达6.33亿元。 更关键的是，好医生云医疗最近一次招股书的…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-20T00:08:37.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5d04a0f69b61",
+          "title": "照镜子，回看40年前日本厢式车的场景化造车",
+          "titleZh": "照镜子，回看40年前日本厢式车的场景化造车",
+          "url": "https://www.huxiu.com/article/4914994.html?f=rss",
+          "summary": "本文来自微信公众号： 汽车商业评论 ，编辑：黄大路，作者：推动新汽车向前进 当下，中国新能源汽车市场正在经历一场前所未有的配置竞赛。“冰箱、彩电、大沙发”成了中高端车型的标配，露营模式、床车空间也成了发布会上的高频词。许多人以为，把家搬进车里，是电动化与智能化时代的独创。 但回看四十多年前的日本，在没有大电池、没有智能座舱的燃油车时代，日本车企就已经在厢式车…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T23:10:21.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "331ed6106569",
+          "title": "具身公司的下一轮融资悬了",
+          "titleZh": "具身公司的下一轮融资悬了",
+          "url": "https://www.huxiu.com/article/4912800.html?f=rss",
+          "summary": "出品 | 虎嗅科技组 作者 | 易玉琴 编辑 | 苗正卿 头图 | 视觉中国 上半年最热的时候，一位刚从大厂出来创业的机器人CEO，一周内拒绝了三家头部VC的约见：“额度已经超募了，下一轮再聊。” 那段时间，他最常做的事情，是在几份TS（投资意向书）之间反复比价，盘算如何用更少的股权稀释，换来更高的账面估值。 几个月后，当他启动新一轮融资，再次拨通那些熟悉的…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-19T23:00:03.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-20T01:22:45.625Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-20T01:22:45.625Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-20T01:22:45.625Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "02d3fe97df96",
+          "title": "UV light reveals a hidden glowing world in fossil leaves",
+          "titleZh": "UV light reveals a hidden glowing world in fossil leaves",
+          "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+          "summary": "A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-20T01:22:47.161Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1642123e1c6d",
+          "title": "Scientists discover entire family of weird particles called tetraquarks",
+          "titleZh": "Scientists discover entire family of weird particles called tetraquarks",
+          "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+          "summary": "Yet exact nature of odd particles remains murky, some theorists say",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-20T01:22:47.161Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f8fdc95ac9d6",
+          "title": "A mischievous mathematician creates physical objects that defy intuition",
+          "titleZh": "A mischievous mathematician creates physical objects that defy intuition",
+          "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+          "summary": "In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in the age of AI",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-20T01:22:47.161Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "f70a32f97ac7",
+          "title": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+          "titleZh": "One engineer just rebuilt code review around his AI outages. Here’s why it matters for reviewers.",
+          "url": "https://thenewstack.io/ai-code-review-rubric-2/",
+          "summary": "When AI writes most of the syntax, the scarce skill on an engineering team changes. Producing a working endpoint is no longer the hard part. Judging whether that endpoint should ex…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-19T16:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "83592504ce7c",
+          "title": "Your agent’s answer was wrong. Every dashboard showed green.",
+          "titleZh": "Your agent’s answer was wrong. Every dashboard showed green.",
+          "url": "https://thenewstack.io/ai-agent-observability-decisions/",
+          "summary": "Your agent answers a question. The answer is wrong. Every dashboard shows green. By every traditional measure, it worked. The agent answers most of the queries before a human does.…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-19T15:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "0944c1000181",
+          "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+          "titleZh": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+          "summary": "Anthropic has released Rattle , a Rust-like programming language that incorporates formal verification into the build process , potentially changing how engineering teams review an…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-19T15:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 30,
+    "itemsPublished": 28,
+    "itemsFiltered": 2,
+    "sourcesOk": 83,
+    "sourcesFailed": 12,
+    "totalReadMinutes": 70,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
