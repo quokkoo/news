@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-20T01:22:52.107Z",
+  "updatedAt": "2026-12-21T01:31:17.420Z",
   "days": [
+    {
+      "date": "2026-12-21",
+      "itemCount": 32,
+      "topPickTitles": [
+        "Superlinear Returns",
+        "How to Do Great Work",
+        "The Need to Read"
+      ],
+      "degradedMode": true
+    },
     {
       "date": "2026-12-20",
       "itemCount": 28,

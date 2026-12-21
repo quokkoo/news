@@ -1,0 +1,1021 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21T01:31:17.303Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 33 条，覆盖 深度长文与思考、宏观经济与资本市场、商业模式与行业深度、前沿科技与 AI 产业等 8 个领域，全部读完约需 66 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "a85e3ab2865e",
+          "title": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+          "titleZh": "“要么收入增长，要么出售算力”！OpenAI贷款方要求收紧融资条件",
+          "url": "https://wallstreetcn.com/articles/3788540",
+          "summary": "随着市场对OpenAI偿债能力的担忧日益加剧，贷款机构正在提高融资门槛，该公司为算力投资进行融资变得更加困难。 12月20日，据英国《金融时报》报道，知情人士透露，OpenAI在寻求以芯片作为抵押获得融资时，面临贷款机构提出的更高要求，包括缩短贷款融资合同期限——在近期谈判中，贷款机构要求将合同期限从通常的5年缩短至最短3年。 报道指出，多位知情人士称，贷款…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-21T00:48:58.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2fd2e4d39ceb",
+          "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+          "titleZh": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+          "url": "https://wallstreetcn.com/articles/3788548",
+          "summary": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。这场风波已从社区论坛蔓延至英伟达、科技投资人与前白宫政策官员层面，直接威胁该公司的商业客户关系与行业公信力。 英伟达官方账号周六深夜发布帖子，援引 CEO 黄仁勋此前的开源言论，含蓄却清晰地表达对 Anthropic 政策的异议——该帖子截至…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-21T00:45:37.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "68232d903b9d",
+          "title": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发",
+          "titleZh": "AI债务的借款人换了：正从微软们转向付息10%的垃圾级比特币矿企，投资级AI债已六周多没有新发",
+          "url": "https://wallstreetcn.com/articles/3788549",
+          "summary": "AI建设的账单，正越来越多地由评级更低的借款人签下。 美银信用策略主管Neha Khoda团队截至12月17日的统计，年内AI相关债务发行已达6580亿美元，较9月中旬的5680亿美元增加900亿美元。9月中旬以来，增速最快的是垃圾债和杠杆贷款，投资级发行人已超过六周没有发过一笔AI债券，12月公开市场上落地的只有两笔数据中心开发商的垃圾债，其中一笔52.5…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-21T00:29:24.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f590a39d2e44",
+          "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+          "titleZh": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+          "url": "https://wallstreetcn.com/articles/3788493",
+          "summary": "华见早安之声 要闻精选 中国 部署明年“三农”工作，中共中央总书记作出重要指示，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 中央财办韩文秀：慎重出台有收缩效应的增量政策，明年将实施更加积极有效的财政政策，加强对AI就业影响的监测和应对。 国常会：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-20T23:00:23.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6cc4c803468f",
+          "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+          "titleZh": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+          "summary": "US Senate passes export-control legislation amid Nvidia concerns Reuters",
+          "whyItMatters": "",
+          "sourceName": "Reuters（经 Google News）",
+          "publishedAt": "2026-12-20T22:33:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "出口管制（Google News）",
+              "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d7e0e568cfa9",
+          "title": "美债六年来第五次跑输现金！逾四十年来最长债市寒冬何时结束？",
+          "titleZh": "美债六年来第五次跑输现金！逾四十年来最长债市寒冬何时结束？",
+          "url": "https://bond.eastmoney.com/news/1326,202612213959991852.html",
+          "summary": "今年，美国国债的回报率再次低于现金，这也使其创下了四十多年来最糟糕的多年期跑输表现。 根据美银汇编的数据，期限超过12个月的美国国债在2026年的回报率几近于持平，而三个月期短期国库券(常被视为现金替代品)的回报率则超过了3%。这使得美国国债有望在六年里第五次跑输现金——这是自1981年有数据记录以来的首次。 这一黯淡走势表明，尽管封锁措施早已结束，但疫情及…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-21T01:00:19.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "bd9d48ba9a47",
+          "title": "The Web Component (Datasette Advent Day 20)",
+          "titleZh": "The Web Component (Datasette Advent Day 20)",
+          "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+          "summary": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for …",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-20T22:50:17.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4a41bf28cb8d",
+          "title": "US Senate unanimously passes bill tightening AI export controls",
+          "titleZh": "US Senate unanimously passes bill tightening AI export controls",
+          "url": "https://www.semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls",
+          "summary": "The US Senate on Sunday unanimously passed a bill tightening export controls on AI chips, paving the way to limit China’s access to advanced chips in the wake of the Nvidia scandal…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-20T22:28:53.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "出口管制（Google News）",
+              "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUmIwbE5OQmhGZUN2V3VwN042T3lLS2pUd0kzdkhzVllrMEVYZGpIc3dyUDQ4NTFIWjY4Q0F2TW1UNU5mM1kwV2otdncyRDVQd1ZvVXhwaHVKZXctdHRYOTJVUXM3OTJreEpsRUtYdVBXUVhsSVF3M2lBeXNYcm5GT2l2U0hHMzZfNnVYOUVLYlFxMkxmb1hqZTdTcjBva1FVVWszaTlPUWNXZw?oc=5"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "dbaf7e6f42be",
+          "title": "I got a live feed of everyone's Gemini chat titles",
+          "titleZh": "I got a live feed of everyone's Gemini chat titles",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 449 # Comments: 141",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-20T19:52:05.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "99be56d4e362",
+          "title": "Show HN: A web browser for going down rabbit holes",
+          "titleZh": "Show HN: A web browser for going down rabbit holes",
+          "url": "https://news.ycombinator.com/item?id=50975131",
+          "summary": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? Aft…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-20T09:50:06.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 4,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News Show HN",
+              "url": "https://news.ycombinator.com/item?id=50975131"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5a08463407ed",
+          "title": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "titleZh": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+          "url": "https://www.ifanr.com/1702764?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "OpenAI 宣称证出千禧年难题 BSD 猜想 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声 OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 Google DeepMind 研究员 Neel Nanda 辞职，警告行业可能遭遇「AI 切尔诺贝利」 安德鲁·…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-21T00:39:48.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a549816fe4c6",
+          "title": "JD Vance and a fractured Republican Party",
+          "titleZh": "JD Vance and a fractured Republican Party",
+          "url": "https://www.semafor.com/article/12/20/2026/jd-vance-and-a-fractured-republican-party",
+          "summary": "The Scene PHOENIX — “I will fight alongside you,” Vice President JD Vance told the thousands of conservatives at Turning Point’s AmericaFest over the weekend. “You fight alongside …",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-20T21:49:09.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f97953898ee8",
+          "title": "Chinese miner supplies first Lobito copper shipload to US",
+          "titleZh": "Chinese miner supplies first Lobito copper shipload to US",
+          "url": "https://www.semafor.com/article/12/20/2026/chinese-miner-supplies-first-lobito-copper-shipload-to-us",
+          "summary": "The Scoop The first shipload of copper to land in the US from the Lobito railway, which Washington is backing to counter China’s dominance of critical minerals supply, came from co…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-20T20:13:03.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.5,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c5224826938c",
+          "title": "US intelligence blames Russia in Serbia blast",
+          "titleZh": "US intelligence blames Russia in Serbia blast",
+          "url": "https://www.semafor.com/article/12/20/2026/us-intelligence-blames-russia-in-serbia-blast",
+          "summary": "US intelligence has reportedly assessed that Russia’s military spy service was behind the explosion at a Serbian munitions factory, as Belgrade seeks international assistance in in…",
+          "whyItMatters": "",
+          "sourceName": "Semafor",
+          "publishedAt": "2026-12-20T22:35:24.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 6
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "fed8b0c81dad",
+          "title": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+          "titleZh": "Vance allies think Murdoch outlets are trying to sabotage the VP",
+          "url": "https://www.axios.com/2026/12/20/vance-murdoch-sabotage-2028",
+          "summary": "Allies of Vice President Vance believe that much of Rupert Murdoch 's media empire is trying to kneecap him ahead of the 2028 primary and elevate Marco Rubio or another potential c…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-20T22:50:08.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1a502624caea",
+          "title": "Restless Dems see a \"swipe left\" presidential primary",
+          "titleZh": "Restless Dems see a \"swipe left\" presidential primary",
+          "url": "https://www.axios.com/2026/12/20/democrats-swipe-left-primary-2028",
+          "summary": "Democrats have the kind of presidential bench that political strategists dream of — on paper, anyway. But as the 2028 primary approaches, many party insiders are dreaming about pos…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-20T22:40:06.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3d0c005b7994",
+          "title": "在韩国，“先就业，再择业”越来越难了",
+          "titleZh": "在韩国，“先就业，再择业”越来越难了",
+          "url": "https://www.huxiu.com/article/4915134.html?f=rss",
+          "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 韩国现代汽车2026年的一份招聘指南里，有一个耐人寻味的细节。 企业要求应聘者提供能够证明过往工作经历的材料，同时又用红色字体提醒，即使有过工作经验，入职后也将按照新人计算工作年限。 一个已经上了两年班的年轻人，需要带着两年的工作经验，去竞争一个从第一年干起的职位。 韩国人把这类求职者称为“二手…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-20T17:49:17.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8247236.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "df1349d9f96d",
+          "title": "大摩：未来12到18个月，中国科技转型将开始不一样了……",
+          "titleZh": "大摩：未来12到18个月，中国科技转型将开始不一样了……",
+          "url": "https://www.huxiu.com/article/4915177.html?f=rss",
+          "summary": "本文来自微信公众号： TOP创新区研究院 ，作者：趋势研究组 2026年8月19日，宇树在上交所科创板挂牌。开盘价1100元，比发行价高出629%，散户超额认购8000多倍，创下科创板纪录。 同一周，行业数据显示，上半年全球人形机器人出货量中，中国占了97%以上。 十周后，科创50从6月高点跌去40%多，宇树股价差不多腰斩。 这组数据，比任何宏大叙事都更能说…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-21T01:22:30.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "89202ad78e1e",
+          "title": "那些年的SaaS 创业者，今天怎么样了？",
+          "titleZh": "那些年的SaaS 创业者，今天怎么样了？",
+          "url": "https://www.huxiu.com/article/4915176.html?f=rss",
+          "summary": "本文来自微信公众号： 42章经 ，作者：曲凯，原文标题：《那些年的 SaaS 创业者，今天怎么样了？｜42章经》 沈爱翔是酒店垂直SaaS产品订单来了创始人。他做SaaS十年来，见过市场上头的时期，熬过了融资退潮，又在AI时代完成了不错的转型，有颇多行业观察和思考。 本期播客原文约15000字，编辑整理后约5600字。 曲凯：过去十年，SaaS经历了好几轮高…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-21T01:22:29.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-21T01:31:00.890Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-21T01:31:00.890Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-21T01:31:00.890Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "08e6d9d74756",
+          "title": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+          "titleZh": "China to hike pensions despite looming retirement wave, tilt towards those on low payouts",
+          "url": "https://www.scmp.com/news/china/science/article/3378769/china-hike-pensions-despite-looming-retirement-wave-tilt-towards-those-low-payouts",
+          "summary": "China will raise pensions next year for both salaried retirees and urban and rural residents outside employer-backed schemes, with increases favouring those on lower payouts, a sen…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-21T01:00:10.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fb658b7ae253",
+          "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame - digitimes",
+          "titleZh": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame - digitimes",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOejhRelRDd2lQZ1A1VlkybUlRdUNGSUI0STZsaU1JWlYzV0Zjb2xfeklGbk1fZlVxVkVsNFVFcU5ZNDJueW9oTnNFMmdDUjFReDdydGlORFhYcFl4dW9CNnk3VkhWVzE1eWZxTHo4TnlRUkp1SXdWSExXM2NNYlpQbS13S1QyQQ?oc=5",
+          "summary": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame digitimes",
+          "whyItMatters": "",
+          "sourceName": "出口管制（Google News）",
+          "publishedAt": "2026-12-20T23:33:34.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "DigiTimes Asia",
+              "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6aca6e252480",
+          "title": "US Senate passes new chip export controls - TechCrunch",
+          "titleZh": "US Senate passes new chip export controls - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOGcyZFI3ZWJRUHNmd2ctU3JWM3RmN1ZYcEdVN09xRWdIUDhrN0lGM2x3LWlxQ3VJeXhaVHNNMVZTZGVSV2xwblpCVm9wQVVQR3ZZbjhOdHlLS29rVHZNNFpWcnlrT3pxajlEc3FoYk51VHZjTnJXNTRMb3VRa2ZKZ3l3?oc=5",
+          "summary": "US Senate passes new chip export controls TechCrunch",
+          "whyItMatters": "",
+          "sourceName": "出口管制（Google News）",
+          "publishedAt": "2026-12-20T21:05:06.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "02d3fe97df96",
+          "title": "UV light reveals a hidden glowing world in fossil leaves",
+          "titleZh": "UV light reveals a hidden glowing world in fossil leaves",
+          "url": "https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves",
+          "summary": "A simple technique could allow paleobotanists to study previously inaccessible fossil leaf data",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-21T01:31:03.768Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1642123e1c6d",
+          "title": "Scientists discover entire family of weird particles called tetraquarks",
+          "titleZh": "Scientists discover entire family of weird particles called tetraquarks",
+          "url": "https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks",
+          "summary": "Yet exact nature of odd particles remains murky, some theorists say",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-21T01:31:03.768Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f8fdc95ac9d6",
+          "title": "A mischievous mathematician creates physical objects that defy intuition",
+          "titleZh": "A mischievous mathematician creates physical objects that defy intuition",
+          "url": "https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition",
+          "summary": "In coaxing symmetric shapes to behave bizarrely, Gábor Domokos hopes to show math’s beauty in the age of AI",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-21T01:31:03.768Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "65d74a89dc85",
+          "title": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+          "titleZh": "Developers hand agents a human’s credentials. Then the logs say the human did it.",
+          "url": "https://thenewstack.io/ory-ai-agent-permissions/",
+          "summary": "Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said their organizations give AI agents the same perm…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-20T19:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "75df78c2a0fb",
+          "title": "Your AI agent finished the job. Why does it still have access?",
+          "titleZh": "Your AI agent finished the job. Why does it still have access?",
+          "url": "https://thenewstack.io/1password-agents-standing-access/",
+          "summary": "As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish Tripathi has built a career around working backwards…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "dae3e7bcef6e",
+          "title": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+          "titleZh": "Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone",
+          "url": "https://thenewstack.io/bun-javascript-aot-compiler/",
+          "summary": "We knew it was likely coming, but Bun , the JavaScript runtime acquired by Anthropic last year, has shipped the compiler that substantially reduced Claude Code&rsquo;s memory and C…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-20T14:58:30.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "05862a8f7945",
+          "title": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+          "titleZh": "Copilot Fusion Optimizes Each Turn of an Agentic Coding Task to Reduce Costs",
+          "url": "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Copilot Fusion combines multi-model orchestration, turn-based adaptive reasoning effort, intelligent routing, and prompt-cache optimization to provide higher coding-agent performan…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-20T18:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.7,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 33,
+    "itemsPublished": 32,
+    "itemsFiltered": 1,
+    "sourcesOk": 83,
+    "sourcesFailed": 12,
+    "totalReadMinutes": 64,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
