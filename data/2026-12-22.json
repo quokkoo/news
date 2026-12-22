@@ -1,0 +1,1250 @@
+{
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22T03:28:54.498Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 42 条，覆盖 前沿科技与 AI 产业、深度长文与思考、商业模式与行业深度、宏观经济与资本市场等 11 个领域，全部读完约需 67 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "249db5adbfc8",
+        "reason": "OpenAI 等 3 家报道，规则排序分数最高"
+      },
+      {
+        "itemId": "dfe603a97822",
+        "reason": "Latent Space，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "16938873d8ef",
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "titleZh": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "summary": "PRESS RELEASE 21 December 2026 Updated strategy puts banking sector resilience at centre of macroprudential policy ECB supports early and gradual build-up of releasable capital buf…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 4,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6eb577bcd17b",
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "titleZh": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+          "summary": "PRESS RELEASE 21 December 2026 Eurosystem advocates single releasable buffer with, among other things, mandatory early activation and a role for common methodologies for setting it…",
+          "whyItMatters": "",
+          "sourceName": "欧洲央行公告",
+          "publishedAt": "2026-12-21T11:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 4,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4ff4df97cd84",
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "titleZh": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until it…",
+          "whyItMatters": "",
+          "sourceName": "美联储公告",
+          "publishedAt": "2026-12-21T21:00:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.8,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "df5183501061",
+          "title": "固态电池安全标准呼之欲出 这23股业绩有望倍增(名单)",
+          "titleZh": "固态电池安全标准呼之欲出 这23股业绩有望倍增(名单)",
+          "url": "https://finance.eastmoney.com/news/11822,202612223961140126.html",
+          "summary": "固态锂电池安全技术规范国家标准启动会近日召开，固态电池产业化再进一步。机构预计，2027年或为固态电池量产元年。 安全国标启动会召开产业链订单密集落地 固态锂电池和电池组安全技术规范国家标准启动会近日在北京召开，宁德时代、比亚迪、国轩高科、中创新航、欣旺达动力、海辰储能、远景动力等多家电池企业代表参会，中国一汽、东风汽车等车企作为终端用户企业代表参会。 本次…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-22T03:17:15.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "00749d134836",
+          "title": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+          "titleZh": "多个红利指数调降银行股权重 释放哪些信号？大资金如何看？",
+          "url": "https://stock.eastmoney.com/news/11219,202612223961098084.html",
+          "summary": "近期多只主流红利指数完成集中调样，部分指数下调银行板块权重，多家国有大行被调出样本，引发市场对红利板块后续走势的讨论。 对此，业内人士解读称，本次调整是依照指数编制规则开展的常规调仓，部分银行股因涨幅过高而股息率被拉低，因而被调出指数样本。同时，调样后，多个红利指数的行业均衡性进一步提升。 业内人士也提示称，投资者在投资红利资产时也可采取行业均衡的配置思路，…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-22T01:56:02.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e4320c384424",
+          "title": "ETF连续举牌创造历史 又8家上市公司被动增持到举牌",
+          "titleZh": "ETF连续举牌创造历史 又8家上市公司被动增持到举牌",
+          "url": "https://stock.eastmoney.com/news/11134,202612223961078981.html",
+          "summary": "市场持续震荡之际，科创板却迎来“举牌潮”。 11月以来，已有八家科创板上市公司被ETF举牌。科创50ETF华夏本周举牌佰维存储，科创半导体ETF华夏自11月以来已举牌沪硅产业、京仪装备、艾森股份、华海清科等七家企业。 相关ETF的规模猛增是促成举牌现象的直接原因，而这也是近期才有的ETF规模增长导致的大规模被动举牌局面。 截至12月18日，科创50ETF华夏…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-22T01:54:00.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "249db5adbfc8",
+          "title": "Introducing OpenAI Voyager",
+          "titleZh": "Introducing OpenAI Voyager",
+          "url": "https://openai.com/index/voyager",
+          "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible …",
+          "whyItMatters": "",
+          "sourceName": "OpenAI",
+          "publishedAt": "2026-12-21T14:00:00.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.9,
+          "scores": {
+            "importance": 9,
+            "novelty": 5,
+            "actionability": 7,
+            "depth": 4
+          },
+          "coverageCount": 3,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News Best",
+              "url": "https://openai.com/index/voyager/"
+            },
+            {
+              "sourceName": "Hacker News",
+              "url": "https://openai.com/index/voyager/"
+            }
+          ],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "dfe603a97822",
+          "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "titleZh": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+          "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+          "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-22T03:18:21.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f39e98ee28e5",
+          "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "titleZh": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+          "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+          "summary": "Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled th…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-21T19:58:55.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6b633f96242d",
+          "title": "Why biologists sense an AI reckoning ahead",
+          "titleZh": "Why biologists sense an AI reckoning ahead",
+          "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . Last Thursday, Anthropic released more th…",
+          "whyItMatters": "",
+          "sourceName": "MIT Technology Review",
+          "publishedAt": "2026-12-21T19:26:41.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b2a3c604a6de",
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "titleZh": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "summary": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appea…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-21T23:47:39.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "14a77472c3b1",
+          "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+          "titleZh": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+          "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+          "summary": "Avengers: Doomsday is turning out to be one of the more controversial MCU movies in recent memory, with negative reviews from critics and a 41 percent critics score on Rotten Tomat…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-21T21:31:05.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "7f5f9e7dbca9",
+          "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+          "titleZh": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+          "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+          "summary": "The Trump administration has been aggressively striking deals, seemingly twisting laws in order to take US stakes in dozens of companies, without sharing details with the public, a…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-21T19:08:04.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "472311cbaa22",
+          "title": "Opus 5.6 can't write a tokenizer",
+          "titleZh": "Opus 5.6 can't write a tokenizer",
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "summary": "Article URL: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://news.ycombinator.com/item?id=50999227 Points: 1000 # Comments: 322",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-21T23:34:20.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.05,
+          "scores": {
+            "importance": 8,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "7f6019ec7817",
+          "title": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+          "titleZh": "Assassinated scientist led Iran's chemical weapons effort, sources say",
+          "url": "https://www.axios.com/2026/12/22/assassinated-scientist-iran-chemical-weapons",
+          "summary": "The Iranian scientist who was assassinated in a Tehran suburb on Sunday was leading Iran's chemical weapons project, according to three sources with direct knowledge of the matter.…",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-22T01:58:13.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5266a12e8870",
+          "title": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+          "titleZh": "Scoop: Trump \"attaboy\" call for former aide Johnny McEntee amid 2028 buzz",
+          "url": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+          "summary": "President Trump had a \"friendly call\" Sunday with his former aide Johnny McEntee , after a speech that stoked online fervor for a 2028 presidential bid by McEntee, who has built a …",
+          "whyItMatters": "",
+          "sourceName": "Axios",
+          "publishedAt": "2026-12-22T00:53:15.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.25,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4427001a0a74",
+          "title": "LibTV的“危险游戏”",
+          "titleZh": "LibTV的“危险游戏”",
+          "url": "https://www.huxiu.com/article/4915575.html?f=rss",
+          "summary": "本文来自微信公众号： 定焦One ，作者：定焦One团队，编辑：魏佳 借巨头的模型，做自己的生意。 定焦One（dingjiaoone）原创 一家不做视频大模型的创业公司，开始给上游供应商的产品排座次了。 12月14日，AI视频创作平台LibTV推出视频模型竞技场LibTV Arena，公布首期评测榜单。字节的Seedance、阿里的HappyWan、快手的…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-22T00:31:52.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.15,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8248835.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fe7e5e15667c",
+          "title": "The Intelligence Chasm",
+          "titleZh": "The Intelligence Chasm",
+          "url": "https://www.generalist.com/p/the-intelligence-chasm",
+          "summary": "On November 20, mathematician Levent Alpöge shared the news : Riemann had fallen. By using Anthropic’s latest models over six weeks, Alpöge, working alone, developed a proof for th…",
+          "whyItMatters": "",
+          "sourceName": "The Generalist",
+          "publishedAt": "2026-12-21T17:31:40.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.95,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "36e4b8627061",
+          "title": "90岁资产缩水96%，华尔街传奇伊坎的人生长跑",
+          "titleZh": "90岁资产缩水96%，华尔街传奇伊坎的人生长跑",
+          "url": "https://www.huxiu.com/article/4915661.html?f=rss",
+          "summary": "本文来自微信公众号： 深潮 TechFlow ，作者：值得关注的，原文标题：《90 岁资产缩水 96%，华尔街传奇伊坎的人生长跑》 人生，真的是一场长跑吗？ 这两天看到一条新闻，90岁的华尔街传奇投资人卡尔·伊坎（Carl Icahn），身家从巅峰时期的261亿美元，一度缩水至不足10亿美元，跌去了超过96%。 很多年轻的投资者可能对这个名字已经有些陌生，但…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-22T03:17:23.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-22T03:28:38.878Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-22T03:28:38.878Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-22T03:28:38.878Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "b6d0e72c16b4",
+          "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "titleZh": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+          "url": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+          "summary": "The Northeast Semiconductor Manufacturing Corridor (NSMC) added 13 new members from both sides of the Canadian-U.S. border in early December at its fourth annual event in Burlingto…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-21T23:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ea8b59dc001f",
+          "title": "ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups",
+          "titleZh": "ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups",
+          "url": "https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups",
+          "summary": "ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in e…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-21T17:03:32.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a410e10d166d",
+          "title": "MemStera Raises €2.5M to Build Photonic Memory Technology",
+          "titleZh": "MemStera Raises €2.5M to Build Photonic Memory Technology",
+          "url": "https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/?utm_source=rss&utm_medium=rss&utm_campaign=memstera-raises-e2-5m-to-build-photonic-memory-technology",
+          "summary": "MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-se…",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-21T16:55:34.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ffebcbab039b",
+          "title": "Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort",
+          "titleZh": "Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort",
+          "url": "https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/?utm_source=rss&utm_medium=rss&utm_campaign=thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport",
+          "summary": "Thermo Fisher Scientific announced the opening of its newly expanded Americas NanoPort in Hillsboro, Oregon. The NanoPort brings advanced instrumentation, software and application …",
+          "whyItMatters": "",
+          "sourceName": "Semiconductor Digest",
+          "publishedAt": "2026-12-21T16:49:37.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.95,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "geopolitics",
+      "name": "地缘政治与政策监管",
+      "description": "只收直接影响资产价格与产业的政策：出口管制、关税、数据与 AI 立法、反垄断、能源制裁。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#9f1239",
+        "dark": "#fda4af"
+      },
+      "items": [
+        {
+          "id": "8c5aea379fde",
+          "title": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+          "titleZh": "Tracing Chinese civilisation, AI’s toll on entry-level jobs: 7 SCMP deep dives from 2026",
+          "url": "https://www.scmp.com/news/china/science/article/3377254/tracing-chinese-civilisation-ais-toll-entry-level-jobs-7-scmp-deep-dives-2026",
+          "summary": "Catch up on SCMP’s in-depth analyses on this year’s most talked-about issues. If you would like to see more of our reporting, please consider subscribing. 1. How old is Chinese civ…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-22T03:20:06.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "40afbd4867b1",
+          "title": "In rural China, young officials get creative to revive hollowed-out villages",
+          "titleZh": "In rural China, young officials get creative to revive hollowed-out villages",
+          "url": "https://www.scmp.com/news/china/politics/article/3378922/rural-china-young-officials-get-creative-revive-hollowed-out-villages",
+          "summary": "In 2024, when Huang Hong first began work in Daling in China’s southeastern Fujian province, there were only about 100 elderly people left in the village and hardly any young folks…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-22T03:00:14.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "89a91ecd9092",
+          "title": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+          "titleZh": "China appears to test giant naval supply ship as Liaoning carrier ends record run",
+          "url": "https://www.scmp.com/news/china/military/article/3378877/china-appears-test-giant-naval-supply-ship-liaoning-carrier-ends-record-run",
+          "summary": "China’s newest naval replenishment ship – potentially the world’s largest – appears to have begun sea trials as Beijing seeks to keep its growing aircraft carrier fleet deployed fo…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-22T02:00:12.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e0d9642e9c99",
+          "title": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
+          "titleZh": "Pro-independence parties should face ban after Taiwan reunification: ex-official",
+          "url": "https://www.scmp.com/news/china/politics/article/3378867/pro-independence-parties-should-face-ban-after-taiwan-reunification-ex-official",
+          "summary": "Political parties advocating Taiwan’s independence should be banned after reunification, according to a veteran mainland Chinese cross-strait policy figure. Sun Yafu, a former depu…",
+          "whyItMatters": "",
+          "sourceName": "南华早报",
+          "publishedAt": "2026-12-22T01:00:09.000Z",
+          "topic": "geopolitics",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "energy",
+      "name": "能源与气候科技",
+      "description": "电力需求（尤其数据中心用电）、电网、储能、光伏与核能、油气、碳市场。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#15803d",
+        "dark": "#86efac"
+      },
+      "items": [
+        {
+          "id": "67582f753e16",
+          "title": "Trump DOE reinstates $189M award for clean cement startup",
+          "titleZh": "Trump DOE reinstates $189M award for clean cement startup",
+          "url": "https://www.canarymedia.com/articles/clean-industry/trump-doe-reinstates-brimstone-climate-award",
+          "summary": "The Trump administration has reinstated a $189 million grant to the clean cement startup Brimstone — about 1.5 years after the Department of Energy began gutting billions of dollar…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-21T23:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "97bb2a8f51fa",
+          "title": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+          "titleZh": "Trump keeps Minnesota coal plant open amid its clean energy transition",
+          "url": "https://www.canarymedia.com/articles/fossil-fuels/trump-keeps-minnesota-coal-plant-open",
+          "summary": "For a decade, the utility Xcel Energy has been working on plans to shut down a Minnesota coal plant and replace it with clean energy and batteries. Now, days before that coal-fired…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-21T20:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.45,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c3393f332c9c",
+          "title": "New York plug-in solar bill blocked by last-minute veto",
+          "titleZh": "New York plug-in solar bill blocked by last-minute veto",
+          "url": "https://www.canarymedia.com/articles/balcony-solar/new-york-plug-in-solar-bill-last-minute-veto",
+          "summary": "At the end of what’s been a banner year for plug-in solar in the U.S., the emissions-free technology has hit its first serious snag. On Saturday, New York’s Democratic Gov. Kathy H…",
+          "whyItMatters": "",
+          "sourceName": "Canary Media",
+          "publishedAt": "2026-12-21T18:00:00.000Z",
+          "topic": "energy",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.2,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "b1feaf64db03",
+          "title": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+          "titleZh": "Brain scans predict toddlers’ likelihood of ‘profound’ autism",
+          "url": "https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism",
+          "summary": "Kids at risk of severe speech and cognitive impairments can show brain differences as early as age 1",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-22T03:28:41.598Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bc7ba31fb1b8",
+          "title": "Security camera captures quake splitting the earth",
+          "titleZh": "Security camera captures quake splitting the earth",
+          "url": "https://www.science.org/content/article/security-camera-captures-quake-splitting-earth",
+          "summary": "Unprecedented footage sheds light on geophysics behind massive temblor that struck Japan this summer",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-22T03:28:41.598Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "cf644ffd9512",
+          "title": "Move over, oysters: Nautiluses can make pearls, too",
+          "titleZh": "Move over, oysters: Nautiluses can make pearls, too",
+          "url": "https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too",
+          "summary": "Crime scene techniques confirm long-standing rumors that the world’s only shelled cephalopod can create pearls",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-22T03:28:41.598Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "276acb952078",
+          "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+          "titleZh": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+          "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+          "summary": "&ldquo;Scan what you ship&rdquo; is OpenAI&rsquo;s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company&rsquo;s latest cybersecurity model can…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-21T20:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4ce351827ae6",
+          "title": "Deploying durable Kubernetes in the AI era",
+          "titleZh": "Deploying durable Kubernetes in the AI era",
+          "url": "https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/",
+          "summary": "You&rsquo;ve installed Kubernetes. Now comes everything else. On The New Stack&rsquo;s podcast, we sat down with Nutanix&rsquo;s Paul Zerdilas Herrera to dig into why teams struggl…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-21T20:22:23.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "05eec82e2b00",
+          "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+          "titleZh": "Malicious Qwen4 model on Hugging Face targets coding agents",
+          "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+          "summary": "If you downloaded an &ldquo;uncensored&rdquo; version of Alibaba&rsquo;s open-weight Qwen4 model from Hugging Face this month, your device may be infected with malware. JFrog secur…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-21T20:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "d8269a1455ce",
+          "title": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+          "titleZh": "Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind",
+          "url": "https://thenewstack.io/anthropic-opus-sonnet-5-6/",
+          "summary": "Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday , the latest versions of its mainstream models. The company describes them as &ldquo;smarter models for everyday coding …",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-21T19:30:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "249db5adbfc8",
+    "dfe603a97822",
+    "4639984632fb"
+  ],
+  "stats": {
+    "itemsConsidered": 42,
+    "itemsPublished": 40,
+    "itemsFiltered": 2,
+    "sourcesOk": 84,
+    "sourcesFailed": 11,
+    "totalReadMinutes": 65,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
