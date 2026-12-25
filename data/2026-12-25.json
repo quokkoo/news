@@ -1,0 +1,974 @@
+{
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T02:44:24.446Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 33 条，覆盖 深度长文与思考、宏观经济与资本市场、前沿科技与 AI 产业、加密与金融科技等 9 个领域，全部读完约需 71 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f45b5ff1ffe9",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "23eae54edc1c",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+          "titleZh": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+          "summary": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
+          "whyItMatters": "",
+          "sourceName": "Reuters（经 Google News）",
+          "publishedAt": "2026-12-25T00:41:20.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.35,
+          "scores": {
+            "importance": 8,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 3,
+          "alsoCovered": [
+            {
+              "sourceName": "出口管制（Google News）",
+              "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+            },
+            {
+              "sourceName": "出口管制（Google News）",
+              "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSHJFZTMzdXh3YktjZkF3aGRYeUJUdjgxSkNlUldldkJfeWtmVlB6Skx2cFd3U0RkX0d1bUlPQ0d5TUJJZW1KRWVZcGVCVjlEYnR2c0FXU3ZCelZZSUNjZm5rTDdCVHcycWttWjFJMkVFSnZBU2o3c0NpS0hPcE1oQmZ1cW14VTdIZGJGWTBsejNVSjJfcC1Sem1sb3BKYkhwSWQtQjM1bGpaLUF4ZHBVMW0wNkRjZXZwQTFJdEpzTQ?oc=5"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ae0e4cabd468",
+          "title": "铜价暴跌背后：流动性驱动抛售，但实物市场在收紧",
+          "titleZh": "铜价暴跌背后：流动性驱动抛售，但实物市场在收紧",
+          "url": "https://wallstreetcn.com/articles/3788876",
+          "summary": "铜刚刚经历十五年来最惨烈的单月暴跌，但把金属从矿石变成阴极铜的冶炼厂，正在为获得加工业务倒贴钱。 Sprott分析师Jacob White在最新报告中将11月的下跌定性为“流动性驱动的抛售”，认为金融资金的大规模撤退掩盖了一个持续收紧的实物市场：屏幕上的铜价崩了，拿到实物铜的成本却创了纪录。 11月伦敦铜价下跌超过15%，为2011年以来最差单月表现，周二一…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-25T01:52:02.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "02cd4425ea3a",
+          "title": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声",
+          "titleZh": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声",
+          "url": "https://wallstreetcn.com/articles/3788872",
+          "summary": "如果去年圣诞节有人告诉你，2026年跑赢英伟达的办法是买入一家薪资处理公司和一家有线电视公司，你会觉得他在开玩笑。但在高盛顶级TMT专家Peter Callahan周二向客户发送的《2027年TMT展望》报告中表示，这个玩笑确实实现了。“2026年，PayPal、高通、Paychex、康卡斯特、Workday 和 T-Mobile 的股价都跑赢了英伟达。” …",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-25T01:21:02.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "955a7f3b0fb7",
+          "title": "美国AI电力2028年或现拐点，早于市场预期的2030年，电源面临砍单风险",
+          "titleZh": "美国AI电力2028年或现拐点，早于市场预期的2030年，电源面临砍单风险",
+          "url": "https://wallstreetcn.com/articles/3788867",
+          "summary": "美国AI电力市场正从绝对紧缺的叙事转向潜在的供需逆转。新增电力供给超过AI数据中心建设需求的拐点预计将在2028年到来，这比市场此前普遍预期的2030年提前了两年。 华泰证券在2026年12月23日发布的最新研究报告中指出，美国AI数据中心的建设节奏正在降速。新兴云厂商面临严峻的融资瓶颈，同时美国中期选举后，地方政府对数据中心的环境与社区影响审查趋严，直接构…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-25T00:27:52.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "fdfbef8bb2dd",
+          "title": "AI如何影响股票投研策略？",
+          "titleZh": "AI如何影响股票投研策略？",
+          "url": "https://wallstreetcn.com/articles/3788866",
+          "summary": "AI正在压缩股票市场的信息差和反应时间。对主动投资者而言，优势正在转向更快的筛选、更准的判断、更清晰的交易纪律，以及在必要时拉长周期的耐心。 据国海证券研究所12月22日策略专题报告，AI提高信息处理效率后，业绩、海外市场、主题催化和研报观点进入价格的速度同步加快。业绩利好预告发布后前两个交易日兑现的超额收益占阶段性峰值比重，2024年达到61.2%，202…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-25T00:27:04.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "b4fa1497deab",
+          "title": "对于2027年的美股，华尔街多头和空头分歧很大",
+          "titleZh": "对于2027年的美股，华尔街多头和空头分歧很大",
+          "url": "https://wallstreetcn.com/articles/3788865",
+          "summary": "华尔街对2027年美股的判断分歧达到罕见程度。据彭博汇总的20位预测者数据，对标普500指数2027年底的点位预测，最乐观者与最悲观者相差近30%，为全球金融危机以来第二宽的差距；而一年前，这批人对2026年底点位的预测还是近十年来最集中的一次。2027年的市场共识，几乎不存在。 德意志银行的Binky Chadha给出9000点的最乐观目标，Stifel …",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-25T00:07:40.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "0c7fff074f3b",
+          "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "titleZh": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+          "url": "https://latent.space/p/greptile/",
+          "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotate…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-24T19:22:22.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "6b29b8e3e699",
+          "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "titleZh": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+          "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+          "summary": "One of the best animal documentaries last year was National Geographic's Underdogs . Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-par…",
+          "whyItMatters": "",
+          "sourceName": "Ars Technica",
+          "publishedAt": "2026-12-24T18:44:38.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 7.1,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "e1e7a360127a",
+          "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "titleZh": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+          "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+          "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol…",
+          "whyItMatters": "",
+          "sourceName": "Simon Willison",
+          "publishedAt": "2026-12-24T22:58:15.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 5
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "2763155b470b",
+          "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "titleZh": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+          "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+          "summary": "Article URL: https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/ Comments URL: https://news.ycombinator.com/item?id=51043296 Points: 178 # Comments: 50",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-24T21:58:46.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "441c16f171a2",
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "titleZh": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "summary": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 152 # Comments: 39",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-24T21:42:31.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f0edcbefd611",
+          "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "titleZh": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+          "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+          "summary": "OpenAI 披露 AI「结婚」细节：用中文求婚、办婚礼，还养了个「女儿」 曝京东方获批量产 iPad Air OLED 高盛：明年消费电子还要涨价 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 荷兰法院裁定 Meta 立即停售 Ray-Ban 与 Oakley 智能眼镜 Euro NCAP 2026 新规下，多款中国车型获五星安…",
+          "whyItMatters": "",
+          "sourceName": "爱范儿",
+          "publishedAt": "2026-12-25T00:38:11.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 3,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "123602f6989d",
+          "title": "Tell HN: Merry Christmas",
+          "titleZh": "Tell HN: Merry Christmas",
+          "url": "https://news.ycombinator.com/item?id=51039205",
+          "summary": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit d…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News",
+          "publishedAt": "2026-12-24T15:58:26.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "5f144f157605",
+          "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "titleZh": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+          "url": "https://latent.space/p/ainews-agent-oversight/",
+          "summary": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers ( our coverage ). OpenAI says the incident pro…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-24T08:09:05.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.25,
+          "scores": {
+            "importance": 6,
+            "novelty": 4,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "62964cc0d77b",
+          "title": "只靠一个限额数字难以达成高额彩礼治理",
+          "titleZh": "只靠一个限额数字难以达成高额彩礼治理",
+          "url": "https://www.huxiu.com/article/4916842.html?f=rss",
+          "summary": "本文来自微信公众号： 交叉验证 ，作者：参验 一个地方规定彩礼不超过六万元，另一个地方倡导“零彩礼”，村庄把低彩礼写进村规民约，干部入户劝导。接下来呢？ 如果家庭仍然担心儿子因彩礼不足而无法结婚，如果邻村、邻县乃至邻省的婚嫁标准没有同步变化，如果现金彩礼只是转为购车、购房或其他名目，那么一个限额数字很难独自改变婚姻市场。 2026年中央一号文件提出“持续整治…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-25T02:25:36.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c2a2eb9360b0",
+          "title": "华清宫保洁阿姨姚多利站上舞台，烟火里长出的朴素热爱，为何总是如此动人？",
+          "titleZh": "华清宫保洁阿姨姚多利站上舞台，烟火里长出的朴素热爱，为何总是如此动人？",
+          "url": "https://www.huxiu.com/article/4916840.html?f=rss",
+          "summary": "本文来自微信公众号： 重农评 ，编辑：李克欣，作者：侯雅洁 网友@晓晓： 最近在短视频平台刷到华清宫景区的保洁员姚阿姨，身着工作服登上《长恨歌》演出的舞台，一曲唱罢，看得我鼻子一酸。这种朴素的热爱，为什么总能击中人心？ 保洁阿姨登台，看见新大众文艺生长的力量 最近，在陕西西安华清宫景区实景舞剧《长恨歌》年度收官演出中，景区保洁员姚多利身着工作服登上舞台，清脆…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-25T02:22:59.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a091dad8e09e",
+          "title": "吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
+          "titleZh": "吴永辉离职，字节会迎来一场谷歌式逆袭吗？",
+          "url": "https://www.huxiu.com/article/4916836.html?f=rss",
+          "summary": "本文来自微信公众号： 字母榜 ，作者：苗正 字节AI组织大调整还在继续，前1号位吴永辉传出离职消息。 12月24日，知情人士向字母榜（wujicaijing）证实，字节Seed负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。 吴永辉挂冠离去，让人想起了四个多月前谷歌的那场人事地震。 8月5日，德米斯·哈萨比斯（Demis Hassabis）卸任…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-25T02:13:22.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "bff24fbf1ee0",
+          "title": "喊话瑷尔博士老板：代言人生日会变公关危机，品牌该如何收场？",
+          "titleZh": "喊话瑷尔博士老板：代言人生日会变公关危机，品牌该如何收场？",
+          "url": "https://www.huxiu.com/article/4916834.html?f=rss",
+          "summary": "本文来自微信公众号： 美妆研究所SHOWCASE ，作者：美妆研究所 花钱请来的全球代言人，转头就被自家工作人员在饭桌上辱骂？ 这次，瑷尔博士恐怕要好好解释一下了。 12月22日，演员于适生日见面会结束后，一则关于瑷尔博士工作人员不当言论的爆料在社交平台引发关注。 有网友发帖称，当晚，活动主办方、护肤品牌瑷尔博士的工作人员在餐厅包厢聚餐时，大声污蔑品牌全球代…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-25T02:10:38.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3cedc0c4d5f1",
+          "title": "爱丽家居卖楼给实控人：5.997亿元收购的零头",
+          "titleZh": "爱丽家居卖楼给实控人：5.997亿元收购的零头",
+          "url": "https://www.huxiu.com/article/4916831.html?f=rss",
+          "summary": "本文来自微信公众号： 青眼商评 ，作者：啸清 一边要掏近6亿元现金跨界收购存储测试设备厂商欧康诺，同一天又把8处商服用房和一处厂房卖给实际控制人与控股股东。 两笔关联出售不含税合计3369.81万元，只占收购对价的5.62%。公司7月还说过要卖约2亿元至3亿元的闲置资产。 真正扛起收购款的不是卖楼卖厂，而是最高3.5亿元的并购贷款。 向实控人卖八处商服用房 …",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-25T02:10:03.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-25T02:44:17.275Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-25T02:44:17.275Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-25T02:44:17.275Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "semi",
+      "name": "半导体与硬件供应链",
+      "description": "制程节点、先进封装、HBM 与存储周期、EDA、设备出口管制、代工产能。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#0369a1",
+        "dark": "#7dd3fc"
+      },
+      "items": [
+        {
+          "id": "fe7df38ebefb",
+          "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "titleZh": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+          "url": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+          "summary": "BARCELONA, Spain — Javier Ponce, general director of the Spanish Society for Technological Transformation (SETT), the government agency for tech funding, argued at the closing sess…",
+          "whyItMatters": "",
+          "sourceName": "EE Times",
+          "publishedAt": "2026-12-24T12:05:53.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.05,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "26f71d8834e3",
+          "title": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+          "titleZh": "Nvidia AI chips hit glut in the wake of fresh US government restrictions — used market shocked with fewer customers to buy servers",
+          "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-chips-hit-glut-in-the-wake-of-fresh-us-government-restrictions-used-market-shocked-with-fewer-customers-to-buy-servers",
+          "summary": "Nvidia CEO Jensen Huang's affair with an alleged Chinese spy has spawned a fresh wave of restrictions in place to limit Chinese firms' access to the company's chips. These new dire…",
+          "whyItMatters": "",
+          "sourceName": "Tom's Hardware",
+          "publishedAt": "2026-12-24T21:30:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.9,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "867795571aed",
+          "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+          "titleZh": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says — customers from mobile, automotive industries also locking down multi-year contracts to secure memory chips",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+          "summary": "Several AI tech companies have reportedly sought out seven-year agreements or requested two-year extensions for their existing five-year contracts with chip suppliers. According to…",
+          "whyItMatters": "",
+          "sourceName": "Tom's Hardware",
+          "publishedAt": "2026-12-24T21:00:00.000Z",
+          "topic": "semi",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.9,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "3ca9334a70cd",
+          "title": "AI medical advice can turn dangerous when patients push back",
+          "titleZh": "AI medical advice can turn dangerous when patients push back",
+          "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+          "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-25T02:44:19.331Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "378af0b44e41",
+          "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+          "titleZh": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "summary": "New fossils out of Argentina shed light on the origin of dinos",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-25T02:44:19.331Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "54f21723cac2",
+          "title": "Outspoken virologist who defended pandemic measures says university fired her",
+          "titleZh": "Outspoken virologist who defended pandemic measures says university fired her",
+          "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+          "summary": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-25T02:44:19.331Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "9c41afafee80",
+          "title": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+          "titleZh": "Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it",
+          "url": "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+          "summary": "Moonshot AI&rsquo;s Kimi K3.1 Pro passed only three out of 45 trials on Letta&rsquo;s FrontierMemory benchmark , with or without access to transcripts from 800 earlier agent sessio…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-24T20:17:09.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "53df08eced2a",
+          "title": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+          "titleZh": "A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air",
+          "url": "https://thenewstack.io/fermion-neutrino-2-local/",
+          "summary": "On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab&rsquo;s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the mode…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-24T19:09:02.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.1,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1b482307f36f",
+          "title": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+          "titleZh": "OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio",
+          "url": "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "OpenFrogNano-4B is an open-source, 4-billion-parameter coding agent based on Qwen3.5-4. It reproduces and extends Microsoft's FrogNano-4B research by releasing the complete trainin…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-24T21:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.7,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "4639984632fb",
+    "f11db37935cd",
+    "f45b5ff1ffe9"
+  ],
+  "stats": {
+    "itemsConsidered": 33,
+    "itemsPublished": 31,
+    "itemsFiltered": 2,
+    "sourcesOk": 84,
+    "sourcesFailed": 11,
+    "totalReadMinutes": 69,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
