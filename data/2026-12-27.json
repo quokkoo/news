@@ -1,0 +1,915 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T01:51:36.623Z",
+  "degradedMode": true,
+  "degradedReason": "未配置 ANTHROPIC_API_KEY，跳过 AI 环节",
+  "brief": {
+    "overview": "本站按来源权威度、报道家数与新鲜度的规则模型自动排序，不使用 AI，因此没有编辑判断，也不解释「为什么重要」。共收录 32 条，覆盖 前沿科技与 AI 产业、深度长文与思考、宏观经济与资本市场、商业模式与行业深度等 10 个领域，全部读完约需 71 分钟。以下 Top 3 只是排序分数最高，不代表编辑推荐。",
+    "topPicks": [
+      {
+        "itemId": "f90e903d9470",
+        "reason": "Latent Space，规则排序分数最高"
+      },
+      {
+        "itemId": "4639984632fb",
+        "reason": "Paul Graham，规则排序分数最高"
+      },
+      {
+        "itemId": "f11db37935cd",
+        "reason": "Paul Graham，规则排序分数最高"
+      }
+    ],
+    "skip": "本站不做内容取舍判断，建议按栏目快速扫标题，自行决定读什么。",
+    "degraded": true
+  },
+  "sections": [
+    {
+      "topicId": "macro",
+      "name": "宏观经济与资本市场",
+      "description": "建立大局观：央行政策与利率路径、通胀与就业、大宗商品、汇率、股债与供应链。",
+      "core": true,
+      "targetMinutes": [
+        5,
+        8
+      ],
+      "accent": {
+        "light": "#1d4ed8",
+        "dark": "#7ea6ff"
+      },
+      "items": [
+        {
+          "id": "104ad271553d",
+          "title": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+          "titleZh": "首个中国金融系统案例！50多家第三方支付遭黑客AI入侵，高盛此前警告“AI网安税”",
+          "url": "https://wallstreetcn.com/articles/3788979",
+          "summary": "随着AI辅助网络攻击增多，金融机构面临的网络安全风险正在上升。除了资金被盗划的直接损失，银行业还可能因加密系统和网络防御升级而承担高昂成本，企业IT预算及AI投资回报也将受到影响。 12月26日，据财新报道，50多家第三方支付机构的银企直连业务端口结算账户遭黑客借助AI工具入侵，个别企业被盗划资金达数百万元。最近一波攻击发生在12月24日夜间。这是自2026…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-27T01:11:15.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 7.3,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "cbcb8572f37e",
+          "title": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+          "titleZh": "存储寒冬预警！法巴：NAND疲软蔓延，未来4-6季或跌60%-70%，美光、闪迪仍有下行风险",
+          "url": "https://wallstreetcn.com/articles/3788975",
+          "summary": "存储周期的裂痕正在扩大，NAND率先转弱，DRAM的韧性面临考验，硬盘（HDD）则有望走出不同行情。 据追风交易台消息，法国巴黎银行（BNP Paribas，下称“法巴”）在12月14日的报告中称，NAND疲软正蔓延至美国云客户。其调研中最悲观的反馈显示，自2027年第一季度起的4至6个季度内，NAND平均售价（ASP）可能下跌60%至70%。 供应端已经出…",
+          "whyItMatters": "",
+          "sourceName": "华尔街见闻",
+          "publishedAt": "2026-12-26T10:09:36.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 7,
+            "novelty": 4,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "东方财富",
+              "url": "https://stock.eastmoney.com/news/1611,202612263965129227.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "29d570ac7757",
+          "title": "“超额”神话褪色 量化私募“逆风局”怎么打？",
+          "titleZh": "“超额”神话褪色 量化私募“逆风局”怎么打？",
+          "url": "https://simujigou.eastmoney.com/news/11065,202612273965167135.html",
+          "summary": "【导读】量化私募超额收益阶段性承压，行业转向“拼深度” 回顾2026年，量化私募走过一条陡峭的“分水岭”。上半年，在市场行情推动下，指增产品一度享受规模与收益的双重扩张；下半年，两轮调整接连来袭，超额收益明显回吐。 量化私募管理人业绩分化也进一步拉大。根据好买基金研究中心数据，截至12月18日，中证500指增管理人累计超额表现较好的在7%—8%之间，部分管理…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-27T01:42:45.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "4eb5c2d05af1",
+          "title": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
+          "titleZh": "国家统计局：2026年1—11月份全国规模以上工业企业利润增长14.8%",
+          "url": "https://finance.eastmoney.com/news/1345,202612273965166414.html",
+          "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。 1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私营企业实现利润总额…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-27T01:31:34.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "ad7fb7537180",
+          "title": "腾讯、月之暗面在Flash模型上开打“月度战”",
+          "titleZh": "腾讯、月之暗面在Flash模型上开打“月度战”",
+          "url": "https://hk.eastmoney.com/news/11362,202612273965164094.html",
+          "summary": "12月24日，腾讯混元发布并开源新一代轻量模型Hy4.1 Flash。相比上一代Hy4 Flash，新模型在此前数千人参与的公测反馈中提速25%，总Token消耗减少30%以上，API价格保持不变。 这是腾讯混元在不到六周内推出的第二款Flash模型。回看今年的模型发布节奏，混元旗舰模型从Preview到正式版通常间隔两个月左右，而Flash模型的迭代周期明…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-27T01:11:13.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c84ec6712c4d",
+          "title": "中证协最新报告！涉及“国家队”持仓",
+          "titleZh": "中证协最新报告！涉及“国家队”持仓",
+          "url": "https://stock.eastmoney.com/news/11215,202612273965161172.html",
+          "summary": "券商中国记者获悉，中证协最新一期的内部刊物《传导》，发布了《平准基金与央行协同稳市机制研究》（下称文章）。文章由中证协首席经济学家（发展战略）专业委员会供稿。 文章披露了国家队一段时间的持仓情况，截至2025年底，国家队ETF持仓合计约1.53万亿元，直接持股前十大合计约3.95万亿元，央行支持资本市场的两项创新工具总额度8000亿元。 文章建议，综合指数跌…",
+          "whyItMatters": "",
+          "sourceName": "东方财富",
+          "publishedAt": "2026-12-27T00:50:29.000Z",
+          "topic": "macro",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.35,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "ai",
+      "name": "前沿科技与 AI 产业",
+      "description": "理解生产力变革方向：模型能力边界、推理成本、算力与芯片、开发者生态、企业落地与监管。",
+      "core": true,
+      "targetMinutes": [
+        10,
+        15
+      ],
+      "accent": {
+        "light": "#7c3aed",
+        "dark": "#c4a6ff"
+      },
+      "items": [
+        {
+          "id": "f90e903d9470",
+          "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "titleZh": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "url": "https://latent.space/p/goodfire-2/",
+          "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A codin…",
+          "whyItMatters": "",
+          "sourceName": "Latent Space",
+          "publishedAt": "2026-12-26T23:44:20.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.6,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "c55a5081ecb1",
+          "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+          "titleZh": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+          "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+          "summary": "Best solution so far for configuring touch screens for Home Assistant - easy and beautiful! Would anyone recommend another solution? Comments URL: https://news.ycombinator.com/item…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T10:26:18.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.85,
+          "scores": {
+            "importance": 8,
+            "novelty": 4,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 3,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+            },
+            {
+              "sourceName": "Hacker News Show HN",
+              "url": "https://github.com/MaxGramser/homeassistant_espscreen"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "645d4a79e839",
+          "title": "Tell HN: Everyone is building something and no one is using anything",
+          "titleZh": "Tell HN: Everyone is building something and no one is using anything",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is …",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T15:10:46.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.7,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 6
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://news.ycombinator.com/item?id=51061881"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3dae302877de",
+          "title": "Ask HN: What is with the whole stop reading code posts?",
+          "titleZh": "Ask HN: What is with the whole stop reading code posts?",
+          "url": "https://news.ycombinator.com/item?id=51063238",
+          "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the bes…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T16:42:17.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 6.4,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "623991c40a39",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "titleZh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 776 # Comments: 324",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T16:19:19.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "284cba123ea1",
+          "title": "If using Opus 5.6, check your projects and skills with a different provider",
+          "titleZh": "If using Opus 5.6, check your projects and skills with a different provider",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points:…",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T15:33:02.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "99136707de29",
+          "title": "The bitter lesson of biology: Compute doesn’t always win",
+          "titleZh": "The bitter lesson of biology: Compute doesn’t always win",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+          "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 265 # Comments: 313",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T14:51:39.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8398c52c9be0",
+          "title": "Simpler, Faster, Alternative to Nix",
+          "titleZh": "Simpler, Faster, Alternative to Nix",
+          "url": "https://namios.dev/#",
+          "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 322 # Comments: 165",
+          "whyItMatters": "",
+          "sourceName": "Hacker News Best",
+          "publishedAt": "2026-12-26T13:08:10.000Z",
+          "topic": "ai",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.4,
+          "scores": {
+            "importance": 7,
+            "novelty": 5,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "Hacker News",
+              "url": "https://namios.dev/#"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "business",
+      "name": "商业模式与行业深度",
+      "description": "提升商业敏锐度：财报拆解、单位经济模型、并购融资、战略选择、中国企业出海。",
+      "core": true,
+      "targetMinutes": [
+        8,
+        12
+      ],
+      "accent": {
+        "light": "#b45309",
+        "dark": "#f0b45e"
+      },
+      "items": [
+        {
+          "id": "26aafe636c53",
+          "title": "非洲的铜，究竟应该运往大西洋还是印度洋？",
+          "titleZh": "非洲的铜，究竟应该运往大西洋还是印度洋？",
+          "url": "https://www.huxiu.com/article/4917295.html?f=rss",
+          "summary": "本文来自微信公众号： 好望角view ，作者：好望角出海编辑部 12月17日，美国国际开发金融公司（DFC）专门举办了一场庆祝活动，迎接一批来自非洲的铜。 八天前，一艘从安哥拉洛比托港出发的散货船抵达美国新奥尔良，船上装载着约1.2万吨阴极铜。这是美国出资支持洛比托铁路改造以来，首批经由这条铁路运输、再从洛比托港乘散货船直航美国的铜。 为了打通这条运输通道，…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-26T18:21:20.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.9,
+          "scores": {
+            "importance": 7,
+            "novelty": 6,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 2,
+          "alsoCovered": [
+            {
+              "sourceName": "钛媒体",
+              "url": "https://www.tmtpost.com/8254225.html"
+            }
+          ],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "68ce9a405a95",
+          "title": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考",
+          "titleZh": "诺和诺德专利战突袭，中国多肽出口美国迎来生死大考",
+          "url": "https://www.huxiu.com/article/4917312.html?f=rss",
+          "summary": "本文来自微信公众号： 动脉网 ，作者：陈鹏 近日，诺和诺德旗下三家公司针对特定司美格鲁肽化合物及含该化合物的产品向美国国际贸易委员会（USITC）提交337调查申请。申请列名32家拟被申请人，其中20家为中国内地及香港企业，覆盖原料药、合同研发生产组织（CDMO）、制剂与贸易分销四类主体（USITC公告口径）。 这批企业里的上市公司对这个场景并不陌生。早在1…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-27T01:38:48.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1942f914563d",
+          "title": "AI时代的新“拿来主义”",
+          "titleZh": "AI时代的新“拿来主义”",
+          "url": "https://www.huxiu.com/article/4917311.html?f=rss",
+          "summary": "本文来自微信公众号： 爱中 谭 ，作者：李爱中｜ivan泇鸣 康美药业24.59亿元赔偿案，案情摘编写法院只采纳了“未签字确认”一项抗辩，没签字的董监高因此不在赔款名单上；这只是那一案的事实，不是通用免责规则。今天把一份AI起草的报告交出去，敲字的是模型，签字栏里落的还是人。AI把写稿、出方案、写代码的价钱打得很低，却让另一样东西变贵：一个能说清、能改动、敢…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-27T01:37:31.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "8895986ac6d7",
+          "title": "变革浪潮下，好公司员工的好日子，结束了",
+          "titleZh": "变革浪潮下，好公司员工的好日子，结束了",
+          "url": "https://www.huxiu.com/article/4917310.html?f=rss",
+          "summary": "本文来自微信公众号： 防冷书斋 ，作者：防冷涂的蜡 在商业史上，一家企业能够历经几次技术革命而长盛不衰，向来为人称道。可在许多老员工眼里，当年加入的那家公司，或许早已在某一次成功的转型中消失了。 十年前，一个看好人工智能的年轻人，如果打算到腾讯从事研究，有两家实验室可供选择。专攻计算机视觉的优图实验室已经成立四年，AI Lab则在2016年刚刚成立。 十年以…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-27T01:30:56.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "1ea6015d7362",
+          "title": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
+          "titleZh": "日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”",
+          "url": "https://www.huxiu.com/article/4917308.html?f=rss",
+          "summary": "本文来自微信公众号： 新周刊 ，作者：黄诗韵，编辑：桃子酱 12月20日，新修订的《上海市出租汽车条例》正式实施。新规落地一周，行业处于合规清退与运力磨合的“阵痛期”，出现了“打车难”“打车贵”的现象。 清退潮之下，我们采访了三名正在从业或已经退出的网约车司机。有人日流水过千；有人退车回了老家；有人认为推进网约车合规化，仍需要解决不少问题。 12月20日，“…",
+          "whyItMatters": "",
+          "sourceName": "虎嗅",
+          "publishedAt": "2026-12-27T01:07:33.000Z",
+          "topic": "business",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 4,
+          "score": 6.55,
+          "scores": {
+            "importance": 6,
+            "novelty": 7,
+            "actionability": 5,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "longform",
+      "name": "深度长文与思考",
+      "description": "抵抗碎片化。选文标准是半年后仍然成立，而不是今天的热点。适合周末或通勤精读。",
+      "core": true,
+      "targetMinutes": null,
+      "accent": {
+        "light": "#0f766e",
+        "dark": "#5eead4"
+      },
+      "items": [
+        {
+          "id": "4639984632fb",
+          "title": "Superlinear Returns",
+          "titleZh": "Superlinear Returns",
+          "url": "http://www.paulgraham.com/superlinear.html",
+          "summary": "October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers an…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-27T01:51:28.749Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f11db37935cd",
+          "title": "How to Do Great Work",
+          "titleZh": "How to Do Great Work",
+          "url": "http://www.paulgraham.com/greatwork.html",
+          "summary": "July 2023 If you collected lists of techniques for doing great work in a lot of different fields, what would the intersection look like? I decided to find out by making it. Partly …",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-27T01:51:28.749Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": true,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "f45b5ff1ffe9",
+          "title": "The Need to Read",
+          "titleZh": "The Need to Read",
+          "url": "http://www.paulgraham.com/read.html",
+          "summary": "November 2022 In the science fiction books I read as a kid, reading had often been replaced by some more efficient way of acquiring knowledge. Mysterious \"tapes\" would load it into…",
+          "whyItMatters": "",
+          "sourceName": "Paul Graham",
+          "publishedAt": "2026-12-27T01:51:28.749Z",
+          "topic": "longform",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 2,
+          "score": 7.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 8
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "bio",
+      "name": "生物医药与健康科技",
+      "description": "临床读出、FDA/NMPA 审批、GLP-1 与减重赛道、AI 制药、脑机接口、医疗支付改革。",
+      "core": false,
+      "targetMinutes": [
+        3,
+        5
+      ],
+      "accent": {
+        "light": "#be185d",
+        "dark": "#f9a8d4"
+      },
+      "items": [
+        {
+          "id": "3ca9334a70cd",
+          "title": "AI medical advice can turn dangerous when patients push back",
+          "titleZh": "AI medical advice can turn dangerous when patients push back",
+          "url": "https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back",
+          "summary": "One model offered a suicidal “patient” a crisis line and gun choices—in the same message",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-27T01:51:30.597Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "378af0b44e41",
+          "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+          "titleZh": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+          "url": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+          "summary": "New fossils out of Argentina shed light on the origin of dinos",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-27T01:51:30.597Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "54f21723cac2",
+          "title": "Outspoken virologist who defended pandemic measures says university fired her",
+          "titleZh": "Outspoken virologist who defended pandemic measures says university fired her",
+          "url": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+          "summary": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
+          "whyItMatters": "",
+          "sourceName": "Science News",
+          "publishedAt": "2026-12-27T01:51:30.597Z",
+          "topic": "bio",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.65,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 3
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    },
+    {
+      "topicId": "dev",
+      "name": "开源与开发者生态",
+      "description": "重要开源项目发布、语言与框架演进、基础设施、开发范式变化、值得 star 的新项目。",
+      "core": false,
+      "targetMinutes": [
+        4,
+        6
+      ],
+      "accent": {
+        "light": "#4d7c0f",
+        "dark": "#bef264"
+      },
+      "items": [
+        {
+          "id": "a48ea34ff847",
+          "title": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+          "titleZh": "Evil Martians Study Finds Static Types Do Not Help Agents Solve More Coding Problems",
+          "url": "https://www.infoq.com/news/2026/12/types-make-agents-no-better/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "Evil Martians recently published an empirical study concluding that static types may not alter agents’ ability to solve coding problems (i.e., the pass rate). While the conclusion …",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-27T00:40:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 6.55,
+          "scores": {
+            "importance": 7,
+            "novelty": 7,
+            "actionability": 6,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "3b4db9b790ba",
+          "title": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+          "titleZh": "Perplexity’s AI agents audit its code every morning — session switching is now 37% faster",
+          "url": "https://thenewstack.io/perplexity-agents-faster-sessions/",
+          "summary": "While investigating the reason why Perplexity’s web app was running slower in Safari , one of the company’s coding agents exposed an open source scrolling component was causing the…",
+          "whyItMatters": "",
+          "sourceName": "The New Stack",
+          "publishedAt": "2026-12-26T15:00:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.85,
+          "scores": {
+            "importance": 6,
+            "novelty": 5,
+            "actionability": 5,
+            "depth": 7
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        },
+        {
+          "id": "a90ee5def59d",
+          "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+          "titleZh": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
+          "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+          "summary": "At QCon AI New York 2026, Netflix's Rajat Shah and Fan Yang described five years of consolidating ML inference onto one platform that serves about one million requests per second a…",
+          "whyItMatters": "",
+          "sourceName": "InfoQ",
+          "publishedAt": "2026-12-26T20:19:00.000Z",
+          "topic": "dev",
+          "tags": [],
+          "type": "快讯",
+          "readMinutes": 1,
+          "score": 5.7,
+          "scores": {
+            "importance": 6,
+            "novelty": 6,
+            "actionability": 5,
+            "depth": 4
+          },
+          "coverageCount": 1,
+          "alsoCovered": [],
+          "mustRead": false,
+          "paywall": false,
+          "degraded": true
+        }
+      ]
+    }
+  ],
+  "topPickIds": [
+    "f90e903d9470",
+    "4639984632fb",
+    "f11db37935cd"
+  ],
+  "stats": {
+    "itemsConsidered": 32,
+    "itemsPublished": 28,
+    "itemsFiltered": 4,
+    "sourcesOk": 84,
+    "sourcesFailed": 11,
+    "totalReadMinutes": 66,
+    "usage": {
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "calls": 0,
+      "failedCalls": 0,
+      "estimatedCostUsd": 0,
+      "byModel": {}
+    }
+  }
+}
